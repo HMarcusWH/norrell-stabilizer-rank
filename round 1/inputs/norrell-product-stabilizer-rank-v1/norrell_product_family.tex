@@ -1,0 +1,180 @@
+% Companion LaTeX source matching norrell-product-stabilizer-rank-2026.pdf
+% Note: The companion PDF included in this archive was rendered reproducibly
+% via build_pdf.py (ReportLab + Matplotlib + STIXGeneral), because no local TeX
+% engine was required on the build host. This .tex file provides the identical
+% text and equations for readers or arXiv compilation with pdflatex/xelatex.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{xcolor}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\chp}{\chi_{\mathrm{prod}}}
+\newcommand{\gN}{\gamma_{N}}
+
+\title{An explicit product stabilizer-rank family for the qutrit Norrell state giving $\gN < 0.401549$, formalized in Lean 4}
+\author{Chris Hunt\\[-2pt]\small Independent researcher \quad $\cdot$ \quad DOI: \texttt{10.5281/zenodo.24994447}}
+\date{8 December 2026 \quad (\emph{Preprint, not peer reviewed})}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the single-qutrit Norrell magic state $\ket{N} = (\ket{0}+\ket{1}-2\ket{2})/\sqrt{6}$, we construct an explicit two-parameter family of pure single-qutrit \emph{product} stabilizer decompositions of $\ket{N}^{\otimes(3t+s)}$ for all integers $t,s \ge 0$. Combining triple-copy $\F_3$ phase averaging with outer $\F_3$ phase averaging and inclusion--exclusion deduplication of surviving cross terms yields
+\[
+\chi(\ket{N}^{\otimes(3t+s)}) \le \chp(\ket{N}^{\otimes(3t+s)}) \le R(t,s) := 3^{t+1} + \sum_{j=0}^{t}\sum_{l=0}^{s} \mathbf{1}\bigl[(t-j)+(s-l)\ge 3\bigr]\binom{t}{j}\binom{s}{l}3^j,
+\]
+with closed form $R(t,0) = 4^t - \tfrac{1}{2}(t+9)(t-4)3^{t-2}$ for $t \ge 3$. Small instances recover $m=5$ (rank $10$, Unitary Foundation \texttt{stabrank} PR~\#171/\#194) and $m=8,10$ (ranks $36$ and $92$, Pullagurla, 4~December 2026). Larger instances strictly lower the asymptotic exponent starting at $m=13$ (rank $323$, $\gN \le 0.404542$) and reach the unique family minimum at $(t,s)=(7,0)$, decomposing $\ket{N}^{\otimes 21}$ into $10{,}552$ distinct tensor products of single-qutrit stabilizer states. By submultiplicativity over all $m\in\N$,
+\[
+\gN \le \gN^{\mathrm{prod}} \le \frac{\log_3(10552)}{21} \approx 0.40154860 < 0.401549
+\]
+(per-copy base $10552^{1/21} \approx 1.55448799 < 1.554488$; base-2 exponent $\log_2(10552)/21 \approx 0.63643947 < 0.636440$), reducing the prior best bound of Pullagurla ($0.40773244$) by $0.00618384$, \texttt{stabrank} ($0.41918065$) by $0.01763206$, and Labib--Russo ($0.42061984$) by $0.01907124$. The general $R(t,s)$ theorem, concrete bounds through $m=21$, and all-$m$ \texttt{Filter.limsup} exponent inequalities are machine-checked in Lean~4 (zero \texttt{sorry}, zero \texttt{native\_decide}, standard axioms only) directly against the unmodified definitions of \texttt{stabrank} (commit \texttt{f8b92ba}), and corroborated by a standalone zero-float $\Z[\omega]$ Python verifier plus \texttt{stabrank}'s own symbolic verifier at $m=8$. \emph{This work was carried out with AI assistance under a human-directed verification workflow; see Section~\ref{sec:scope}. Preprint, not peer reviewed.}
+\end{abstract}
+
+\section{Introduction and prior work}
+The exact \emph{stabilizer rank} $\chi(\ket{\psi})$ of an $m$-qudit pure state $\ket{\psi}$ over prime local dimension $d$ is the minimum integer $r$ such that $\ket{\psi} = \sum_{j=1}^r c_j \ket{s_j}$ for $c_j \in \C$ and $m$-qudit stabilizer states $\ket{s_j}$ \cite{BSS,HDM,G}. Restricting every $\ket{s_j}$ to be a tensor product $\ket{\phi_{j,1}}\otimes\cdots\otimes\ket{\phi_{j,m}}$ of single-qudit stabilizer states gives the \emph{product stabilizer rank} $\chp(\ket{\psi}) \ge \chi(\ket{\psi})$. By submultiplicativity under tensor product and Fekete's lemma, the per-copy base-$d$ asymptotic exponent
+\[
+\gamma_\psi := \limsup_{m\to\infty} \frac{\log_d \chi(\ket{\psi}^{\otimes m})}{m} = \inf_{m\ge 1} \frac{\log_d \chi(\ket{\psi}^{\otimes m})}{m} \le \gamma_\psi^{\mathrm{prod}}
+\]
+is upper-bounded by $(\log_d r)/m$ for any finite-copy decomposition of rank $r$. We fix $d=3$ with $\omega = e^{2\pi i/3}$ ($\omega^2+\omega+1=0$) and study the qutrit \emph{Norrell state} \cite{VMGE,LR}:
+\[
+\ket{N} = \frac{\ket{0}+\ket{1}-2\ket{2}}{\sqrt{6}} = \alpha A, \qquad A := (1,1,-2)^\top, \quad \alpha := \frac{1}{\sqrt{6}}.
+\]
+This matches \texttt{StabRank.norrellAmp1} in Unitary Foundation's \texttt{stabrank} repository \cite{SR}. Pullagurla \cite{P26} writes $\ket{N_P}=(-\ket{0}+2\ket{1}-\ket{2})/\sqrt{6} = -X\ket{N}$ with $X\ket{x}=\ket{x+1\bmod 3}$; since $X$ is a single-qutrit Pauli shift, both conventions have identical $\chi$ and $\chp$ for every $m\ge 1$.
+
+\paragraph{Prior bounds and explicit credit.}
+In the single-qutrit classification of Labib and Russo \cite{LR} (\texttt{arXiv:2605.28586v1}, May 2026), the four standard orbits are Strange ($S$), Norrell ($N$), Hadamard ($H_3$), and qutrit $T$ ($T_3$ \cite{HV,KS}); see also \cite{QPG} for linear-code decompositions and \cite{LZ} for recent exponential lower bounds on exact stabilizer rank. Three milestones precede this note for the Norrell orbit:
+\begin{enumerate}
+\item \textbf{Labib and Russo (May 2026) \cite{LR}:} $\chi(\ket{N})=2$, $\chi(\ket{N}^{\otimes 2})=3$, $\chi(\ket{N}^{\otimes 3})=4$, and $\chi(\ket{N}^{\otimes 4})\le 7$ (matched by $\ge 7$ in \cite{SR}), giving $\gN \le \log_3(4)/3 \approx 0.42061984$ (base $4^{1/3}\approx 1.58740105$).
+\item \textbf{Unitary Foundation \texttt{stabrank} PR~\#171 \& PR~\#194 (Oct--Nov 2026) \cite{SR}:} PR~\#171 (17~October 2026, Vincent Russo; MILP letter lifts) recorded \texttt{bounds/N-m5-upper-10.json} proving $\chi(\ket{N}^{\otimes 5})\le 10$, and PR~\#194 (15~November 2026) formalized it in Lean~4 (\texttt{NorrellM5StabRank.norrell\_m5\_stabRankP\_le\_ten}), yielding $\gN \le \log_3(10)/5 \approx 0.41918065$ (base $10^{1/5}\approx 1.58489319$). The highest upper-bound cell for $N$ at commit \texttt{f8b92ba} (7~December 2026) is \texttt{N-m6-upper-16.json} ($4\times 4$). \emph{Clarification on product structure:} inspecting all $10$ terms of \texttt{N-m5-upper-10.json} shows that every support matrix $W$ consists of disjoint weight-1 rows and every quadratic phase matrix $Q$ is strictly diagonal (checked by Test~6 of our Python verifier); hence the PR~\#171/\#194 witness already consists of pure single-qutrit product stabilizer states, contrary to a brief remark on page~2 of \cite{P26}.
+\item \textbf{Pullagurla (4~December 2026) \cite{P26}:} introduced the single-qutrit atoms $\ket{\tilde{p}_k}=\ket{N_0}+\omega^k\ket{+_0}$ and triple block $\ket{\Psi_3(k)}=\ket{N_0}^{\otimes 3}+\omega^k\ket{+_0}^{\otimes 3}$, proving by hand (and checking in exact $\Q(\omega)$ Python) that $\chp(\ket{N}^{\otimes 4})\le 7$, $\chp(\ket{N}^{\otimes 5})\le 10$, $\chp(\ket{N}^{\otimes 8})\le 36$, and $\chp(\ket{N}^{\otimes 10})\le 92$. His $m=8$ decomposition gave the prior best exponent $\gN \le \log_3(36)/8 = (1+\log_3 2)/4 \approx 0.40773244$ (base $36^{1/8}\approx 1.56508458$). Pullagurla stopped at $t+s=4$ blocks and did not formalize his proof in a proof assistant.
+\end{enumerate}
+
+Note that $m=4$, rank~$7$ is \emph{not} produced by $R(t,s)$ (since $R(0,4)=8$); it belongs to \cite{LR,P26}.
+
+\paragraph{Search statement (not a claim of exhaustive priority).}
+On 8~December 2026 we queried arXiv, OpenAlex (including \texttt{cites:W7162637534}, which surfaced \cite{P26}), DataCite, Zenodo, Crossref, live \texttt{unitaryfoundation/stabrank} (commit \texttt{f8b92ba}, including open PRs \#208, \#221, \#222, \#223), and raw TeX sources of \cite{LR} and alternate-name literature. Two gaps remain: (i)~the Semantic Scholar API returned HTTP~429 (rate-limited without a key), and (ii)~a ResearchGate record posted 8~December 2026 (\texttt{doi:10.13140/rg.2.2.17297.47207}, D.~T.~Foss, ``Zero-Choice Formal Certificates in Pure Lean 4 Core: A Unified Compendium Across Quantum Error Correction, Stabilizer Rank, Contextuality, Post-Quantum Cryptography, and Bilinear Complexity'') had no abstract or file in DataCite and was gated by an automated ResearchGate bot check, so its contents could not be inspected. We found no published bound below $\gN \le 0.40773244$ prior to this note; this records what was searched and is not a claim of exhaustive priority.
+
+\section{Main results}
+
+\begin{theorem}[Parametric product stabilizer decomposition and all-$m$ exponent bound]\label{thm:main}
+For every $t,s\in\N$, let $m=3t+s$ and define
+\[
+R(t,s) := 3^{t+1} + \sum_{j=0}^{t}\sum_{l=0}^{s} \mathbf{1}\bigl[(t-j)+(s-l)\ge 3\bigr]\binom{t}{j}\binom{s}{l}3^j.
+\]
+\begin{enumerate}
+\item[(a)] \emph{Explicit finite-copy bound.} $\ket{N}^{\otimes m}$ decomposes explicitly into at most $R(t,s)$ pure single-qutrit product stabilizer states over the four atoms $\{B, P(0), P(1), P(2)\}$, with exact coefficients in $6^{-m/2}3^{-(t+1)}\Z[\omega]$. Thus $\chi(\ket{N}^{\otimes m}) \le \chp(\ket{N}^{\otimes m}) \le R(t,s)$.
+\item[(b)] \emph{Pure-triple closed form.} For all $t\ge 3$, $2R(t,0) = 2\cdot 4^t - (t+9)(t-4)\,3^{t-2}$.
+\item[(c)] \emph{Record block at $m=21$.} At $(t,s)=(7,0)$, $\chi(\ket{N}^{\otimes 21}) \le \chp(\ket{N}^{\otimes 21}) \le R(7,0) = 10{,}552$ (all $10{,}552$ terms pairwise distinct and nonzero).
+\item[(d)] \emph{All-$m$ bound and asymptotic exponents.} For every $m\in\N$, $\chi(\ket{N}^{\otimes m}) \le \chp(\ket{N}^{\otimes m}) \le 10552^{\lfloor m/21\rfloor}\cdot 2^{20}$. Consequently,
+\[
+\gN \le \gN^{\mathrm{prod}} \le \frac{\log_3(10552)}{21} \approx 0.40154860 < 0.401549,
+\]
+with per-copy base $3^{\gN}\le 10552^{1/21}\approx 1.55448799 < 1.554488$ and base-2 exponent $\limsup_{m\to\infty}(\log_2\chp(\ket{N}^{\otimes m}))/m \le \log_2(10552)/21 \approx 0.63643947 < 0.636440$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proposition}[Global optimality of $(7,0)$ within $R(t,s)$; exact integer Python]\label{prop:opt}
+Over all $(t,s)\in\N^2$ with $m=3t+s\ge 1$, $R(t,s)^{1/m}$ attains its unique global minimum at $(t,s)=(7,0)$. Exact cross-multiplication ($10552^m < R(t,s)^{21}$) checks all $1{,}749$ competing pairs with $1\le m\le 100$. For $m\ge 101$, with $B=1.554488$, omitting the $u\le 2$ terms from $\sum_{j,l}\binom{t}{j}\binom{s}{l}3^j = 4^t 2^s$ gives $R(t,s) > 4^t 2^s - (t+s+2)^2 3^t > B^{3t+s}$.
+\end{proposition}
+
+\begin{table}[h]
+\centering
+\scriptsize
+\begin{tabular}{@{}ccrrrrrcl@{}}
+\toprule
+$m$ & Source / $(t,s)$ & Rank $r$ & $\log_3(r)/m$ & Base $r^{1/m}$ & $\log_2(r)/m$ & $\Delta\gamma$ vs.\ \cite{P26} & Status & Attribution / notes \\
+\midrule
+1 & base block & 2 & 0.63092975 & 2.000000 & 1.000000 & $+0.223197$ & Lean & Labib \& Russo \cite{LR} (exact) \\
+2 & $R(0,2)$ & 3 & 0.50000000 & 1.732051 & 0.792481 & $+0.092268$ & Lean & Labib \& Russo \cite{LR} (exact) \\
+3 & $R(0,3)$/base & 4 & 0.42061984 & 1.587401 & 0.666667 & $+0.012887$ & Lean & Labib \& Russo \cite{LR} (exact) \\
+4$^*$ & not $R(t,s)$ & 7 & 0.44281094 & 1.626577 & 0.701839 & $+0.035078$ & \texttt{stabrank} & \cite{LR,P26}; $R(0,4)=8$ \\
+5 & $R(1,2)$ & 10 & 0.41918065 & 1.584893 & 0.664386 & $+0.011448$ & Lean & \texttt{stabrank} PR~\#171/\#194 \cite{SR}; \cite{P26} \\
+6 & $R(1,3)$/$4\times 4$ & 16 & 0.42061984 & 1.587401 & 0.666667 & $+0.012887$ & $R(t,s)$ & \cite{LR,SR} \\
+7 & $R(2,1)$/$4\times 7$ & 28 & 0.43330047 & 1.609670 & 0.686765 & $+0.025568$ & $R(t,s)$ & matches $4\times 7$ tensor \\
+8 & $R(2,2)$ & 36 & 0.40773244 & 1.565085 & 0.646241 & $0.000000$ & Lean & Pullagurla \cite{P26}; 1st Lean proof \\
+9$^\dagger$ & $R(2,3)$ & 67 & 0.42525291 & 1.595501 & 0.674010 & $+0.017520$ & $R(t,s)$ & note $4^3=64 < 67$ \\
+10 & $R(3,1)$ & 92 & 0.41159093 & 1.571733 & 0.652356 & $+0.003858$ & Lean & Pullagurla \cite{P26}; 1st Lean proof \\
+11 & $R(3,2)$ & 139 & 0.40832289 & 1.566100 & 0.647176 & $+0.000590$ & $R(t,s)$ & new $R(t,s)$ bound \\
+12 & $R(4,0)$ & 256 & 0.42061984 & 1.587401 & 0.666667 & $+0.012887$ & $R(t,s)$ & equals $4^4$ \\
+13 & $R(4,1)$ & 323 & 0.40454198 & 1.559608 & 0.641184 & $-0.003190$ & Lean & New --- 1st beat over \cite{P26} \\
+15 & $R(5,0)$ & 835 & 0.40823815 & 1.565954 & 0.647042 & $+0.000506$ & Lean & New --- beats \texttt{stabrank} \\
+16 & $R(5,1)$ & 1,211 & 0.40387324 & 1.558463 & 0.640124 & $-0.003859$ & Lean & New --- beats \cite{P26} \\
+18 & $R(6,0)$ & 2,881 & 0.40282600 & 1.556671 & 0.638464 & $-0.004906$ & Lean & New --- beats \cite{P26} \\
+19 & $R(6,1)$ & 4,790 & 0.40598038 & 1.562075 & 0.643464 & $-0.001752$ & $R(t,s)$ & New --- beats \cite{P26} \\
+\textbf{21} & $\mathbf{R(7,0)}$ & \textbf{10,552} & \textbf{0.40154860} & \textbf{1.554488} & \textbf{0.636439} & $\mathbf{-0.006184}$ & \textbf{Lean} & \textbf{New --- unique global optimum} \\
+24 & $R(8,0)$ & 40,750 & 0.40259923 & 1.556283 & 0.638105 & $-0.005133$ & $R(t,s)$ & New --- curve turns back up \\
+\bottomrule
+\end{tabular}
+\caption{Selected product stabilizer-rank upper bounds for $\ket{N}^{\otimes m}$. $^*$Not from $R(t,s)$. $^\dagger$At $m=9$, $4^3=64 < R(2,3)=67$.}
+\end{table}
+
+\section{Proof of Theorem~\ref{thm:main} (three elementary steps)}
+
+\paragraph{Step 1: Four single-qutrit stabilizer atoms.}
+Set $B := (-1,-1,-1)^\top$ and $P(k) := A + \omega^k B$ for $k\in\F_3$. Using $[y=2]\equiv 2y^2+y\pmod 3$ and $1+\omega+\omega^2=0$:
+\begin{itemize}
+\item $B = (-1)(1,1,1)^\top$ ($k=1, x_0=[0], W=[[1]], Q=[[0]], \ell=[0]$),
+\item $P(0) = (0,0,-3)^\top = (-3)\ket{2}$ ($k=0, x_0=[2], W=[]$),
+\item $P(1) = (1-\omega,1-\omega,-2-\omega)^\top = (1-\omega)(1,1,\omega^2)^\top$ ($k=1, x_0=[0], W=[[1]], Q=[[1]], \ell=[2]$),
+\item $P(2) = (1-\omega^2,1-\omega^2,-2-\omega^2)^\top = (2+\omega)(1,1,\omega)^\top$ ($k=1, x_0=[0], W=[[1]], Q=[[2]], \ell=[1]$).
+\end{itemize}
+In particular, $A = P(0)-B$ gives $\chp(\ket{N})\le 2$.
+
+\paragraph{Step 2: Triple-copy phase averaging.}
+For each $k\in\F_3$, averaging $P(u)\otimes P(u)\otimes P(u+k)$ over $u\in\F_3$ cancels degrees $1$ and $2$ in $\omega^u$:
+\[
+\Psi_3(k) := A^{\otimes 3} + \omega^k B^{\otimes 3} = \frac{1}{3}\sum_{u\in\F_3} P(u)\otimes P(u)\otimes P(u+k).
+\]
+Thus $\Psi_3(k)$ is a sum of $3$ pure product stabilizer states, and $A^{\otimes 3}=\Psi_3(0)-B^{\otimes 3}$ recovers $\chp(\ket{N}^{\otimes 3})\le 4$.
+
+\paragraph{Step 3: Outer phase average, inclusion--exclusion deduplication, and term count.}
+Partition $m=3t+s$ qutrits into $n=t+s$ blocks: $(X_i,Y_i)=(A^{\otimes 3},B^{\otimes 3})$ for $i<t$ and $(A,B)$ for $t\le i<n$. Let $Z_i(k):=X_i+\omega^k Y_i$. Averaging over $k\in\F_3$ selects $3\mid |S|$:
+\[
+A^{\otimes m} = \frac{1}{3}\sum_{k\in\F_3}\bigotimes_{i\in[n]} Z_i(k) - \sum_{\substack{S\subseteq [n]\\ |S|\ge 3,\, 3\mid |S|}}\Bigl(\bigotimes_{i\notin S} X_i\Bigr)\Bigl(\bigotimes_{i\in S} Y_i\Bigr).
+\]
+Substituting $X_i = Z_i(0)-Y_i$ for $i\notin S$, expanding over $U\subseteq [n]\setminus S$, and collecting identical subsets $T=S\cup U$ gives
+\[
+-\sum_{\substack{S\subseteq [n]\\ |S|\ge 3,\, 3\mid |S|}}\bigotimes_{i\notin S}(Z_i(0)-Y_i)\bigotimes_{i\in S} Y_i = \sum_{\substack{T\subseteq [n]\\ |T|\ge 3}} c(|T|)\Bigl(\bigotimes_{i\notin T} Z_i(0)\Bigr)\Bigl(\bigotimes_{i\in T} Y_i\Bigr),
+\]
+where $c(u) := -\sum_{3\le k\le u,\, 3\mid k}\binom{u}{k}(-1)^{u-k}$ has initial values $c(0..10)=(0,0,0,-1,4,-10,19,-28,28,-1,-80)$. Expanding each surviving triple block $\Psi_3(\cdot)$ into $3$ product states yields $3^{t+1}$ outer terms plus $\sum_{j,l}\mathbf{1}[(t-j)+(s-l)\ge 3]\binom{t}{j}\binom{s}{l}3^j$ correction terms, proving~(a).
+
+For $s=0$ and $t\ge 3$, $R(t,0)=3^{t+1}+4^t - \bigl[3^t + t\,3^{t-1} + \tfrac{1}{2}t(t-1)\,3^{t-2}\bigr]$; multiplying by~$2$ gives $2R(t,0) = 2\cdot 4^t - (t+9)(t-4)3^{t-2}$, proving~(b). At $t=7$, $R(7,0)=16{,}384-5{,}832=10{,}552$ (saving $35.6\%$ of naive $4^7$ terms), proving~(c).
+
+For all $m\in\N$, write $m=21q+r$ ($0\le r\le 20$). Submultiplicativity gives $\chi(\ket{N}^{\otimes m})\le \chp(\ket{N}^{\otimes m})\le 10552^q\cdot 2^{20}$, so $(\log_b\chp)/m \le \log_b(10552)/21 + (20\log_b 2)/m$ for $b\in\{2,3\}$; taking $\limsup_{m\to\infty}$ yields~(d). Exact kernel-checked integer inequalities $2^{1054}<3^{665}$, $10552^{289}<3^{2437}$, $10552^{397}<2^{5306}$, $10552\cdot 10^{126}<1554488^{21}$, and $3^{2749}<10552^{326}$ certify the stated decimals without floating-point arithmetic. \qed
+
+\section{Machine-checked Lean 4 and Python verification}
+All claims in Theorem~\ref{thm:main} are formalized in \texttt{LeanProofs/NorrellProductFamily.lean} (1,489~lines, 75,249~bytes, SHA-256 \texttt{9847007bd1a84a69c2a50d7113a4e5ba9000d38997227c708472d7dede345987}) against unmodified \texttt{unitaryfoundation/stabrank} commit \texttt{f8b92ba73075de7b5b7e0ef1a1719ea0efb205a7} under \texttt{leanprover/lean4:v4.29.1}. \texttt{lake build LeanProofs.NorrellProductFamily} completes in 4.4\,s (3,318~jobs, exit~0, 0~module warnings, 0~\texttt{sorry}, 0~\texttt{native\_decide}), and all 46 audited declarations report \texttt{\#print axioms} subsets of \texttt{[propext, Classical.choice, Quot.sound]}.
+
+Independent verification is provided by (1)~\texttt{verify\_norrell\_product\_family.py} (Python~3.9 stdlib only, zero floats, 1.82\,s: exhaustive $3^m$ checks for $m\in\{1,2,3,4\text{ [LR]},5,8,10\}$, lossless orbit verification for $m\in\{11,12,13,15,16,18,19,21,24\}$ covering all $3^{21}=10{,}460{,}353{,}203$ states, $64$ raw $10{,}552$-term probes on $\F_3^{21}$, Proposition~\ref{prop:opt}, \texttt{N-m5-upper-10.json} audit, and $6$ rejected negative controls), and (2)~upstream \texttt{validate\_bounds.py} (\texttt{2 of 2 valid}) and \texttt{stabrank\_verify.py} passing draft \texttt{N-m8-upper-36.json} symbolically at \texttt{tier=verified} (8.36\,s).
+
+\section{Scope, limitations, and AI disclosure}\label{sec:scope}
+Theorem~\ref{thm:main} is fully verified in Lean~4. Proposition~\ref{prop:opt} and the \texttt{N-m5-upper-10.json} pure-product inspection are verified in exact-integer Python only. The deduplicated family $R(t,s)$ was surfaced inside a local CPU research workflow run by the author, and substantial portions of the text, Lean proofs, and Python scripts were drafted with AI assistance under the author's direction. Every formal claim was independently verified by the Lean~4.29.1 kernel and exact zero-float arithmetic. Preprint, not peer reviewed.
+
+\begin{thebibliography}{99}
+\bibitem{BSS} S.~Bravyi, G.~Smith, and J.~A.~Smolin, \emph{Trading classical and quantum computational resources}, Phys.\ Rev.\ X \textbf{6} (2016), 021043. \texttt{doi:10.1103/PhysRevX.6.021043}.
+\bibitem{G} D.~Gross, \emph{Hudson's theorem for finite-dimensional quantum systems}, J.\ Math.\ Phys.\ \textbf{47} (2006), 122107. \texttt{doi:10.1063/1.2393152}.
+\bibitem{HDM} E.~Hostens, J.~Dehaene, and B.~De~Moor, \emph{Stabilizer states and Clifford operations for systems of arbitrary dimensions and modular arithmetic}, Phys.\ Rev.\ A \textbf{71} (2005), 042315. \texttt{doi:10.1103/PhysRevA.71.042315}.
+\bibitem{HV} M.~Howard and J.~Vala, \emph{Qudit versions of the qubit $\pi/8$ gate}, Phys.\ Rev.\ A \textbf{86} (2012), 022316. \texttt{doi:10.1103/PhysRevA.86.022316}.
+\bibitem{KS} L.~Kocia and M.~Sarovar, \emph{Classical simulation of quantum circuits using fewer Gaussian eliminations}, Phys.\ Rev.\ A \textbf{103} (2021), 022603. \texttt{doi:10.1103/PhysRevA.103.022603}.
+\bibitem{LR} F.~Labib and V.~Russo, \emph{Stabilizer rank bounds for magic-state orbits}, \texttt{arXiv:2605.28586v1} (May 2026).
+\bibitem{LZ} Y.~Liu and H.~Zhou, \emph{Exponential lower bounds on exact stabilizer rank of magic states}, \texttt{arXiv:2612.02236v1} (2026).
+\bibitem{P26} A.~R.~Pullagurla, \emph{A 36-term product stabilizer decomposition of eight copies of the qutrit Norrell state, and $\gN \le (1+\log_3 2)/4$}, Zenodo preprint, 4~December 2026. \texttt{doi:10.5281/zenodo.24829791}.
+\bibitem{QPG} H.~Qassim, H.~Pashayan, and D.~Gosset, \emph{Improved upper bounds on the stabilizer rank of magic states}, Quantum \textbf{5} (2021), 606. \texttt{doi:10.22331/q-2021-12-20-606}.
+\bibitem{SR} Unitary Foundation, \emph{stabrank: tools for stabilizer-rank bounds on quantum magic states}, \url{https://github.com/unitaryfoundation/stabrank}, commit \texttt{f8b92ba} (accessed 8~December 2026); PR~\#171 (17~Oct 2026) and PR~\#194 (15~Nov 2026).
+\bibitem{VMGE} V.~Veitch, S.~A.~H.~Mousavian, D.~Gottesman, and J.~Emerson, \emph{The resource theory of stabilizer quantum computation}, New J.\ Phys.\ \textbf{16} (2014), 013009. \texttt{doi:10.1088/1367-2630/16/1/013009}.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,52 @@
+{
+  "status": "pass",
+  "date": "2026-12-14",
+  "scope": "Independent exact replay and finite certificate audit; no global rank-optimality, universal RACR, or consistent controller-speedup claim",
+  "evidence": {
+    "baseline_input_integrity.json": {
+      "sha256": "bb5d707a0773357cfac9735a4a1cf4ac198af23d3bd8b28bb06cfe313e6c896f"
+    },
+    "baseline_replay/replay_logs/summary.json": {
+      "sha256": "529451d9466e2e5fb0c3da54fc7f7a85c12a8e77e5bb0c75998ff08466a608d1"
+    },
+    "projection_gate/receipt.json": {
+      "sha256": "8dc57f170918d580e3fd4a01c54284739d253235d560a364f570c206ac6c0600"
+    },
+    "inherited_blocks/receipt.json": {
+      "sha256": "b7cb8cd86c461ab8158ef38d57e8f0e03625dd9229857044461dd7401f7f4ea1"
+    },
+    "fiber_rewrite/receipt.json": {
+      "sha256": "b5097ebefcf9d25892d6394d636e4dc66bd340fc2379522e2aca9ac2e3ef7da6"
+    },
+    "fiber_witnesses/receipt.json": {
+      "sha256": "1462ffb343df22df5666d1134e2d8040f701141adabcc2066e79d784bb27ff99"
+    },
+    "controller_review.json": {
+      "sha256": "6a86da8b8628401cc71a14b1f63e6a657a4eabe1e82388ea43b9ef2875ceadd9"
+    },
+    "controller_certificate_replay.json": {
+      "sha256": "3b1ef1e798cbeef99ce3d171944bcc0a0e07465f82b176d634f01cd0015fb62b"
+    },
+    "composition_audit.json": {
+      "sha256": "287322104a83cfbbd71501a4a1d885167b728b254d1e70bd7d57ccb6cb15d7ef"
+    }
+  },
+  "baseline_files_checked": 98,
+  "baseline_stages_passed": 9,
+  "positive_lean_files": 5,
+  "explicit_new_full_witnesses_verified": 5,
+  "inherited_phases_lean_checked": 9,
+  "controller_certificates_checked": 3240,
+  "controller_distinct_task_certificate_pairs_replayed": 376,
+  "controller_budget_curve_points_recomputed": 126,
+  "compact_generators_checked": 17,
+  "composition_variants_recomputed": 6,
+  "proposals_in_each_variant": 12622,
+  "residue_potential_inequalities_checked": 2100,
+  "final_improved_sizes_through_1000": 659,
+  "second_generation_improvements_over_first": 456,
+  "eventual_threshold": 122,
+  "eventual_period": 21,
+  "eventual_growth": 10552,
+  "uniform_remainder_bound": 7671
+}

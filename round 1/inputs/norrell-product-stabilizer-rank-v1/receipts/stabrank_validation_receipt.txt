@@ -1,0 +1,19 @@
+=== Upstream validate_bounds.py (schema/bound.schema.json + tier_requirements) ===
+OK    N-m8-upper-36.json
+OK    N-m10-upper-92.json
+
+2 of 2 valid
+
+=== Upstream stabrank_verify.py ===
+PASS  N-m8-upper-36.json  chi(|N>^8) <= 36
+      tier=verified  36 stabilizer terms reproduce |N>^{ot 8}, checked symbolically
+      implied gamma <= 0.4077
+PASS  N-m10-upper-92.json  chi(|N>^10) <= 92
+      tier=cited  no decomposition supplied; recorded as cited and cannot set a record
+      implied gamma <= 0.4116
+Elapsed: 8.59s
+
+=== File sizes vs 512 KiB footprint cap ===
+-rw-r--r--@ 1 chrishunt  staff   1.2K Dec  8 21:39 /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/phase2_audit/release_bundle/stabrank_pr/bounds/N-m10-upper-92.json
+-rw-r--r--@ 1 chrishunt  staff    67K Dec  8 21:39 /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/phase2_audit/release_bundle/stabrank_pr/bounds/N-m8-upper-36.json
+-rw-r--r--@ 1 chrishunt  staff    73K Dec  8 21:15 /Users/chrishunt/Claude-COTW/projects/on-device-research-lab/missions/p-vs-np/phase2_audit/stabrank/lean_proofs/LeanProofs/NorrellProductFamily.lean

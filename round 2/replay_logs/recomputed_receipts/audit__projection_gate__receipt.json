@@ -1,0 +1,270 @@
+{
+  "status": "pass",
+  "scope": "two-column Norrell support; exact integer-encoded Q(omega) amplitude and projection arithmetic",
+  "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+  "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+  "generator_sha256": "e7f053b10b2ff7e634c8d8008501f72ecd997a5759fea1e324de0319082e0772",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "lean_sha256": "eb5ce74654df70fd3394d86b233c8e3df03eb5e3b2c1ccdb698940957ca89410",
+  "lean_returncode": 0,
+  "engine_operations_including_certificate_construction": 1165,
+  "engine_peak_bits": 3,
+  "basis_order": [
+    "AA",
+    "AB",
+    "BA",
+    "BB"
+  ],
+  "coefficient_order": [
+    "Re(c1)",
+    "Re(c2)",
+    "Omega(c1)",
+    "Omega(c2)"
+  ],
+  "columns": [
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        -1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  ],
+  "matrix": [
+    [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "-1",
+      "-1",
+      "1"
+    ],
+    [
+      "1",
+      "-1",
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "-1",
+      "-1",
+      "1"
+    ],
+    [
+      "1",
+      "-1",
+      "-1",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "1",
+      "-1"
+    ],
+    [
+      "-1",
+      "1",
+      "0",
+      "-1"
+    ]
+  ],
+  "retained_rows": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "good_target": [
+    "3",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-3",
+    "0"
+  ],
+  "false_target": [
+    "3",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "3",
+    "0"
+  ],
+  "projected_point_for_both_targets": [
+    "1",
+    "2",
+    "-1",
+    "1"
+  ],
+  "projected_residual_for_both": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "full_residual_good": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "full_residual_false": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-6",
+    "0"
+  ],
+  "row_lifting_matrix": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "-1",
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "-1",
+      "0",
+      "-1"
+    ]
+  ],
+  "false_target_left_annihilator": [
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0"
+  ],
+  "left_annihilator_times_matrix": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "left_annihilator_times_false_rhs": 6,
+  "negative_controls": {
+    "corrupt_lifting_certificate": {
+      "rejected": true,
+      "row_residual": [
+        "1",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    "zero_projection_false_full_target": {
+      "rejected": true,
+      "full_residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-6",
+        "0"
+      ]
+    },
+    "corrupt_lean_statement": {
+      "rejected": true,
+      "returncode": 1
+    }
+  },
+  "nonclaims": [
+    "No global RACR convergence or speed theorem",
+    "No stabilizer-rank theorem",
+    "No new Norrell rank bound"
+  ]
+}

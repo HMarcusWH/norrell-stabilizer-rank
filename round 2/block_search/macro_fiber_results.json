@@ -1,0 +1,82 @@
+{
+  "scope": "Every support of weighted cost below the reference in {Z3(0),Z3(1),Z3(2),B3}^2. Supports of size<=4 suffice because the macro tensor space has dimension4 over Q(omega); dependent supports can lose a term without increasing positive cost. This is not exhaustive over all4^6 physical atoms.",
+  "results": [
+    {
+      "outside_B_blocks": 2,
+      "target_A3_B3_coordinates": [
+        0,
+        -1,
+        -1,
+        2
+      ],
+      "reference_cost": 7,
+      "supports_checked": 28,
+      "lower_cost_support_domain": 28,
+      "new_representation": null,
+      "all_rejections_have_exact_left_certificates": true
+    },
+    {
+      "outside_B_blocks": 3,
+      "target_A3_B3_coordinates": [
+        -1,
+        3,
+        3,
+        -3
+      ],
+      "reference_cost": 16,
+      "supports_checked": 359,
+      "lower_cost_support_domain": 359,
+      "new_representation": null,
+      "all_rejections_have_exact_left_certificates": true
+    },
+    {
+      "outside_B_blocks": 4,
+      "target_A3_B3_coordinates": [
+        4,
+        -6,
+        -6,
+        3
+      ],
+      "reference_cost": 16,
+      "supports_checked": 359,
+      "lower_cost_support_domain": 359,
+      "new_representation": null,
+      "all_rejections_have_exact_left_certificates": true
+    },
+    {
+      "outside_B_blocks": 5,
+      "target_A3_B3_coordinates": [
+        -10,
+        9,
+        9,
+        0
+      ],
+      "reference_cost": 16,
+      "supports_checked": 359,
+      "lower_cost_support_domain": 359,
+      "new_representation": null,
+      "all_rejections_have_exact_left_certificates": true
+    }
+  ],
+  "encabulator_operations": 189010,
+  "cpu_seconds": 0.209152798,
+  "route": [
+    {
+      "action": "observe",
+      "decision": "Prior <=3-coordinate obstruction does not cover two triple blocks"
+    },
+    {
+      "action": "project",
+      "basis": "A3,B3 on each of two macro blocks",
+      "validity": "Every macro atom has a separately proven physical three-site decomposition"
+    },
+    {
+      "action": "exact_support_search",
+      "decision": "Exhaust weighted supports below each incumbent"
+    },
+    {
+      "action": "retain",
+      "disposition": "exact restricted obstruction if every support rejected"
+    }
+  ]
+}

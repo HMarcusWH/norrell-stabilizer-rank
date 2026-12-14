@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/HMarcusWH/Riemann-Encabulator-2",
+  "commit": "f8169b150b069919f16097961994059162c61d1e",
+  "source_files": [
+    {
+      "path": "companions/discovery/discover.py",
+      "sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+      "url": "https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/f8169b150b069919f16097961994059162c61d1e/companions/discovery/discover.py",
+      "raw_url": "https://raw.githubusercontent.com/HMarcusWH/Riemann-Encabulator-2/f8169b150b069919f16097961994059162c61d1e/companions/discovery/discover.py"
+    },
+    {
+      "path": "companions/theorems/src/lib.rs",
+      "sha256": "7727f4f961763ddcaa496b85d3836d669220ec1ba6909a65a1112bf8e0959649",
+      "url": "https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/f8169b150b069919f16097961994059162c61d1e/companions/theorems/src/lib.rs",
+      "raw_url": "https://raw.githubusercontent.com/HMarcusWH/Riemann-Encabulator-2/f8169b150b069919f16097961994059162c61d1e/companions/theorems/src/lib.rs"
+    },
+    {
+      "path": "research/theorems/formalize.py",
+      "sha256": "a646e3864a338151d98add03ecde777f84bb359a41cd97dcd27940c36209a803",
+      "url": "https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/f8169b150b069919f16097961994059162c61d1e/research/theorems/formalize.py",
+      "raw_url": "https://raw.githubusercontent.com/HMarcusWH/Riemann-Encabulator-2/f8169b150b069919f16097961994059162c61d1e/research/theorems/formalize.py"
+    }
+  ],
+  "license_url": "https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/f8169b150b069919f16097961994059162c61d1e/LICENSE",
+  "notice_url": "https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/f8169b150b069919f16097961994059162c61d1e/NOTICE"
+}

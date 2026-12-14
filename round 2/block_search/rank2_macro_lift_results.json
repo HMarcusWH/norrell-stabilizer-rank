@@ -1,0 +1,1069 @@
+{
+  "schema": "norrell-rank2-two-macro-refinement/v1",
+  "source_witness": "N-m33-rank2-upper-2383468-compact.json",
+  "source_sha256": "4f57e1fb108ee48be968adcaa7cbef65a3641aa25f883377c1d5c0ff21fc725a",
+  "source_count": 2383468,
+  "copies": 33,
+  "best": {
+    "inside_blocks": [
+      0,
+      1
+    ],
+    "normalized_target_classes": 28,
+    "outside_masks": 511,
+    "saving": 0,
+    "rank_bound": 2383468,
+    "rewrites": []
+  },
+  "pair_results": [
+    {
+      "inside_blocks": [
+        0,
+        1
+      ],
+      "normalized_target_classes": 28,
+      "outside_masks": 511,
+      "saving": 0,
+      "rank_bound": 2383468,
+      "rewrites": []
+    },
+    {
+      "inside_blocks": [
+        0,
+        4
+      ],
+      "normalized_target_classes": 36,
+      "outside_masks": 511,
+      "saving": 0,
+      "rank_bound": 2383468,
+      "rewrites": []
+    },
+    {
+      "inside_blocks": [
+        0,
+        8
+      ],
+      "normalized_target_classes": 33,
+      "outside_masks": 511,
+      "saving": 0,
+      "rank_bound": 2383468,
+      "rewrites": []
+    },
+    {
+      "inside_blocks": [
+        4,
+        5
+      ],
+      "normalized_target_classes": 28,
+      "outside_masks": 511,
+      "saving": 0,
+      "rank_bound": 2383468,
+      "rewrites": []
+    },
+    {
+      "inside_blocks": [
+        4,
+        8
+      ],
+      "normalized_target_classes": 33,
+      "outside_masks": 511,
+      "saving": 0,
+      "rank_bound": 2383468,
+      "rewrites": []
+    },
+    {
+      "inside_blocks": [
+        8,
+        9
+      ],
+      "normalized_target_classes": 17,
+      "outside_masks": 511,
+      "saving": 0,
+      "rank_bound": 2383468,
+      "rewrites": []
+    }
+  ],
+  "normalized_targets": [
+    {
+      "reference": 1,
+      "normalized_target": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "tested": 0,
+      "domain": 0,
+      "operations": 0,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        1,
+        1,
+        -2
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1300,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62672,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        4,
+        0,
+        0,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62653,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        4,
+        3,
+        3,
+        -6
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62525,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -3,
+        -3,
+        3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62564,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        0,
+        3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62649,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        4,
+        -6,
+        -6,
+        3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        2,
+        0,
+        0,
+        3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62653,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        10,
+        -9,
+        -9,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1304,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62510,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        2,
+        0,
+        0,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62653,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1308,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        2,
+        3,
+        3,
+        -6
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62525,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        3,
+        3,
+        6
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62575,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -9,
+        -9,
+        9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        4,
+        3,
+        3,
+        12
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        10,
+        -18,
+        -18,
+        9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        3,
+        3,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62581,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        2,
+        -3,
+        -3,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62564,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        5,
+        -3,
+        -3,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62640,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        6,
+        6,
+        3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62581,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        8,
+        0,
+        0,
+        -9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62653,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        9,
+        9,
+        9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62640,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        8,
+        9,
+        9,
+        -18
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62525,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        9,
+        9,
+        18
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -27,
+        -27,
+        27
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 4,
+      "normalized_target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "tested": 7,
+      "domain": 7,
+      "operations": 106,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        -3,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62619,
+      "new": null
+    },
+    {
+      "reference": 4,
+      "normalized_target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "tested": 7,
+      "domain": 7,
+      "operations": 106,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        -3,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62641,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62662,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -3,
+        0,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62664,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        0,
+        -9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62653,
+      "new": null
+    },
+    {
+      "reference": 4,
+      "normalized_target": [
+        0,
+        1,
+        0,
+        -1
+      ],
+      "tested": 7,
+      "domain": 7,
+      "operations": 102,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        2,
+        -1,
+        -1
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1302,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        3,
+        -3,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62531,
+      "new": null
+    },
+    {
+      "reference": 4,
+      "normalized_target": [
+        0,
+        0,
+        1,
+        -1
+      ],
+      "tested": 7,
+      "domain": 7,
+      "operations": 102,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        1,
+        -2,
+        1
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1302,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -3,
+        3,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62533,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        0,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62652,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        3,
+        0,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62587,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        6,
+        0,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62629,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        9,
+        0,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62669,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        3,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62555,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        6,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62597,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        9,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62628,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -3,
+        0,
+        6
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62625,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -9,
+        0,
+        9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62583,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        4,
+        -6,
+        3,
+        12
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62575,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -18,
+        9,
+        18
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62575,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        4,
+        3,
+        -6,
+        3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62556,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        10,
+        0,
+        -9,
+        9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62551,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        19,
+        -9,
+        -9,
+        18
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62525,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        1,
+        -1,
+        2
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1302,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -1,
+        -1,
+        2
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62406,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        2,
+        -3,
+        0,
+        3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62585,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        2,
+        -6,
+        3,
+        3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62565,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        1,
+        -2,
+        4
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1304,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        9,
+        -9,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62527,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        0,
+        3,
+        -6
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62590,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        10,
+        9,
+        -18,
+        9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62556,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        28,
+        0,
+        -27,
+        27
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62551,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        1,
+        1,
+        4
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1304,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -3,
+        -3,
+        -6
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62581,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        2,
+        -3,
+        -3,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62640,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -9,
+        -9,
+        -9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62640,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        -18,
+        -18,
+        -9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        8,
+        36,
+        36,
+        9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    },
+    {
+      "reference": 7,
+      "normalized_target": [
+        0,
+        2,
+        2,
+        -1
+      ],
+      "tested": 28,
+      "domain": 28,
+      "operations": 1304,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        1,
+        3,
+        3,
+        -3
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62567,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        10,
+        0,
+        0,
+        -9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62653,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        19,
+        -9,
+        -9,
+        -9
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62640,
+      "new": null
+    },
+    {
+      "reference": 16,
+      "normalized_target": [
+        28,
+        -27,
+        -27,
+        0
+      ],
+      "tested": 359,
+      "domain": 359,
+      "operations": 62573,
+      "new": null
+    }
+  ],
+  "normalized_target_count": 75,
+  "encabulator_operations": 3830150,
+  "support_checks": 22179,
+  "cpu_seconds": 4.570907194,
+  "scope": "Bounded six-coordinate refinement of the supplied compact33-copy witness.\n\nOnly nonempty outside-B masks; six symmetry-representative triple pairs.\nNormalize macro targets, cache them, and solve all cheaper16-column supports.\nThe two-triple macro space has dimension4 over Q(omega), so supports<=4\nsuffice within this dictionary. The physical dictionary is not exhausted.\n",
+  "validity": "Each replacement is exact in four formal X/Y coordinates. Distinct nonempty outside-B masks have disjoint physical supports and cannot meet the outer all-P term. Expand each Z3(k) by its verified three-term primitive."
+}

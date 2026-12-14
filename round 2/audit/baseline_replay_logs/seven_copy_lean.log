@@ -1,0 +1,14 @@
+{
+  "witness_sha256": "f2c42f9bfa77a13025e847a6d7122543026863b194079ce9ffaf807dde2c51d5",
+  "lean_source_sha256": "d45f5248edd001b631a09c74ace19ccf384e60218572c830dec5deecb4d9290d",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "returncode": 0,
+  "copies": 7,
+  "term_count": 26,
+  "denominator": 27,
+  "quantified_qutrit_amplitudes": 2187,
+  "exhausted_boolean_patterns": 128,
+  "method": "Kernel-checked decide on all Boolean patterns, instantiated for every Fin 2187 basis index; no native_decide",
+  "scope": "Exact finite amplitude identity in explicit Eisenstein arithmetic; no IsStab or stabilizer-rank formalization",
+  "emitter": "Task-specific adapter, separate from Encabulator's existing emitter"
+}

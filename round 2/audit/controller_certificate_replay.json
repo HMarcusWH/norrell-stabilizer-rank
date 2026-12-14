@@ -1,0 +1,220 @@
+{
+  "status": "pass",
+  "generator_sha256": "8135841dbbdcd3acd9e41269421ec108bc9b2ce3e7a0721283f8acd68180f1df",
+  "frozen_source_sha256": "d7de62d312911d0c4abffcdd700fd334be50a8f816fd279d5d6f5ffd5d4ae75d",
+  "evaluation_results_sha256": "bbcf2f9b3e71a58ab0ad77d735828e5b66b30e690ca16f2c72df7dd1b6cda6f3",
+  "trace_sha256": {
+    "trace_r0_anchor.jsonl": "ac80a7d96332300d4d809edb13ba1f57b4c4fbfe2efa6db4c0e7d2e01c434bcc",
+    "trace_r0_fixed_modular.jsonl": "bc9630b9709f29d465a4b045d1278cc4f22d304ed4605643f710f9db7eeb7aef",
+    "trace_r0_fixed_projected.jsonl": "c637f14ba205988c2d18edf9824b32c9362d29466db3ca0af854554291350626",
+    "trace_r0_greedy.jsonl": "ad3f6f3e3996d6461fc556bc636d2fbfd6d61fafc84630d17f6a0f22cd535153",
+    "trace_r0_racr.jsonl": "f7f2efe38f2a699e84dd6135eaea11be54c81f70e943a1885213dc2579c9d618",
+    "trace_r0_racr_no_memory.jsonl": "cdd650b13b2be475ec7e02f5494c690ca2946bc371df9cdeb66f7a7eadb75f74",
+    "trace_r1_fixed_modular.jsonl": "9a1f2afb1a03ca160e30126b82476897df6e2a82df2f1a9aa72f162a1a68ffba",
+    "trace_r1_fixed_projected.jsonl": "707e6fe689fef5cde0c1065a57f0e2c18c48fe89d3f4f791ab06bf3827bb0dd1",
+    "trace_r1_greedy.jsonl": "3b42ebd745deef7a9987ac5f67eb5793d306ae4f6b05a095f1252c0f64e33414",
+    "trace_r1_racr.jsonl": "8a5bb6a6e21a62b47ccdfbabb5a50c938fabc8785ccdbae49b78b7ea207d1120",
+    "trace_r1_racr_no_memory.jsonl": "7d70c44496b4dde818354e43305a141401f68174d1b14e24566dc5e766bbe3f4",
+    "trace_r1_anchor.jsonl": "076a3d05a1d0eba811b49c059351ed71394a87030a519f3f6635687c5afc267e",
+    "trace_r2_fixed_projected.jsonl": "100f6397b73d3c152755493742b75507fd26c52cc35b0507d89e1a36f1c2251f",
+    "trace_r2_greedy.jsonl": "eb3a7bd913c4dde338921959b78f36c5c88ad53af872a375ce55f8c9eedd749e",
+    "trace_r2_racr.jsonl": "cf09ee3672e6893c371a2796b5f5c9f594d02bf354d83ba1dd367ec30767b7aa",
+    "trace_r2_racr_no_memory.jsonl": "6f2ef5921c5cdff759978f0bdc5097943b0f37983658986600fc0512c647b008",
+    "trace_r2_anchor.jsonl": "e86300f4c667bc0e02fe0d12453c8e93b6d729aa7f13ca87c520dd862e7e5f85",
+    "trace_r2_fixed_modular.jsonl": "172566ea2c180c6de4669e9dc515dcc9683f89e908cdfe313687e90f6f597bdc"
+  },
+  "emitted_certificates_checked": 3240,
+  "distinct_task_certificate_pairs_replayed": 376,
+  "certificate_kind_counts": {
+    "left": 1026,
+    "point": 846,
+    "modular": 1368
+  },
+  "distinct_certificate_kind_counts": {
+    "left": 211,
+    "point": 47,
+    "modular": 118
+  },
+  "native_tasks": 180,
+  "task_truth_counts": {
+    "INFEASIBLE": 133,
+    "FEASIBLE": 47
+  },
+  "policy_route_and_memory_transitions_replayed": 3240,
+  "budget_curve_points_recomputed": 126,
+  "all_outcome_counts_agree": true,
+  "all_budget_curves_agree": true,
+  "all_cold_start_charges_agree": true,
+  "all_per_task_native_caps_respected": true,
+  "racr_to_fixed_modular_cpu_ratios_by_repetition": [
+    0.9426291082923212,
+    0.9659169282316539,
+    1.1708538049526844
+  ],
+  "scope": "Offline independent certificate arithmetic and trace/accounting replay; not an independent hardware timing experiment",
+  "cpu_seconds": 0.291786602,
+  "arms": [
+    {
+      "repetition": 0,
+      "policy": "anchor",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 0,
+      "policy": "fixed_modular",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 0,
+      "policy": "fixed_projected",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 0,
+      "policy": "greedy",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 0,
+      "policy": "racr",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 0,
+      "policy": "racr_no_memory",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 1,
+      "policy": "fixed_modular",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 1,
+      "policy": "fixed_projected",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 1,
+      "policy": "greedy",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 1,
+      "policy": "racr",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 1,
+      "policy": "racr_no_memory",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 1,
+      "policy": "anchor",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 2,
+      "policy": "fixed_projected",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 2,
+      "policy": "greedy",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 2,
+      "policy": "racr",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 2,
+      "policy": "racr_no_memory",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 2,
+      "policy": "anchor",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    },
+    {
+      "repetition": 2,
+      "policy": "fixed_modular",
+      "outcomes": {
+        "INFEASIBLE": 133,
+        "FEASIBLE": 47
+      },
+      "all_certificates_pass": true
+    }
+  ]
+}

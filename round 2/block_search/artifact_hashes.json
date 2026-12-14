@@ -1,0 +1,113 @@
+{
+  "note": "Final current-state hashes. These are not asserted to be historical pre-second-generation hashes.",
+  "files": [
+    {
+      "path": "N-m11-fiber-upper-138.json",
+      "sha256": "c212d95b2366a14112c6a56c19749c774c483cbb4668fe3aa97cd613676148c8"
+    },
+    {
+      "path": "N-m12-fiber-upper-230.json",
+      "sha256": "9571f3f091bf943f525eb07cb8dd479054f2100231a9ffbc3713715760ca9cee"
+    },
+    {
+      "path": "N-m13-fiber-upper-322.json",
+      "sha256": "678829a9c6f8e3a24c77ccb67f394aba74a249b6a40a4db5801031cb0a8601b3"
+    },
+    {
+      "path": "N-m16-fiber-upper-1198.json",
+      "sha256": "afb5e15f7fa3f5100e80b4a05c44fff3fe33b29aebeda6f223b6814146f172bb"
+    },
+    {
+      "path": "N-m19-fiber-upper-4684.json",
+      "sha256": "702c9a7d4db658547bc89c07febe15203e518b8d13d316668c9b63b24da329b4"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e8fd8ac2fd1904bab6f9ef5fb6a5101c51d790c9b97e56ca578ae078f0424f69"
+    },
+    {
+      "path": "compact_construction_certificates.json",
+      "sha256": "b1ae3ef1e48b60ddc7e09e419fa6d8b44759220578429c2f805cf312330335d4"
+    },
+    {
+      "path": "composition_results.json",
+      "sha256": "1102e919f6a81df134d4d2eab91430681bf503d3e6ab4754046c7bc7d1aa59b6"
+    },
+    {
+      "path": "compositions.py",
+      "sha256": "793105ee746ac4b476df3536c3707c9c869f72a5e281203ebf473c5ad41c4d26"
+    },
+    {
+      "path": "exact.py",
+      "sha256": "07c7ec542c00f72f67456f1f7a944687edadec02a67a5d7b843b7f4acff190ed"
+    },
+    {
+      "path": "fiber_refinement.py",
+      "sha256": "c70eb23bcdbd5a8ade333a5839f7d35f1314ce15f6a8cc24bb4092bfcff5b7d6"
+    },
+    {
+      "path": "fiber_refinement_results.json",
+      "sha256": "cb30cda54364f2c4c4201aa43cd95e0f23b32548ccd721064fb4a5b9fc9edc99"
+    },
+    {
+      "path": "inherited_block_results.json",
+      "sha256": "6fb0ea9afe5223afd8c1c76e04e4027e500d21dba6220a438ff6f2fe071a242f"
+    },
+    {
+      "path": "inherited_blocks.py",
+      "sha256": "a4f5f97591f3f1be1157b55dcae3388f4c9be8bb7a7a2aaf2d9c51a873e9ff06"
+    },
+    {
+      "path": "macro_fiber_results.json",
+      "sha256": "4914cd9dd5a31100abb4f1c965c21c98d359fe991b8d7724aaf4da1a6705dba5"
+    },
+    {
+      "path": "macro_fibers.py",
+      "sha256": "3911d8604a49c4d87ae2c9067431f5d040cc5956af565f37b7a81dc6d73d67c7"
+    },
+    {
+      "path": "rank2_macro_lift.py",
+      "sha256": "69de3ce356a413c8b3a38800b5916d034f64cc58cad7d66969b3794c05eda8f5"
+    },
+    {
+      "path": "rank2_macro_lift_results.json",
+      "sha256": "e35f641e7c803e6f8f07396b42a416f3ad5c89c42f67459308606c2a3f39d04a"
+    },
+    {
+      "path": "second_generation.py",
+      "sha256": "a24c8fb64832c5c151fce2e6680d4525d2a8419b8c6c44a5046141e7205b7624"
+    },
+    {
+      "path": "second_generation_catalogue.json",
+      "sha256": "a37e5bc716d50fcf742dfbfb42f5f04e5a869b1c2f4073d97aa812f4f114e326"
+    },
+    {
+      "path": "second_generation_composition_results.json",
+      "sha256": "29cdb115d6d740f31d4eaabf0ea969ce727de892541edd19e359ec67889ba868"
+    },
+    {
+      "path": "source_manifest.json",
+      "sha256": "067bf11096e72e9bf29f1d6ad2dae7d2527ea239dddb70e45286bdc9b6defe4c"
+    },
+    {
+      "path": "tensor_envelope.csv",
+      "sha256": "b2bfe1804d8bda6549da058b78fee5416aeb41a8886d9bcad2c81467eecef985"
+    },
+    {
+      "path": "tensor_envelope_final.csv",
+      "sha256": "d49e0cde9e750d47c16fa5bb9add80ebdfcdd0a7cccefcfbce333f69586fa99a"
+    },
+    {
+      "path": "unequal_macro_receipt.json",
+      "sha256": "759e8df138a12e2aa51fdea6bb168c1778a31e018b8d3b71395eb3f25129bc19"
+    },
+    {
+      "path": "unequal_macro_results.json",
+      "sha256": "f1335fcf258d1a92c4bfdc1d6d2ed8b6648f17474b7b0e7edcc7597eff50757e"
+    },
+    {
+      "path": "unequal_macros.py",
+      "sha256": "6e2b5562f413527319a20dc4911890143c6c55dcf3c400a4f19f5a29dea74573"
+    }
+  ]
+}

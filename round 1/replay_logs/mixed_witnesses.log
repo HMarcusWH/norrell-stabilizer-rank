@@ -1,0 +1,36 @@
+Independent primitive exact solves: 18
+Independent witness exact proof: 4 7
+Independent witness exact proof: 7 26
+Independent witness exact proof: 12 231
+Independent witness exact proof: 17 2046
+Independent witness exact proof: 20 7671
+Independent witness exact proof: 23 27838
+{
+  "witnesses": [
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      26
+    ],
+    [
+      12,
+      231
+    ],
+    [
+      17,
+      2046
+    ],
+    [
+      20,
+      7671
+    ],
+    [
+      23,
+      27838
+    ]
+  ],
+  "elapsed_seconds": 2.6069040590009536
+}

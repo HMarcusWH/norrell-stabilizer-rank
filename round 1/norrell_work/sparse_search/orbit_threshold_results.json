@@ -1,0 +1,760 @@
+[
+  {
+    "m": 8,
+    "minimum_possible_largest_orbit": 28,
+    "full_orbit_term_lower_bound": 28,
+    "prior_threshold": 8,
+    "orbits_needed_for_span": 28,
+    "history": [
+      {
+        "cost": 1,
+        "orbits": 4,
+        "rational_rank": 8,
+        "target_spanned": false
+      },
+      {
+        "cost": 8,
+        "orbits": 16,
+        "rational_rank": 16,
+        "target_spanned": false
+      },
+      {
+        "cost": 28,
+        "orbits": 28,
+        "rational_rank": 18,
+        "target_spanned": true
+      }
+    ],
+    "prior_obstruction": [
+      "1",
+      "0",
+      "0",
+      "-1/28",
+      "0",
+      "0",
+      "1/28",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ops": 32964,
+    "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+    "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "seconds": 0.027136935001180973
+  },
+  {
+    "m": 10,
+    "minimum_possible_largest_orbit": 45,
+    "full_orbit_term_lower_bound": 45,
+    "prior_threshold": 10,
+    "orbits_needed_for_span": 28,
+    "history": [
+      {
+        "cost": 1,
+        "orbits": 4,
+        "rational_rank": 8,
+        "target_spanned": false
+      },
+      {
+        "cost": 10,
+        "orbits": 16,
+        "rational_rank": 16,
+        "target_spanned": false
+      },
+      {
+        "cost": 45,
+        "orbits": 28,
+        "rational_rank": 22,
+        "target_spanned": true
+      }
+    ],
+    "prior_obstruction": [
+      "210",
+      "0",
+      "0",
+      "-7/2",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ops": 40849,
+    "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+    "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "seconds": 0.032493737002369016
+  },
+  {
+    "m": 13,
+    "minimum_possible_largest_orbit": 286,
+    "full_orbit_term_lower_bound": 286,
+    "prior_threshold": 156,
+    "orbits_needed_for_span": 52,
+    "history": [
+      {
+        "cost": 1,
+        "orbits": 4,
+        "rational_rank": 8,
+        "target_spanned": false
+      },
+      {
+        "cost": 13,
+        "orbits": 16,
+        "rational_rank": 16,
+        "target_spanned": false
+      },
+      {
+        "cost": 78,
+        "orbits": 28,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 156,
+        "orbits": 40,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 286,
+        "orbits": 52,
+        "rational_rank": 28,
+        "target_spanned": true
+      }
+    ],
+    "prior_obstruction": [
+      "-715",
+      "0",
+      "0",
+      "15/2",
+      "0",
+      "0",
+      "-5/4",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ops": 146688,
+    "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+    "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "seconds": 0.1154030689940555
+  },
+  {
+    "m": 16,
+    "minimum_possible_largest_orbit": 1820,
+    "full_orbit_term_lower_bound": 1820,
+    "prior_threshold": 1680,
+    "orbits_needed_for_span": 88,
+    "history": [
+      {
+        "cost": 1,
+        "orbits": 4,
+        "rational_rank": 8,
+        "target_spanned": false
+      },
+      {
+        "cost": 16,
+        "orbits": 16,
+        "rational_rank": 16,
+        "target_spanned": false
+      },
+      {
+        "cost": 120,
+        "orbits": 28,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 240,
+        "orbits": 40,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 560,
+        "orbits": 52,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 1680,
+        "orbits": 76,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 1820,
+        "orbits": 88,
+        "rational_rank": 34,
+        "target_spanned": true
+      }
+    ],
+    "prior_obstruction": [
+      "-2860",
+      "0",
+      "0",
+      "143/7",
+      "0",
+      "0",
+      "-15/7",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "-11/7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ops": 411886,
+    "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+    "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "seconds": 0.3256095489996369
+  },
+  {
+    "m": 18,
+    "minimum_possible_largest_orbit": 3060,
+    "full_orbit_term_lower_bound": 3060,
+    "prior_threshold": 2448,
+    "orbits_needed_for_span": 88,
+    "history": [
+      {
+        "cost": 1,
+        "orbits": 4,
+        "rational_rank": 8,
+        "target_spanned": false
+      },
+      {
+        "cost": 18,
+        "orbits": 16,
+        "rational_rank": 16,
+        "target_spanned": false
+      },
+      {
+        "cost": 153,
+        "orbits": 28,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 306,
+        "orbits": 40,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 816,
+        "orbits": 52,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 2448,
+        "orbits": 76,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 3060,
+        "orbits": 88,
+        "rational_rank": 38,
+        "target_spanned": true
+      }
+    ],
+    "prior_obstruction": [
+      "-12155",
+      "0",
+      "0",
+      "715/12",
+      "0",
+      "0",
+      "-55/14",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "-55/84",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ops": 451404,
+    "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+    "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "seconds": 0.3599341360022663
+  },
+  {
+    "m": 21,
+    "minimum_possible_largest_orbit": 20349,
+    "full_orbit_term_lower_bound": 20349,
+    "prior_threshold": 7980,
+    "orbits_needed_for_span": 104,
+    "history": [
+      {
+        "cost": 1,
+        "orbits": 4,
+        "rational_rank": 8,
+        "target_spanned": false
+      },
+      {
+        "cost": 21,
+        "orbits": 16,
+        "rational_rank": 16,
+        "target_spanned": false
+      },
+      {
+        "cost": 210,
+        "orbits": 28,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 420,
+        "orbits": 40,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 1330,
+        "orbits": 52,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 3990,
+        "orbits": 76,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 5985,
+        "orbits": 88,
+        "rational_rank": 40,
+        "target_spanned": false
+      },
+      {
+        "cost": 7980,
+        "orbits": 92,
+        "rational_rank": 40,
+        "target_spanned": false
+      },
+      {
+        "cost": 20349,
+        "orbits": 104,
+        "rational_rank": 44,
+        "target_spanned": true
+      }
+    ],
+    "prior_obstruction": [
+      "-29393",
+      "0",
+      "0",
+      "221/2",
+      "0",
+      "0",
+      "-65/12",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "-1/2",
+      "0",
+      "0",
+      "13/24",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ops": 724096,
+    "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+    "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "seconds": 0.5989522599993506
+  },
+  {
+    "m": 24,
+    "minimum_possible_largest_orbit": 134596,
+    "full_orbit_term_lower_bound": 134596,
+    "prior_threshold": 127512,
+    "orbits_needed_for_span": 164,
+    "history": [
+      {
+        "cost": 1,
+        "orbits": 4,
+        "rational_rank": 8,
+        "target_spanned": false
+      },
+      {
+        "cost": 24,
+        "orbits": 16,
+        "rational_rank": 16,
+        "target_spanned": false
+      },
+      {
+        "cost": 276,
+        "orbits": 28,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 552,
+        "orbits": 40,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 2024,
+        "orbits": 52,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 6072,
+        "orbits": 76,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 10626,
+        "orbits": 88,
+        "rational_rank": 40,
+        "target_spanned": false
+      },
+      {
+        "cost": 12144,
+        "orbits": 92,
+        "rational_rank": 40,
+        "target_spanned": false
+      },
+      {
+        "cost": 42504,
+        "orbits": 128,
+        "rational_rank": 48,
+        "target_spanned": false
+      },
+      {
+        "cost": 63756,
+        "orbits": 140,
+        "rational_rank": 48,
+        "target_spanned": false
+      },
+      {
+        "cost": 127512,
+        "orbits": 152,
+        "rational_rank": 48,
+        "target_spanned": false
+      },
+      {
+        "cost": 134596,
+        "orbits": 164,
+        "rational_rank": 50,
+        "target_spanned": true
+      }
+    ],
+    "prior_obstruction": [
+      "-326876/5",
+      "0",
+      "0",
+      "969/5",
+      "0",
+      "0",
+      "-51/7",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "-33/91",
+      "0",
+      "0",
+      "3/10",
+      "0",
+      "0",
+      "-17/35",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ops": 1586018,
+    "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+    "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "seconds": 1.3335127129976172
+  },
+  {
+    "m": 27,
+    "minimum_possible_largest_orbit": 296010,
+    "full_orbit_term_lower_bound": 296010,
+    "prior_threshold": 210600,
+    "orbits_needed_for_span": 164,
+    "history": [
+      {
+        "cost": 1,
+        "orbits": 4,
+        "rational_rank": 8,
+        "target_spanned": false
+      },
+      {
+        "cost": 27,
+        "orbits": 16,
+        "rational_rank": 16,
+        "target_spanned": false
+      },
+      {
+        "cost": 351,
+        "orbits": 28,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 702,
+        "orbits": 40,
+        "rational_rank": 24,
+        "target_spanned": false
+      },
+      {
+        "cost": 2925,
+        "orbits": 52,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 8775,
+        "orbits": 76,
+        "rational_rank": 32,
+        "target_spanned": false
+      },
+      {
+        "cost": 17550,
+        "orbits": 92,
+        "rational_rank": 40,
+        "target_spanned": false
+      },
+      {
+        "cost": 70200,
+        "orbits": 116,
+        "rational_rank": 40,
+        "target_spanned": false
+      },
+      {
+        "cost": 80730,
+        "orbits": 128,
+        "rational_rank": 48,
+        "target_spanned": false
+      },
+      {
+        "cost": 105300,
+        "orbits": 140,
+        "rational_rank": 48,
+        "target_spanned": false
+      },
+      {
+        "cost": 210600,
+        "orbits": 152,
+        "rational_rank": 48,
+        "target_spanned": false
+      },
+      {
+        "cost": 296010,
+        "orbits": 164,
+        "rational_rank": 56,
+        "target_spanned": true
+      }
+    ],
+    "prior_obstruction": [
+      "296010/7",
+      "0",
+      "0",
+      "-1012/15",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-55/1938",
+      "0",
+      "0",
+      "11/323",
+      "0",
+      "0",
+      "-6/95",
+      "0",
+      "0",
+      "4/21",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ops": 1752882,
+    "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+    "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "seconds": 1.4076363509957446
+  }
+]

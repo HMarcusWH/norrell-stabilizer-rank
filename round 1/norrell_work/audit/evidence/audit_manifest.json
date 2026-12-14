@@ -1,0 +1,56 @@
+{
+  "encabulator_commit": "f8169b150b069919f16097961994059162c61d1e",
+  "source_sha256": {
+    "companions/theorems/src/lib.rs": "7727f4f961763ddcaa496b85d3836d669220ec1ba6909a65a1112bf8e0959649",
+    "research/theorems/formalize.py": "a646e3864a338151d98add03ecde777f84bb359a41cd97dcd27940c36209a803"
+  },
+  "rustc_version": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "lean_returncode": 0,
+  "tail_certificate": {
+    "B": "194311/125000",
+    "s_monotonicity_difference": "k**2 + 4*k*s + 15*k + 4*s**2 + 24*s + 2",
+    "n_monotonicity_difference": "k**2 + 15*k + 2",
+    "finite_pairs": 44,
+    "strict_competitors": 43,
+    "base_R_8_0": 40750
+  },
+  "nonvanishing_certificate": {
+    "T_cubed": [
+      [
+        0,
+        -3,
+        3
+      ],
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        -3,
+        3,
+        0
+      ]
+    ],
+    "quotient": [
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        1,
+        0
+      ]
+    ],
+    "conclusion": "c(n) == (-1)^n mod 3 for all n >= 3, hence c(n) != 0"
+  },
+  "coefficient_residue_checks": 1000
+}

@@ -1,0 +1,3 @@
+https://github.com/unitaryfoundation/stabrank
+commit f8b92ba73075de7b5b7e0ef1a1719ea0efb205a7
+date 2026-12-07

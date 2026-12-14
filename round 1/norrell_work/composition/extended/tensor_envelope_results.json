@@ -1,0 +1,1305 @@
+{
+  "scope": "Exact tensor closure of known 1-copy and 4-copy blocks, all R(t,s) with 1 <= 3t+s <= max_block, and optional explicitly verified mixed-block witnesses; no claim of global rank optimality",
+  "max_block": 100,
+  "max_m": 1000,
+  "family_pairs_checked": 1750,
+  "blocks": [
+    {
+      "size": 1,
+      "count": 2,
+      "source": "A=P(0)-B"
+    },
+    {
+      "size": 2,
+      "count": 3,
+      "source": "Hunt R(t,s)",
+      "t": 0,
+      "s": 2
+    },
+    {
+      "size": 3,
+      "count": 4,
+      "source": "Hunt R(t,s)",
+      "t": 0,
+      "s": 3
+    },
+    {
+      "size": 4,
+      "count": 7,
+      "source": "Known four-copy product bound, independently regenerated as blocks [2,1,1]"
+    },
+    {
+      "size": 5,
+      "count": 10,
+      "source": "Hunt R(t,s)",
+      "t": 1,
+      "s": 2
+    },
+    {
+      "size": 6,
+      "count": 16,
+      "source": "Hunt R(t,s)",
+      "t": 1,
+      "s": 3
+    },
+    {
+      "size": 7,
+      "count": 26,
+      "source": "Independently verified mixed-block witness",
+      "witness": "N-m7-mixed-upper-26.json",
+      "sha256": "f2c42f9bfa77a13025e847a6d7122543026863b194079ce9ffaf807dde2c51d5"
+    },
+    {
+      "size": 8,
+      "count": 36,
+      "source": "Hunt R(t,s)",
+      "t": 2,
+      "s": 2
+    },
+    {
+      "size": 9,
+      "count": 67,
+      "source": "Hunt R(t,s)",
+      "t": 2,
+      "s": 3
+    },
+    {
+      "size": 10,
+      "count": 92,
+      "source": "Hunt R(t,s)",
+      "t": 3,
+      "s": 1
+    },
+    {
+      "size": 11,
+      "count": 139,
+      "source": "Hunt R(t,s)",
+      "t": 3,
+      "s": 2
+    },
+    {
+      "size": 12,
+      "count": 231,
+      "source": "Independently verified mixed-block witness",
+      "witness": "N-m12-mixed-upper-231.json",
+      "sha256": "3dfaf04ada8cafc1dea97ef65902ca79d26f5a89add084234b1928f46a40a1e0"
+    },
+    {
+      "size": 13,
+      "count": 323,
+      "source": "Hunt R(t,s)",
+      "t": 4,
+      "s": 1
+    },
+    {
+      "size": 14,
+      "count": 565,
+      "source": "Hunt R(t,s)",
+      "t": 4,
+      "s": 2
+    },
+    {
+      "size": 15,
+      "count": 835,
+      "source": "Hunt R(t,s)",
+      "t": 5,
+      "s": 0
+    },
+    {
+      "size": 16,
+      "count": 1211,
+      "source": "Hunt R(t,s)",
+      "t": 5,
+      "s": 1
+    },
+    {
+      "size": 17,
+      "count": 2046,
+      "source": "Independently verified mixed-block witness",
+      "witness": "N-m17-mixed-upper-2046.json",
+      "sha256": "c2870dea7fa54617aa0cae35f746ba2288d1082a01395eb03cea8f6e7417eade"
+    },
+    {
+      "size": 18,
+      "count": 2881,
+      "source": "Hunt R(t,s)",
+      "t": 6,
+      "s": 0
+    },
+    {
+      "size": 19,
+      "count": 4790,
+      "source": "Hunt R(t,s)",
+      "t": 6,
+      "s": 1
+    },
+    {
+      "size": 20,
+      "count": 7671,
+      "source": "Independently verified mixed-block witness",
+      "witness": "N-m20-mixed-upper-7671.json",
+      "sha256": "77aedf2ba16de33e28285e4f7df4c1d9408cc36c85ca028d0979a24a419359e5"
+    },
+    {
+      "size": 21,
+      "count": 10552,
+      "source": "Hunt R(t,s)",
+      "t": 7,
+      "s": 0
+    },
+    {
+      "size": 22,
+      "count": 19646,
+      "source": "Hunt R(t,s)",
+      "t": 7,
+      "s": 1
+    },
+    {
+      "size": 23,
+      "count": 27838,
+      "source": "Independently verified mixed-block witness",
+      "witness": "N-m23-mixed-upper-27838.json",
+      "sha256": "9bdde7de174a9fc47cdb68af806d32e5836be32fc585aabc7e13a49d77d86b42"
+    },
+    {
+      "size": 24,
+      "count": 40750,
+      "source": "Hunt R(t,s)",
+      "t": 8,
+      "s": 0
+    },
+    {
+      "size": 25,
+      "count": 82229,
+      "source": "Hunt R(t,s)",
+      "t": 8,
+      "s": 1
+    },
+    {
+      "size": 26,
+      "count": 182683,
+      "source": "Hunt R(t,s)",
+      "t": 8,
+      "s": 2
+    },
+    {
+      "size": 27,
+      "count": 163729,
+      "source": "Hunt R(t,s)",
+      "t": 9,
+      "s": 0
+    },
+    {
+      "size": 28,
+      "count": 347141,
+      "source": "Hunt R(t,s)",
+      "t": 9,
+      "s": 1
+    },
+    {
+      "size": 29,
+      "count": 773014,
+      "source": "Hunt R(t,s)",
+      "t": 9,
+      "s": 2
+    },
+    {
+      "size": 30,
+      "count": 674599,
+      "source": "Hunt R(t,s)",
+      "t": 10,
+      "s": 0
+    },
+    {
+      "size": 31,
+      "count": 1467296,
+      "source": "Hunt R(t,s)",
+      "t": 10,
+      "s": 1
+    },
+    {
+      "size": 32,
+      "count": 3249520,
+      "source": "Hunt R(t,s)",
+      "t": 10,
+      "s": 2
+    },
+    {
+      "size": 33,
+      "count": 2383468,
+      "source": "Exact compact phase-projector construction",
+      "witness": "N-m33-rank2-upper-2383468-compact.json",
+      "sha256": "4f57e1fb108ee48be968adcaa7cbef65a3641aa25f883377c1d5c0ff21fc725a"
+    },
+    {
+      "size": 34,
+      "count": 6184112,
+      "source": "Hunt R(t,s)",
+      "t": 11,
+      "s": 1
+    },
+    {
+      "size": 35,
+      "count": 13568887,
+      "source": "Hunt R(t,s)",
+      "t": 11,
+      "s": 2
+    },
+    {
+      "size": 36,
+      "count": 8884333,
+      "source": "Exact compact phase-projector construction",
+      "witness": "N-m36-rank2-upper-8884333-compact.json",
+      "sha256": "442887a89300f374b8787609431538a4c525c1714723c0a1bcd12306ef2f9244"
+    },
+    {
+      "size": 37,
+      "count": 25937111,
+      "source": "Hunt R(t,s)",
+      "t": 12,
+      "s": 1
+    },
+    {
+      "size": 38,
+      "count": 56302897,
+      "source": "Hunt R(t,s)",
+      "t": 12,
+      "s": 2
+    },
+    {
+      "size": 39,
+      "count": 49571311,
+      "source": "Hunt R(t,s)",
+      "t": 13,
+      "s": 0
+    },
+    {
+      "size": 40,
+      "count": 108177119,
+      "source": "Hunt R(t,s)",
+      "t": 13,
+      "s": 1
+    },
+    {
+      "size": 41,
+      "count": 232297468,
+      "source": "Hunt R(t,s)",
+      "t": 13,
+      "s": 2
+    },
+    {
+      "size": 42,
+      "count": 207319741,
+      "source": "Hunt R(t,s)",
+      "t": 14,
+      "s": 0
+    },
+    {
+      "size": 43,
+      "count": 448651706,
+      "source": "Hunt R(t,s)",
+      "t": 14,
+      "s": 1
+    },
+    {
+      "size": 44,
+      "count": 953636158,
+      "source": "Hunt R(t,s)",
+      "t": 14,
+      "s": 2
+    },
+    {
+      "size": 45,
+      "count": 863291188,
+      "source": "Hunt R(t,s)",
+      "t": 15,
+      "s": 0
+    },
+    {
+      "size": 46,
+      "count": 1850939570,
+      "source": "Hunt R(t,s)",
+      "t": 15,
+      "s": 1
+    },
+    {
+      "size": 47,
+      "count": 3897980869,
+      "source": "Hunt R(t,s)",
+      "t": 15,
+      "s": 2
+    },
+    {
+      "size": 48,
+      "count": 3577521946,
+      "source": "Hunt R(t,s)",
+      "t": 16,
+      "s": 0
+    },
+    {
+      "size": 49,
+      "count": 7599860009,
+      "source": "Hunt R(t,s)",
+      "t": 16,
+      "s": 1
+    },
+    {
+      "size": 50,
+      "count": 15874118647,
+      "source": "Hunt R(t,s)",
+      "t": 16,
+      "s": 2
+    },
+    {
+      "size": 51,
+      "count": 14754903901,
+      "source": "Hunt R(t,s)",
+      "t": 17,
+      "s": 0
+    },
+    {
+      "size": 52,
+      "count": 31073838665,
+      "source": "Hunt R(t,s)",
+      "t": 17,
+      "s": 1
+    },
+    {
+      "size": 53,
+      "count": 64443502450,
+      "source": "Hunt R(t,s)",
+      "t": 17,
+      "s": 2
+    },
+    {
+      "size": 54,
+      "count": 60583646467,
+      "source": "Hunt R(t,s)",
+      "t": 18,
+      "s": 0
+    },
+    {
+      "size": 55,
+      "count": 126591179780,
+      "source": "Hunt R(t,s)",
+      "t": 18,
+      "s": 1
+    },
+    {
+      "size": 56,
+      "count": 260930769340,
+      "source": "Hunt R(t,s)",
+      "t": 18,
+      "s": 2
+    },
+    {
+      "size": 57,
+      "count": 247758472714,
+      "source": "Hunt R(t,s)",
+      "t": 19,
+      "s": 0
+    },
+    {
+      "size": 58,
+      "count": 514113128900,
+      "source": "Hunt R(t,s)",
+      "t": 19,
+      "s": 1
+    },
+    {
+      "size": 59,
+      "count": 1054183430563,
+      "source": "Hunt R(t,s)",
+      "t": 19,
+      "s": 2
+    },
+    {
+      "size": 60,
+      "count": 1009630074328,
+      "source": "Hunt R(t,s)",
+      "t": 20,
+      "s": 0
+    },
+    {
+      "size": 61,
+      "count": 2082409688363,
+      "source": "Hunt R(t,s)",
+      "t": 20,
+      "s": 1
+    },
+    {
+      "size": 62,
+      "count": 4251214145773,
+      "source": "Hunt R(t,s)",
+      "t": 20,
+      "s": 2
+    },
+    {
+      "size": 63,
+      "count": 4101669837019,
+      "source": "Hunt R(t,s)",
+      "t": 21,
+      "s": 0
+    },
+    {
+      "size": 64,
+      "count": 8416033522499,
+      "source": "Hunt R(t,s)",
+      "t": 21,
+      "s": 1
+    },
+    {
+      "size": 65,
+      "count": 17117983365880,
+      "source": "Hunt R(t,s)",
+      "t": 21,
+      "s": 2
+    },
+    {
+      "size": 66,
+      "count": 16619373196537,
+      "source": "Hunt R(t,s)",
+      "t": 22,
+      "s": 0
+    },
+    {
+      "size": 67,
+      "count": 33950050410878,
+      "source": "Hunt R(t,s)",
+      "t": 22,
+      "s": 1
+    },
+    {
+      "size": 68,
+      "count": 68841532610026,
+      "source": "Hunt R(t,s)",
+      "t": 22,
+      "s": 2
+    },
+    {
+      "size": 69,
+      "count": 67188796803952,
+      "source": "Hunt R(t,s)",
+      "t": 23,
+      "s": 0
+    },
+    {
+      "size": 70,
+      "count": 136741633431782,
+      "source": "Hunt R(t,s)",
+      "t": 23,
+      "s": 1
+    },
+    {
+      "size": 71,
+      "count": 276569071058449,
+      "source": "Hunt R(t,s)",
+      "t": 23,
+      "s": 2
+    },
+    {
+      "size": 72,
+      "count": 271119227039686,
+      "source": "Hunt R(t,s)",
+      "t": 24,
+      "s": 0
+    },
+    {
+      "size": 73,
+      "count": 550052337922013,
+      "source": "Hunt R(t,s)",
+      "t": 24,
+      "s": 1
+    },
+    {
+      "size": 74,
+      "count": 1110177995978515,
+      "source": "Hunt R(t,s)",
+      "t": 24,
+      "s": 2
+    },
+    {
+      "size": 75,
+      "count": 1092290792001385,
+      "source": "Hunt R(t,s)",
+      "t": 25,
+      "s": 0
+    },
+    {
+      "size": 76,
+      "count": 2210282671822541,
+      "source": "Hunt R(t,s)",
+      "t": 25,
+      "s": 1
+    },
+    {
+      "size": 77,
+      "count": 4453327169876878,
+      "source": "Hunt R(t,s)",
+      "t": 25,
+      "s": 2
+    },
+    {
+      "size": 78,
+      "count": 4394864255825311,
+      "source": "Hunt R(t,s)",
+      "t": 26,
+      "s": 0
+    },
+    {
+      "size": 79,
+      "count": 8873892513521960,
+      "source": "Hunt R(t,s)",
+      "t": 26,
+      "s": 1
+    },
+    {
+      "size": 80,
+      "count": 17853978532760776,
+      "source": "Hunt R(t,s)",
+      "t": 26,
+      "s": 2
+    },
+    {
+      "size": 81,
+      "count": 17663621025172582,
+      "source": "Hunt R(t,s)",
+      "t": 27,
+      "s": 0
+    },
+    {
+      "size": 82,
+      "count": 35601763559804696,
+      "source": "Hunt R(t,s)",
+      "t": 27,
+      "s": 1
+    },
+    {
+      "size": 83,
+      "count": 71546679006433807,
+      "source": "Hunt R(t,s)",
+      "t": 27,
+      "s": 2
+    },
+    {
+      "size": 84,
+      "count": 70929005610149860,
+      "source": "Hunt R(t,s)",
+      "t": 28,
+      "s": 0
+    },
+    {
+      "size": 85,
+      "count": 142750206126043199,
+      "source": "Hunt R(t,s)",
+      "t": 28,
+      "s": 1
+    },
+    {
+      "size": 86,
+      "count": 286606123887409513,
+      "source": "Hunt R(t,s)",
+      "t": 28,
+      "s": 2
+    },
+    {
+      "size": 87,
+      "count": 284608217346342919,
+      "source": "Hunt R(t,s)",
+      "t": 29,
+      "s": 0
+    },
+    {
+      "size": 88,
+      "count": 572106536139495911,
+      "source": "Hunt R(t,s)",
+      "t": 29,
+      "s": 1
+    },
+    {
+      "size": 89,
+      "count": 1147766600706995764,
+      "source": "Hunt R(t,s)",
+      "t": 29,
+      "s": 2
+    },
+    {
+      "size": 90,
+      "count": 1141322970832181749,
+      "source": "Hunt R(t,s)",
+      "t": 30,
+      "s": 0
+    },
+    {
+      "size": 91,
+      "count": 2291979672985987586,
+      "source": "Hunt R(t,s)",
+      "t": 30,
+      "s": 1
+    },
+    {
+      "size": 92,
+      "count": 4595351988614545750,
+      "source": "Hunt R(t,s)",
+      "t": 30,
+      "s": 2
+    },
+    {
+      "size": 93,
+      "count": 4574625614650351084,
+      "source": "Hunt R(t,s)",
+      "t": 31,
+      "s": 0
+    },
+    {
+      "size": 94,
+      "count": 9179311334586520922,
+      "source": "Hunt R(t,s)",
+      "t": 31,
+      "s": 1
+    },
+    {
+      "size": 95,
+      "count": 18395065399553794717,
+      "source": "Hunt R(t,s)",
+      "t": 31,
+      "s": 2
+    },
+    {
+      "size": 96,
+      "count": 18328562563887223090,
+      "source": "Hunt R(t,s)",
+      "t": 32,
+      "s": 0
+    },
+    {
+      "size": 97,
+      "count": 36753688068726836561,
+      "source": "Hunt R(t,s)",
+      "t": 32,
+      "s": 1
+    },
+    {
+      "size": 98,
+      "count": 73623704627087149807,
+      "source": "Hunt R(t,s)",
+      "t": 32,
+      "s": 2
+    },
+    {
+      "size": 99,
+      "count": 73410813196501282741,
+      "source": "Hunt R(t,s)",
+      "t": 33,
+      "s": 0
+    },
+    {
+      "size": 100,
+      "count": 147131080764540822929,
+      "source": "Hunt R(t,s)",
+      "t": 33,
+      "s": 1
+    }
+  ],
+  "remainder_bounds": [
+    {
+      "r": 0,
+      "bound": 1,
+      "blocks": []
+    },
+    {
+      "r": 1,
+      "bound": 2,
+      "blocks": [
+        1
+      ]
+    },
+    {
+      "r": 2,
+      "bound": 3,
+      "blocks": [
+        2
+      ]
+    },
+    {
+      "r": 3,
+      "bound": 4,
+      "blocks": [
+        3
+      ]
+    },
+    {
+      "r": 4,
+      "bound": 7,
+      "blocks": [
+        4
+      ]
+    },
+    {
+      "r": 5,
+      "bound": 10,
+      "blocks": [
+        5
+      ]
+    },
+    {
+      "r": 6,
+      "bound": 16,
+      "blocks": [
+        3,
+        3
+      ]
+    },
+    {
+      "r": 7,
+      "bound": 26,
+      "blocks": [
+        7
+      ]
+    },
+    {
+      "r": 8,
+      "bound": 36,
+      "blocks": [
+        8
+      ]
+    },
+    {
+      "r": 9,
+      "bound": 64,
+      "blocks": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "r": 10,
+      "bound": 92,
+      "blocks": [
+        10
+      ]
+    },
+    {
+      "r": 11,
+      "bound": 139,
+      "blocks": [
+        11
+      ]
+    },
+    {
+      "r": 12,
+      "bound": 231,
+      "blocks": [
+        12
+      ]
+    },
+    {
+      "r": 13,
+      "bound": 323,
+      "blocks": [
+        13
+      ]
+    },
+    {
+      "r": 14,
+      "bound": 556,
+      "blocks": [
+        11,
+        3
+      ]
+    },
+    {
+      "r": 15,
+      "bound": 835,
+      "blocks": [
+        15
+      ]
+    },
+    {
+      "r": 16,
+      "bound": 1211,
+      "blocks": [
+        16
+      ]
+    },
+    {
+      "r": 17,
+      "bound": 2046,
+      "blocks": [
+        17
+      ]
+    },
+    {
+      "r": 18,
+      "bound": 2881,
+      "blocks": [
+        18
+      ]
+    },
+    {
+      "r": 19,
+      "bound": 4790,
+      "blocks": [
+        19
+      ]
+    },
+    {
+      "r": 20,
+      "bound": 7671,
+      "blocks": [
+        20
+      ]
+    }
+  ],
+  "extra_witness_sources": [
+    {
+      "file": "N-m12-mixed-upper-231.json",
+      "sha256": "3dfaf04ada8cafc1dea97ef65902ca79d26f5a89add084234b1928f46a40a1e0",
+      "size": 12,
+      "count": 231,
+      "compact": false
+    },
+    {
+      "file": "N-m17-mixed-upper-2046.json",
+      "sha256": "c2870dea7fa54617aa0cae35f746ba2288d1082a01395eb03cea8f6e7417eade",
+      "size": 17,
+      "count": 2046,
+      "compact": false
+    },
+    {
+      "file": "N-m20-mixed-upper-7671.json",
+      "sha256": "77aedf2ba16de33e28285e4f7df4c1d9408cc36c85ca028d0979a24a419359e5",
+      "size": 20,
+      "count": 7671,
+      "compact": false
+    },
+    {
+      "file": "N-m20-rank2-upper-8203-compact.json",
+      "sha256": "7529aafe5aab4174dd18b7262b7508b290bdb9a6e3f5b51c9e33971dab173805",
+      "size": 20,
+      "count": 8203,
+      "compact": true
+    },
+    {
+      "file": "N-m23-mixed-upper-27838.json",
+      "sha256": "9bdde7de174a9fc47cdb68af806d32e5836be32fc585aabc7e13a49d77d86b42",
+      "size": 23,
+      "count": 27838,
+      "compact": false
+    },
+    {
+      "file": "N-m33-rank2-upper-2383468-compact.json",
+      "sha256": "4f57e1fb108ee48be968adcaa7cbef65a3641aa25f883377c1d5c0ff21fc725a",
+      "size": 33,
+      "count": 2383468,
+      "compact": true
+    },
+    {
+      "file": "N-m36-rank2-upper-8884333-compact.json",
+      "sha256": "442887a89300f374b8787609431538a4c525c1714723c0a1bcd12306ef2f9244",
+      "size": 36,
+      "count": 8884333,
+      "compact": true
+    },
+    {
+      "file": "N-m4-mixed-upper-7.json",
+      "sha256": "b887c52b2e9a1e30b957973c391df5412c71d1b79c2968e12429192803b869ba",
+      "size": 4,
+      "count": 7,
+      "compact": false
+    },
+    {
+      "file": "N-m7-mixed-upper-26.json",
+      "sha256": "f2c42f9bfa77a13025e847a6d7122543026863b194079ce9ffaf807dde2c51d5",
+      "size": 7,
+      "count": 26,
+      "compact": false
+    }
+  ],
+  "uniform_remainder_bound": 7671,
+  "old_uniform_remainder_bound": 1048576,
+  "uniform_improvement_ratio": {
+    "numerator": 1048576,
+    "denominator": 7671
+  },
+  "eventual_period": 21,
+  "eventual_growth": 10552,
+  "certified_sufficient_threshold": 72,
+  "residue_certificates": [
+    {
+      "residue": 0,
+      "seed_size": 0,
+      "seed_count": 1,
+      "blocks": [],
+      "scaled_cost_numerator": 1,
+      "scaled_cost_denominator": 1
+    },
+    {
+      "residue": 1,
+      "seed_size": 64,
+      "seed_count": 2010941187500,
+      "blocks": [
+        24,
+        24,
+        16
+      ],
+      "scaled_cost_numerator": 534720626818119198632035927651135090151139096985703294564480246449746916140059444039668542379036309757083111769486475505473087119807233574967551469213719813165667317584157645250784507321455995903747464357939900292393531344714574515819549560546875,
+      "scaled_cost_denominator": 70821686503699582763718228451827295439346993796749831398805156139731217042887986821145079122329198108488330943200785876551200083656328926270362405049912735767402969201380838077682467654314962843278182364217254647967725285005020578195311589064704
+    },
+    {
+      "residue": 2,
+      "seed_size": 23,
+      "seed_count": 27838,
+      "blocks": [
+        23
+      ],
+      "scaled_cost_numerator": 1036976063253016735210376342232335010595807215471409155960765728067901091078104087588319,
+      "scaled_cost_denominator": 164085456425362988558875860374003230841055474230830517601176174608768107066816991330304
+    },
+    {
+      "residue": 3,
+      "seed_size": 24,
+      "seed_count": 40750,
+      "blocks": [
+        24
+      ],
+      "scaled_cost_numerator": 3097775678321919250391724343910322394780393834962627097606713277855305932462215423583984375,
+      "scaled_cost_denominator": 1731429736200430255273258078666482091834817364083723621727610994471721065769052892517367808
+    },
+    {
+      "residue": 4,
+      "seed_size": 67,
+      "seed_count": 7723822720643,
+      "blocks": [
+        18,
+        18,
+        18,
+        13
+      ],
+      "scaled_cost_numerator": 4410402652042283036761732437304210549764187070348182482664537405642224600632638477430207394391219363907276959128134660361958425986487421262408398581122793552015571924425027209662353752713023419600292917209425993407728727060124684035106458807300940882401693496356624974643,
+      "scaled_cost_denominator": 365957312907414106612776749689575585451983984987157170075702973595806283787645931959995237535566455369617650807497126542143348221348698556323577977381936502210345597803296404797072119928104268342871799915615627883289130390030618185209733159052634077720104808358847971328
+    },
+    {
+      "residue": 5,
+      "seed_size": 26,
+      "seed_count": 103716,
+      "blocks": [
+        18,
+        8
+      ],
+      "scaled_cost_numerator": 489216529152893830393304024428981699489498911916220489527934002667340114817859576506293575529,
+      "scaled_cost_denominator": 91927304970757957194349937383998948686908987187367648067030341532993039340314734782071177216
+    },
+    {
+      "residue": 6,
+      "seed_size": 48,
+      "seed_count": 1660562500,
+      "blocks": [
+        24,
+        24
+      ],
+      "scaled_cost_numerator": 9596214153202826932390583293864577969528990413200533653866961860904787571954593574954841053218266933497199666988457464858357325566170963949443051266285920064547099173069000244140625,
+      "scaled_cost_denominator": 2997848931399091503988551973239652038479107277402663984169661621360119175510989968412632149178059100196538488595220584732157110522632563565750966675651202262281122207870920754724864
+    },
+    {
+      "residue": 7,
+      "seed_size": 49,
+      "seed_count": 2680952003,
+      "blocks": [
+        18,
+        18,
+        13
+      ],
+      "scaled_cost_numerator": 986438051643564890270780435705723666279334044809250559610512513669761354454465492507600714655116461597343253736002471046907444916216741090117635401167268457365270297177712203230235584968725765145203,
+      "scaled_cost_denominator": 139124733162089549488177749769293785982827000822290308439588170154556570482925595343639648521120198132817945025214684346802805509918526251662174627606478245860345598475133807906195656738938669760512
+    },
+    {
+      "residue": 8,
+      "seed_size": 8,
+      "seed_count": 36,
+      "blocks": [
+        8
+      ],
+      "scaled_cost_numerator": 28683531486891175892484096,
+      "scaled_cost_denominator": 9161326566598223506568641
+    },
+    {
+      "residue": 9,
+      "seed_size": 72,
+      "seed_count": 67667921875000,
+      "blocks": [
+        24,
+        24,
+        24
+      ],
+      "scaled_cost_numerator": 29726918807760289138800409161108120915367459364403021667574324080209704367325894178552832410683504907645652467657940049670181259195256758907488618592615455930009611332167684489109850714338948686386567059998439481667923844657335278283960544598585329367779195308685302734375,
+      "scaled_cost_denominator": 5190564784461070739981725346087851004922598639133607431483778136356618659102056579010484853883828146479528248694192415691719038163844230323642078047716066727764026149813639267955108955516826247421237086490233123003261307864634630092103650473814673650437941320396530778112
+    },
+    {
+      "residue": 10,
+      "seed_size": 31,
+      "seed_count": 930563,
+      "blocks": [
+        18,
+        13
+      ],
+      "scaled_cost_numerator": 220628388494135966988410803607281879812664006113228517685879186420441414264895456535142647656729658263058653782262887788310963,
+      "scaled_cost_denominator": 52890571371966381275111329100372451771587153094806320337668675683469855302636100288144647327521479371438739272524471990222848
+    },
+    {
+      "residue": 11,
+      "seed_size": 32,
+      "seed_count": 1466521,
+      "blocks": [
+        16,
+        16
+      ],
+      "scaled_cost_numerator": 3104945717661428221727901701112595738665405278361810927302836115607400673642553318424522452163646357561996836324262140959317020921,
+      "scaled_cost_denominator": 558101309116989255214974744667130111093787639456396292203079865811973913153416130240502318600006650327421576803678228440831492096
+    },
+    {
+      "residue": 12,
+      "seed_size": 54,
+      "seed_count": 23912763841,
+      "blocks": [
+        18,
+        18,
+        18
+      ],
+      "scaled_cost_numerator": 89376896789756993728866637638999007010106730660427205501348463401676790011576564576837160369314765898999279731853665420688372714512127254428055779886331534870480852679368232681844421289246935821566119937917773852136641,
+      "scaled_cost_denominator": 18200287865297627079901491950223882815642569833933796175116702337185616611832004423534364611195530691408301907018082856792747799229782302285450861004356951369250204206726057020716669234531719511815108048056401614864384
+    },
+    {
+      "residue": 13,
+      "seed_size": 13,
+      "seed_count": 323,
+      "blocks": [
+        13
+      ],
+      "scaled_cost_numerator": 49346115276489836744867692121406886884034184483655923,
+      "scaled_cost_denominator": 20107226633771138512970434274380299723914774516334592
+    },
+    {
+      "residue": 14,
+      "seed_size": 56,
+      "seed_count": 59760730750,
+      "blocks": [
+        24,
+        16,
+        16
+      ],
+      "scaled_cost_numerator": 9618425326681369181948046574876992526342728171922409438985276842766181506412775159419638402262287771974021101531432731126918455905364351310974001335791248586726875737702005370890166735531323638497269712388515472412109375,
+      "scaled_cost_denominator": 966313202417543487126358018091230853003696683863967748029089635462780320502241816647112112742253041724096641053945521515399405027337807861524605572259553652072696060818418325452241613285465663744963506860188395076845568
+    },
+    {
+      "residue": 15,
+      "seed_size": 36,
+      "seed_count": 8300161,
+      "blocks": [
+        18,
+        18
+      ],
+      "scaled_cost_numerator": 19990186585438011984602645354054409542926452394976816859612760649401092672175609181371011800539632334691492186599929899441063110075393230043359361,
+      "scaled_cost_denominator": 6919140849013075004854490666164801409116944826167052262353740034369388951822322114103639919299326270468387291994541825123150659051434700372443136
+    },
+    {
+      "residue": 16,
+      "seed_size": 16,
+      "seed_count": 1211,
+      "blocks": [
+        16
+      ],
+      "scaled_cost_numerator": 55722039783746504748949674965386678739659263965962451358230366411,
+      "scaled_cost_denominator": 23624167903166224644148202277421138311322918801421089219790503936
+    },
+    {
+      "residue": 17,
+      "seed_size": 17,
+      "seed_count": 2046,
+      "blocks": [
+        17
+      ],
+      "scaled_cost_numerator": 1612086376941160279644843316783298352021031393791633841318810623,
+      "scaled_cost_denominator": 118867025239090920660520472732232976656474799724862734531035136
+    },
+    {
+      "residue": 18,
+      "seed_size": 18,
+      "seed_count": 2881,
+      "blocks": [
+        18
+      ],
+      "scaled_cost_numerator": 4471038647276269293398295314665797851220402147198989595088157777040444481,
+      "scaled_cost_denominator": 2630425982424343945800186914711582528617310242360265958535164602764754944
+    },
+    {
+      "residue": 19,
+      "seed_size": 40,
+      "seed_count": 49348250,
+      "blocks": [
+        24,
+        16
+      ],
+      "scaled_cost_numerator": 172614379588576299406289315628316645266834405677856249915402265181003363433657456331161821675753395852776683814145015916086123297645826824009418487548828125,
+      "scaled_cost_denominator": 40903586800533767903184132258197366210183774805706158563052208502545626534320545093660741054669875802971154870290874287961490432299738740733626152583692288
+    },
+    {
+      "residue": 20,
+      "seed_size": 41,
+      "seed_count": 80201278,
+      "blocks": [
+        18,
+        23
+      ],
+      "scaled_cost_numerator": 4636360055104639006729215222503267560436183855443201903200925539626372883187259125199031189900389996611801525735896738565834496957550706665192144493351103617439,
+      "scaled_cost_denominator": 431614647919232318914398963588498608249859191749811385157326904118861451190150391828308139608876529472951626191309305486569647041626843192221223162063121022976
+    }
+  ],
+  "selected_finite_bounds": [
+    {
+      "m": 4,
+      "best_single_family": 7,
+      "tensor_bound": 7,
+      "blocks": [
+        4
+      ]
+    },
+    {
+      "m": 7,
+      "best_single_family": 26,
+      "tensor_bound": 26,
+      "blocks": [
+        7
+      ]
+    },
+    {
+      "m": 9,
+      "best_single_family": 67,
+      "tensor_bound": 64,
+      "blocks": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "m": 12,
+      "best_single_family": 231,
+      "tensor_bound": 231,
+      "blocks": [
+        12
+      ]
+    },
+    {
+      "m": 14,
+      "best_single_family": 565,
+      "tensor_bound": 556,
+      "blocks": [
+        11,
+        3
+      ]
+    },
+    {
+      "m": 17,
+      "best_single_family": 2046,
+      "tensor_bound": 2046,
+      "blocks": [
+        17
+      ]
+    },
+    {
+      "m": 20,
+      "best_single_family": 7671,
+      "tensor_bound": 7671,
+      "blocks": [
+        20
+      ]
+    },
+    {
+      "m": 23,
+      "best_single_family": 27838,
+      "tensor_bound": 27838,
+      "blocks": [
+        23
+      ]
+    },
+    {
+      "m": 26,
+      "best_single_family": 182683,
+      "tensor_bound": 103716,
+      "blocks": [
+        18,
+        8
+      ]
+    },
+    {
+      "m": 29,
+      "best_single_family": 773014,
+      "tensor_bound": 379872,
+      "blocks": [
+        21,
+        8
+      ]
+    },
+    {
+      "m": 32,
+      "best_single_family": 3249520,
+      "tensor_bound": 1466521,
+      "blocks": [
+        16,
+        16
+      ]
+    },
+    {
+      "m": 33,
+      "best_single_family": 2383468,
+      "tensor_bound": 2383468,
+      "blocks": [
+        33
+      ]
+    },
+    {
+      "m": 36,
+      "best_single_family": 8884333,
+      "tensor_bound": 8300161,
+      "blocks": [
+        18,
+        18
+      ]
+    },
+    {
+      "m": 42,
+      "best_single_family": 207319741,
+      "tensor_bound": 111344704,
+      "blocks": [
+        21,
+        21
+      ]
+    },
+    {
+      "m": 60,
+      "best_single_family": 1009630074328,
+      "tensor_bound": 320784092224,
+      "blocks": [
+        21,
+        21,
+        18
+      ]
+    },
+    {
+      "m": 100,
+      "best_single_family": 147131080764540822929,
+      "tensor_bound": 15013545804814462976,
+      "blocks": [
+        21,
+        21,
+        21,
+        21,
+        16
+      ]
+    }
+  ],
+  "optimality_certificate": "Attained rational residue potentials; d[0]=1 and d[(r+k)%21] <= d[r] * b[k]^21/10552^k for all 2100 edges. For m >= seed size, the seed plus 21-blocks attains the lower bound on every tensor composition in this finite generating set.",
+  "status": "all exact checks passed"
+}

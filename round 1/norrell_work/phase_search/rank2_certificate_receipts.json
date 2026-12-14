@@ -1,0 +1,424 @@
+{
+  "cases": [
+    {
+      "schema": "norrell-rank2-compact-construction/v1",
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "block_costs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "triples_per_direction": [
+        2,
+        4,
+        0,
+        0
+      ],
+      "singles_per_direction": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "oriented_directions": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "copies": 20,
+      "phase_rank": 2,
+      "phase_terms": 9,
+      "outer_product_terms": 6561,
+      "correction_product_terms": 1642,
+      "distinct_nonzero_product_terms": 8203,
+      "all_formal_coefficients_checked": 256,
+      "integer_coefficient_histogram": {
+        "-10": 2,
+        "-4": 4,
+        "-2": 14,
+        "-1": 54,
+        "0": 134,
+        "1": 16,
+        "2": 16,
+        "4": 15,
+        "10": 1
+      },
+      "common_denominator_exponent": 8,
+      "local_rule": "size1: Z(k)=P(k); size3: Z(k)=sum_u P(u)P(u)P(u+k)/3; Y=B^size",
+      "outer_rule": "sum_z tensor_i Z_i(dot(z,h_i)) / 9",
+      "correction_rule": "sum_T c(T) tensor_{i notin T} Z_i(0) tensor_{i in T} B^size_i",
+      "atom_definition": "A=(1,1,-2); B=(-1,-1,-1); P(k)=A+omega^k*B; omega^2+omega+1=0",
+      "verification": "Every formal X/Y monomial checked by independent Mobius/zeta and Eisenstein Fourier arithmetic. Local blocks verified separately. This file is not a Lean theorem.",
+      "certificate": "N-m20-rank2-upper-8203-compact.json",
+      "sha256": "7529aafe5aab4174dd18b7262b7508b290bdb9a6e3f5b51c9e33971dab173805"
+    },
+    {
+      "schema": "norrell-rank2-compact-construction/v1",
+      "columns": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "block_costs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "triples_per_direction": [
+        0,
+        4,
+        4,
+        3
+      ],
+      "singles_per_direction": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "oriented_directions": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "copies": 33,
+      "phase_rank": 2,
+      "phase_terms": 9,
+      "outer_product_terms": 1594323,
+      "correction_product_terms": 789145,
+      "distinct_nonzero_product_terms": 2383468,
+      "all_formal_coefficients_checked": 2048,
+      "integer_coefficient_histogram": {
+        "-82": 1,
+        "-28": 27,
+        "-10": 84,
+        "-8": 57,
+        "-5": 48,
+        "-4": 14,
+        "-2": 204,
+        "-1": 551,
+        "0": 439,
+        "1": 88,
+        "2": 160,
+        "4": 188,
+        "8": 68,
+        "10": 84,
+        "19": 24,
+        "28": 8,
+        "55": 3
+      },
+      "common_denominator_exponent": 13,
+      "local_rule": "size1: Z(k)=P(k); size3: Z(k)=sum_u P(u)P(u)P(u+k)/3; Y=B^size",
+      "outer_rule": "sum_z tensor_i Z_i(dot(z,h_i)) / 9",
+      "correction_rule": "sum_T c(T) tensor_{i notin T} Z_i(0) tensor_{i in T} B^size_i",
+      "atom_definition": "A=(1,1,-2); B=(-1,-1,-1); P(k)=A+omega^k*B; omega^2+omega+1=0",
+      "verification": "Every formal X/Y monomial checked by independent Mobius/zeta and Eisenstein Fourier arithmetic. Local blocks verified separately. This file is not a Lean theorem.",
+      "certificate": "N-m33-rank2-upper-2383468-compact.json",
+      "sha256": "4f57e1fb108ee48be968adcaa7cbef65a3641aa25f883377c1d5c0ff21fc725a"
+    },
+    {
+      "schema": "norrell-rank2-compact-construction/v1",
+      "columns": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "block_costs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "triples_per_direction": [
+        0,
+        4,
+        5,
+        3
+      ],
+      "singles_per_direction": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "oriented_directions": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "copies": 36,
+      "phase_rank": 2,
+      "phase_terms": 9,
+      "outer_product_terms": 4782969,
+      "correction_product_terms": 4101364,
+      "distinct_nonzero_product_terms": 8884333,
+      "all_formal_coefficients_checked": 4096,
+      "integer_coefficient_histogram": {
+        "-82": 12,
+        "-28": 135,
+        "-10": 262,
+        "-8": 130,
+        "-5": 70,
+        "-4": 43,
+        "-2": 360,
+        "-1": 1088,
+        "0": 602,
+        "1": 170,
+        "2": 230,
+        "4": 439,
+        "8": 120,
+        "10": 259,
+        "19": 108,
+        "26": 1,
+        "28": 39,
+        "55": 27,
+        "163": 1
+      },
+      "common_denominator_exponent": 14,
+      "local_rule": "size1: Z(k)=P(k); size3: Z(k)=sum_u P(u)P(u)P(u+k)/3; Y=B^size",
+      "outer_rule": "sum_z tensor_i Z_i(dot(z,h_i)) / 9",
+      "correction_rule": "sum_T c(T) tensor_{i notin T} Z_i(0) tensor_{i in T} B^size_i",
+      "atom_definition": "A=(1,1,-2); B=(-1,-1,-1); P(k)=A+omega^k*B; omega^2+omega+1=0",
+      "verification": "Every formal X/Y monomial checked by independent Mobius/zeta and Eisenstein Fourier arithmetic. Local blocks verified separately. This file is not a Lean theorem.",
+      "certificate": "N-m36-rank2-upper-8884333-compact.json",
+      "sha256": "442887a89300f374b8787609431538a4c525c1714723c0a1bcd12306ef2f9244"
+    }
+  ],
+  "exact_exponent_comparisons": [
+    {
+      "search": "rank2_mixed_results.json",
+      "copy_counts_checked": 84,
+      "comparison": "rank_bound^21 >= 10552^copies for every per-copy minimum",
+      "exponent_improvements": 0
+    },
+    {
+      "search": "nested_block_results.json",
+      "copy_counts_checked": 100,
+      "comparison": "rank_bound^21 >= 10552^copies for every per-copy minimum",
+      "exponent_improvements": 0
+    },
+    {
+      "search": "rank2_pair_results.json",
+      "copy_counts_checked": 75,
+      "comparison": "rank_bound^21 >= 10552^copies for every per-copy minimum",
+      "exponent_improvements": 0
+    }
+  ],
+  "arithmetic": "unbounded Python integers; complete subset-cube checks"
+}

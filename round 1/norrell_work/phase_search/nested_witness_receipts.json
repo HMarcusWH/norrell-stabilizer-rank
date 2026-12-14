@@ -1,0 +1,322 @@
+{
+  "local_block_checks": [
+    {
+      "size": 1,
+      "k": 0,
+      "rank_bound": 1,
+      "amplitudes": 3,
+      "denominator_exponent": 0,
+      "B_scalar": 1
+    },
+    {
+      "size": 1,
+      "k": 1,
+      "rank_bound": 1,
+      "amplitudes": 3,
+      "denominator_exponent": 0,
+      "B_scalar": 1
+    },
+    {
+      "size": 1,
+      "k": 2,
+      "rank_bound": 1,
+      "amplitudes": 3,
+      "denominator_exponent": 0,
+      "B_scalar": 1
+    },
+    {
+      "size": 2,
+      "k": 0,
+      "rank_bound": 2,
+      "amplitudes": 9,
+      "denominator_exponent": 1,
+      "B_scalar": -1
+    },
+    {
+      "size": 2,
+      "k": 1,
+      "rank_bound": 2,
+      "amplitudes": 9,
+      "denominator_exponent": 1,
+      "B_scalar": -1
+    },
+    {
+      "size": 2,
+      "k": 2,
+      "rank_bound": 2,
+      "amplitudes": 9,
+      "denominator_exponent": 1,
+      "B_scalar": -1
+    },
+    {
+      "size": 3,
+      "k": 0,
+      "rank_bound": 3,
+      "amplitudes": 27,
+      "denominator_exponent": 1,
+      "B_scalar": 1
+    },
+    {
+      "size": 3,
+      "k": 1,
+      "rank_bound": 3,
+      "amplitudes": 27,
+      "denominator_exponent": 1,
+      "B_scalar": 1
+    },
+    {
+      "size": 3,
+      "k": 2,
+      "rank_bound": 3,
+      "amplitudes": 27,
+      "denominator_exponent": 1,
+      "B_scalar": 1
+    },
+    {
+      "size": 4,
+      "k": 0,
+      "rank_bound": 7,
+      "amplitudes": 81,
+      "denominator_exponent": 1,
+      "B_scalar": -4
+    },
+    {
+      "size": 4,
+      "k": 1,
+      "rank_bound": 7,
+      "amplitudes": 81,
+      "denominator_exponent": 1,
+      "B_scalar": -4
+    },
+    {
+      "size": 4,
+      "k": 2,
+      "rank_bound": 7,
+      "amplitudes": 81,
+      "denominator_exponent": 1,
+      "B_scalar": -4
+    },
+    {
+      "size": 5,
+      "k": 0,
+      "rank_bound": 9,
+      "amplitudes": 243,
+      "denominator_exponent": 2,
+      "B_scalar": 1
+    },
+    {
+      "size": 5,
+      "k": 1,
+      "rank_bound": 9,
+      "amplitudes": 243,
+      "denominator_exponent": 2,
+      "B_scalar": 1
+    },
+    {
+      "size": 5,
+      "k": 2,
+      "rank_bound": 9,
+      "amplitudes": 243,
+      "denominator_exponent": 2,
+      "B_scalar": 1
+    },
+    {
+      "size": 7,
+      "k": 0,
+      "rank_bound": 27,
+      "amplitudes": 2187,
+      "denominator_exponent": 3,
+      "B_scalar": 1
+    },
+    {
+      "size": 7,
+      "k": 1,
+      "rank_bound": 27,
+      "amplitudes": 2187,
+      "denominator_exponent": 3,
+      "B_scalar": 1
+    },
+    {
+      "size": 7,
+      "k": 2,
+      "rank_bound": 27,
+      "amplitudes": 2187,
+      "denominator_exponent": 3,
+      "B_scalar": 1
+    }
+  ],
+  "witnesses": [
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "mixed cat blocks with ternary phase averaging and Boolean Mobius inversion",
+      "block_sizes": [
+        2,
+        1,
+        1
+      ],
+      "copies": 4,
+      "denominator": 9,
+      "denominator_exponent": 2,
+      "unnormalized_target": "A^m; A=(1,1,-2)",
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 7,
+      "raw_terms": 7,
+      "full_amplitudes": 81,
+      "deterministic_raw_probes": 8,
+      "witness": "N-m4-mixed-upper-7.json",
+      "boolean_coefficients_checked": 4
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "mixed cat blocks with ternary phase averaging and Boolean Mobius inversion",
+      "block_sizes": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "copies": 7,
+      "denominator": 27,
+      "denominator_exponent": 3,
+      "unnormalized_target": "A^m; A=(1,1,-2)",
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 26,
+      "raw_terms": 26,
+      "full_amplitudes": 2187,
+      "deterministic_raw_probes": 11,
+      "witness": "N-m7-mixed-upper-26.json",
+      "boolean_coefficients_checked": 5
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "mixed cat blocks with ternary phase averaging and Boolean Mobius inversion",
+      "block_sizes": [
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "copies": 12,
+      "denominator": 243,
+      "denominator_exponent": 5,
+      "unnormalized_target": "A^m; A=(1,1,-2)",
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 231,
+      "raw_terms": 231,
+      "full_amplitudes": null,
+      "deterministic_raw_probes": 48,
+      "witness": "N-m12-mixed-upper-231.json",
+      "boolean_coefficients_checked": 6
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "mixed cat blocks with ternary phase averaging and Boolean Mobius inversion",
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "copies": 17,
+      "denominator": 2187,
+      "denominator_exponent": 7,
+      "unnormalized_target": "A^m; A=(1,1,-2)",
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 2046,
+      "raw_terms": 2046,
+      "full_amplitudes": null,
+      "deterministic_raw_probes": 53,
+      "witness": "N-m17-mixed-upper-2046.json",
+      "boolean_coefficients_checked": 7
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "mixed cat blocks with ternary phase averaging and Boolean Mobius inversion",
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "copies": 20,
+      "denominator": 6561,
+      "denominator_exponent": 8,
+      "unnormalized_target": "A^m; A=(1,1,-2)",
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 7671,
+      "raw_terms": 7671,
+      "full_amplitudes": null,
+      "deterministic_raw_probes": 56,
+      "witness": "N-m20-mixed-upper-7671.json",
+      "boolean_coefficients_checked": 8
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "mixed cat blocks with ternary phase averaging and Boolean Mobius inversion",
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5
+      ],
+      "copies": 23,
+      "denominator": 19683,
+      "denominator_exponent": 9,
+      "unnormalized_target": "A^m; A=(1,1,-2)",
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 27838,
+      "raw_terms": 27838,
+      "full_amplitudes": null,
+      "deterministic_raw_probes": 59,
+      "witness": "N-m23-mixed-upper-27838.json",
+      "boolean_coefficients_checked": 8
+    }
+  ],
+  "elapsed_seconds": 4.763059139251709,
+  "scope": "Exact constructions with independently checked local identities and general formal-polynomial Mobius identity. Full direct amplitude evaluation at m4 and m7; larger witnesses raw-probe checked and structurally verified, not Lean compiled."
+}

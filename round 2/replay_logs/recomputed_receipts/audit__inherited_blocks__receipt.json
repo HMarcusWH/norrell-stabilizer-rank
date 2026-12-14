@@ -1,0 +1,193 @@
+{
+  "status": "pass",
+  "input_sha256": "6fb0ea9afe5223afd8c1c76e04e4027e500d21dba6220a438ff6f2fe071a242f",
+  "generator_sha256": "70aafc92cf5c29608e516daea2446e0fadcd7b19f29e27ccef30caf951dc704a",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "scope": "Independent exact physical qutrit amplitude audit of exported size-4, size-7, and size-8 block phase families; not a stabilizer-rank or global search-optimality theorem",
+  "method": "Integer Eisenstein arithmetic after denominator clearing; all Boolean patterns checked and Lean theorems quantified over each Fin (3^n) qutrit basis index; no native_decide",
+  "blocks": [
+    {
+      "size": 4,
+      "terms_per_phase": 6,
+      "scalar": [
+        "-1",
+        "0"
+      ],
+      "phase_receipts": [
+        {
+          "phase": 0,
+          "denominator": 9,
+          "exact_boolean_patterns_checked": 16,
+          "qutrit_coordinates_covered": 81,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": 1,
+          "denominator": 9,
+          "exact_boolean_patterns_checked": 16,
+          "qutrit_coordinates_covered": 81,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": 2,
+          "denominator": 9,
+          "exact_boolean_patterns_checked": 16,
+          "qutrit_coordinates_covered": 81,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "total_boolean_patterns_checked": 48,
+      "lean_source": "InheritedBlock4.lean",
+      "lean_source_sha256": "ca3061b05f82335948a3815070cd096a5dd1d1e881c2740120495e31aa65c5ca",
+      "lean_returncode": 0,
+      "kernel_gate_passed": true
+    },
+    {
+      "size": 7,
+      "terms_per_phase": 25,
+      "scalar": [
+        "4",
+        "0"
+      ],
+      "phase_receipts": [
+        {
+          "phase": 0,
+          "denominator": 27,
+          "exact_boolean_patterns_checked": 128,
+          "qutrit_coordinates_covered": 2187,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "phase": 1,
+          "denominator": 27,
+          "exact_boolean_patterns_checked": 128,
+          "qutrit_coordinates_covered": 2187,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": 2,
+          "denominator": 27,
+          "exact_boolean_patterns_checked": 128,
+          "qutrit_coordinates_covered": 2187,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "total_boolean_patterns_checked": 384,
+      "lean_source": "InheritedBlock7.lean",
+      "lean_source_sha256": "9bc63724d4ade695060d0601552fde61f2dd67f25086f25c6b2b4a122614f559",
+      "lean_returncode": 0,
+      "kernel_gate_passed": true
+    },
+    {
+      "size": 8,
+      "terms_per_phase": 35,
+      "scalar": [
+        "-4",
+        "0"
+      ],
+      "phase_receipts": [
+        {
+          "phase": 0,
+          "denominator": 27,
+          "exact_boolean_patterns_checked": 256,
+          "qutrit_coordinates_covered": 6561,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "phase": 1,
+          "denominator": 27,
+          "exact_boolean_patterns_checked": 256,
+          "qutrit_coordinates_covered": 6561,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": 2,
+          "denominator": 27,
+          "exact_boolean_patterns_checked": 256,
+          "qutrit_coordinates_covered": 6561,
+          "corrupt_coefficient_rejected": true,
+          "negative_control_pattern": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "total_boolean_patterns_checked": 768,
+      "lean_source": "InheritedBlock8.lean",
+      "lean_source_sha256": "14e57e125605cabe31548f09abc0c3869460e7de452aea080cb8dc800b133357",
+      "lean_returncode": 0,
+      "kernel_gate_passed": true
+    }
+  ]
+}

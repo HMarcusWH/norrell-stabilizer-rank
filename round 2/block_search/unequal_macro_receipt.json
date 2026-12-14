@@ -1,0 +1,8 @@
+{
+  "exact_support_checks": 4018,
+  "encabulator_operations": 699256,
+  "successful_cases": 6,
+  "cpu_seconds": null,
+  "timing_note": "The initial inline discovery command did not record process CPU time; the portable replay script records it.",
+  "scope": "Four explicitly listed unequal macro pairs; outside_B2..5; exhaustive cheaper16-column macro supports until first improvement."
+}

@@ -1,0 +1,30 @@
+/workspace/scratch/fe3d2778b37d/racr_round2/audit/fiber_rewrite/SingletonFiberRewrite.lean:10:15: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/fe3d2778b37d/racr_round2/audit/fiber_rewrite/SingletonFiberRewrite.lean:12:10: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/fe3d2778b37d/racr_round2/audit/fiber_rewrite/SingletonFiberRewrite.lean:12:14: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/fe3d2778b37d/racr_round2/audit/fiber_rewrite/SingletonFiberRewrite.lean:14:11: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'SingletonFiberRewrite.coordinate_0' depends on axioms: [propext, Quot.sound]
+'SingletonFiberRewrite.coordinate_1' depends on axioms: [propext, Quot.sound]
+'SingletonFiberRewrite.coordinate_2' depends on axioms: [propext, Quot.sound]
+'SingletonFiberRewrite.coordinate_3' depends on axioms: [propext, Quot.sound]
+'SingletonFiberRewrite.macro_rewrite' depends on axioms: [propext, Quot.sound]
+'SingletonFiberRewrite.every_outside_amplitude' depends on axioms: [propext, Quot.sound]

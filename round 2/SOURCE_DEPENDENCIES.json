@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.8"
+  },
+  "lean": "4.35.0",
+  "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+  "encabulator_repository": "https://github.com/HMarcusWH/Riemann-Encabulator-2",
+  "encabulator_sources": {
+    "companions/discovery/discover.py": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+    "companions/theorems/src/lib.rs": "7727f4f961763ddcaa496b85d3836d669220ec1ba6909a65a1112bf8e0959649",
+    "research/theorems/formalize.py": "a646e3864a338151d98add03ecde777f84bb359a41cd97dcd27940c36209a803"
+  },
+  "previous_archive_sha256": "53ae0291e756a7dbd22790bd4aca323f165f019032ec1760018bca5c401ba4cf",
+  "racr_paper_sha256": "2f35acb0a8e2fd98d99bde75bed669ecfca0230b27beff803c1d44bde39a7383",
+  "repository_modified": false,
+  "external_dependencies": "The pinned engine checkout and Lean executable are external dependencies, not embedded copies."
+}

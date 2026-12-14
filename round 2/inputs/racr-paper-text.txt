@@ -1,0 +1,1054 @@
+PAGE 1
+Residual-Aware Computational Routing:
+Path-Ordered Control of Expensive Computation
+Under Budget and Validity Constraints
+Marcus Hermansson
+Independent Researcher
+hmwh.se
+Abstract
+Large simulations and inference systems often cannot afford full-state computation at every
+step.
+They therefore rely on reduced states, local updates, adaptive refinement, selective
+verification, early termination, and occasional escalation to more expensive solvers. This paper
+introduces Residual-Aware Computational Routing (RACR), a general framework for treating
+computational operations as admissible moves through an abstract state/action manifold. A
+routing controller selects bounded sequences of local updates, projections, audits, refinements,
+solver-mode switches, branches, stops, and abstentions under cost, dependency, uncertainty,
+and validity constraints. The framework maintains correctness pressure through residual audits
+comparing update-then-project against project-then-update paths, together with trust-region
+control, re-lock conditions, audit memory, and explicit failure behavior. The contribution is not
+a new domain-specific solver. It is a reusable control architecture for path-ordering expensive
+computation while making approximation boundaries, certificates, and failure modes explicit.
+Contents
+1
+Introduction
+4
+1.1
+Contributions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4
+1.2
+What this paper does not claim . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5
+1.3
+Paper organization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5
+2
+Related Work
+5
+2.1
+Tensor-network contraction ordering . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5
+2.2
+Adaptive mesh refinement and multiresolution simulation
+. . . . . . . . . . . . . . .
+5
+2.3
+Adaptive and conditional neural computation . . . . . . . . . . . . . . . . . . . . . .
+5
+2.4
+Rational metareasoning and computation selection . . . . . . . . . . . . . . . . . . .
+6
+2.5
+Adaptive submodularity and active information acquisition
+. . . . . . . . . . . . . .
+6
+2.6
+Task-graph scheduling and distributed runtimes . . . . . . . . . . . . . . . . . . . . .
+6
+2.7
+Residual estimators, trust regions, and certified reduction . . . . . . . . . . . . . . .
+6
+3
+Formal Framework
+6
+3.1
+Full state and reduced controller state . . . . . . . . . . . . . . . . . . . . . . . . . .
+6
+3.2
+Computational moves
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7
+3.3
+Route objective . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7
+3.4
+Unresolved stress memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8
+3.5
+Path ordering and non-commutation . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8
+1
+
+
+PAGE 2
+4
+Controller Architecture
+8
+4.1
+Cheap observation
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8
+4.2
+Route proposal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8
+4.3
+Acceptance and abstention control
+. . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+4.4
+Audit memory
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+4.5
+Stop / zoom / branch / abstain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+4.6
+Why route-inspired control is useful
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+5
+Residual Certificates and Re-lock Gates
+9
+5.1
+Projection residual . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+9
+5.2
+Trust regions
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+10
+5.3
+Residual headroom in a dimensional ladder
+. . . . . . . . . . . . . . . . . . . . . . .
+10
+5.4
+Re-lock
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11
+5.5
+Audit certificates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11
+6
+Case Studies and Domain Mappings
+11
+6.1
+Dimensional vector navigation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+11
+6.2
+Tensor-network computation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+12
+6.3
+Adaptive PDE and mesh refinement
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+12
+6.4
+Dynamic inference and agentic compute . . . . . . . . . . . . . . . . . . . . . . . . .
+12
+6.5
+TSP/VRP as controller wind tunnel
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+12
+7
+Evaluation Methodology
+12
+7.1
+Evaluation tiers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+12
+7.2
+Metrics
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+13
+7.3
+Baselines
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+13
+7.4
+Promotion criteria
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+7.5
+A warning about proxy benchmarks
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+8
+Limitations and Failure Modes
+14
+8.1
+No global optimality guarantee . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+8.2
+Residuals are domain-specific . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+8.3
+Certificates may be too conservative . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+8.4
+Reduced states can fail silently . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+15
+8.5
+Proxy success can mislead . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+15
+8.6
+Controller overhead . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+15
+8.7
+Abstention must be operationally meaningful . . . . . . . . . . . . . . . . . . . . . .
+15
+9
+Conclusion
+15
+A Notation Summary
+16
+B Reference Algorithm
+18
+C Reference Controller Lineage: ICW/NSG Case Study
+18
+C.1
+Proxy versus native benchmark . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+18
+C.2
+Evidence posture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+18
+C.3
+Reusable lesson . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+18
+2
+
+
+PAGE 3
+D Evidence Discipline and Claim Promotion
+18
+D.1 Suggested promotion ladder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+19
+D.2 Minimum serving report . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+19
+3
+
+
+PAGE 4
+1
+Introduction
+Many computational systems are too large to solve by repeatedly evaluating their full hidden state.
+Tensor-network simulation, adaptive numerical solvers, dynamic neural inference, retrieval systems,
+agentic tool use, and planning systems all face a version of the same problem: the system must
+decide what internal computation to perform next before the runtime budget expires.
+A hard computation is therefore not only a mathematical problem. It is also a path-ordering
+problem. Which expensive local update should happen next? At what fidelity? Under what
+dependency constraints? When can a compressed state be trusted? When should the system refine,
+branch, switch solver mode, or abstain?
+This paper proposes Residual-Aware Computational Routing (RACR). The core idea is to treat
+internal computations as moves through an abstract computational state/action manifold. The
+“cities” are not physical destinations. They are local updates, projections, contractions, audits,
+refinements, solver switches, branch candidates, and abstentions. The “route” is a bounded sequence
+of computational moves.
+Claim Discipline
+The central claim is modest: many expensive computational systems share a route-control
+structure. RACR formalizes that structure and adds residual-aware validity gates so that
+reduced-state shortcuts remain permitted only while their declared evidence remains adequate.
+The motivating slogan is simple:
+The shortcut is allowed only while it remains honest.
+The framework is motivated by several adjacent literatures. Tensor-network contraction ordering
+already treats order as a major determinant of runtime and memory. Adaptive mesh refinement
+allocates expensive resolution only where needed. Adaptive computation and early-exit neural
+networks vary compute per input. Rational metareasoning studies which internal computations
+are worth performing. Task-graph systems schedule computations under dependency and resource
+constraints. These literatures contain important pieces of the puzzle. RACR’s purpose is to provide
+a general control language that places computational moves, residual audits, re-lock gates, trust
+regions, and abstention into one common framework.
+1.1
+Contributions
+This paper makes six contributions.
+1. It defines computational routing: path-ordering internal computational moves rather than
+routing physical vehicles or optimizing a static objective alone.
+2. It introduces a reduced-state controller model with explicit full state, reduced state, admissible
+moves, route constraints, budget state, and unresolved-stress memory.
+3. It formalizes residual audits comparing update-then-project and project-then-update paths.
+4. It distinguishes instability signals from branch authorization: a rupture, curvature spike, or
+residual warning is not sufficient to authorize branching unless a domain-specific re-lock or
+certificate condition is met.
+5. It separates proxy controller tests from native domain validation.
+6. It provides an evaluation discipline covering runtime, memory, residual error, observable error,
+certificate coverage, re-lock rate, abstention, and provenance.
+4
+
+
+PAGE 5
+1.2
+What this paper does not claim
+RACR is not a universal optimizer. It does not guarantee globally optimal computational routes.
+It does not replace domain-specific numerical analysis, residual estimators, verification methods,
+or physical laws. It does not claim that TSP/VRP solvers solve tensor physics, quantum gravity,
+planning, or adaptive inference. Route-inspired solvers are one possible controller family. The
+framework is broader than any particular solver implementation.
+1.3
+Paper organization
+Section 2 reviews adjacent work. Section 3 defines the formal model. Section 4 presents the
+stop/zoom/branch/abstain controller. Section 5 develops residual certificates and re-lock gates.
+Section 6 sketches use cases.
+Section 7 proposes benchmark methodology.
+Section 8 records
+limitations and failure modes. Appendices provide notation, pseudocode, a controller case-study
+lineage, and evidence-discipline templates.
+2
+Related Work
+RACR is best understood as a synthesis layer over several mature research families, not as a
+replacement for them.
+2.1
+Tensor-network contraction ordering
+Tensor-network methods are used across quantum many-body simulation, quantum circuit simulation,
+graphical models, and numerical linear algebra. For irregular networks, contraction path quality
+can dominate runtime and memory footprint. Hyper-optimized contraction methods search for
+high-quality contraction paths and may improve computational feasibility by large factors [Gray
+and Kourtis, 2020, Smith and Gray, 2018].
+RACR generalizes the path-ordering perspective
+beyond static contraction order: local tensor updates, projection, refinement, residual checks, and
+solver-mode switches are all treated as route elements.
+2.2
+Adaptive mesh refinement and multiresolution simulation
+Adaptive mesh refinement (AMR) allocates resolution where a simulation requires it, often using
+local error indicators and multilevel grids [Berger and Oliger, 1984, Berger and Colella, 1989].
+AMR is one of the clearest scientific-computing precedents for RACR: it already treats expensive
+high-resolution computation as something to be selectively routed. RACR abstracts this into a
+broader controller template where refinement is one admissible move among many.
+2.3
+Adaptive and conditional neural computation
+Adaptive computation methods vary computation depth by input. Adaptive Computation Time
+lets recurrent networks learn how many internal steps to execute [Graves, 2016]. BranchyNet
+and early-exit systems allow samples to exit intermediate classifiers when confidence is sufficient
+[Teerapittayanon et al., 2017]. PonderNet learns a distribution over computation steps and trades off
+accuracy against computation [Banino et al., 2021]. RACR shares the resource-adaptive motivation
+but adds explicit route structure, heterogeneous action types, residual audits, and abstention
+behavior.
+5
+
+
+PAGE 6
+2.4
+Rational metareasoning and computation selection
+Rational metareasoning studies which computations an agent should perform under bounded
+resources. Work on selecting computations provides theoretical and empirical frameworks for
+evaluating internal simulations and information-gathering operations [Hay et al., 2014]. Bayesian
+metalevel policy search approximates optimal computation selection when exact metareasoning
+is intractable [Callaway et al., 2017]. RACR is strongly aligned with this view, but focuses on
+operational routing of heterogeneous computational moves through reduced-state representations.
+2.5
+Adaptive submodularity and active information acquisition
+Adaptive submodularity provides guarantees for certain adaptive decision problems under partial
+observability [Golovin and Krause, 2011]. Active learning and value-of-information methods also
+choose measurements or computations sequentially. RACR does not assume submodularity, but it
+can use adaptive-submodular objectives as route scorers where those assumptions hold.
+2.6
+Task-graph scheduling and distributed runtimes
+Distributed runtimes such as Ray expose dynamic task and actor execution over distributed systems
+[Moritz et al., 2017]. Task scheduling is an important implementation substrate for RACR, but
+not equivalent to the framework. A scheduler asks when and where to run tasks under system
+constraints. RACR asks which computational tasks should exist in the next route segment, whether
+the reduced state remains valid, and when the system must refine or abstain.
+2.7
+Residual estimators, trust regions, and certified reduction
+Residual-based numerical methods, trust-region optimization, reduced-order modeling, selective
+classification, and conformal prediction all contribute relevant pieces of the validity story [Conn
+et al., 2000, Quarteroni et al., 2015, El-Yaniv and Wiener, 2010, Vovk et al., 2005]. RACR treats
+residuals and certificates as controller-facing objects: they not only evaluate a result after the fact;
+they influence which computations are admissible next.
+3
+Formal Framework
+3.1
+Full state and reduced controller state
+Definition 1 (Full state). Let Xt ∈Sfull denote the full hidden state of a computational system at
+controller time t. The full state may be a tensor network, a PDE state, a belief state, a retrieval
+archive, an agent memory state, or another domain-specific object.
+Definition 2 (Reduced controller state). Let
+zt = Π(Xt) ∈Sred
+denote a reduced controller state obtained through a projection, compression, coarse-graining, sum-
+mary, partial observation, or learned embedding. The reduced state is cheaper to inspect and update
+than Xt.
+The projection Π need not be exact. In fact, the central problem of RACR is that zt may cease
+to represent Xt honestly when hidden dimensions, dependencies, or unresolved residuals become
+decision-relevant.
+6
+
+
+PAGE 7
+Area
+Existing focus
+RACR distinction
+Tensor contraction or-
+dering
+Find efficient contraction paths
+under memory and runtime con-
+straints.
+Extends path choice to dynamic up-
+dates, projection, audits, refinements,
+and abstention.
+Adaptive mesh refine-
+ment
+Allocate high resolution to regions
+with local error or physical need.
+Treats refinement as one computational
+move inside a general route controller.
+Adaptive neural com-
+pute
+Vary depth or early-exit per input.
+Adds heterogeneous action routing,
+residual certificates, and audit memory.
+Rational metareasoning
+Select useful internal computa-
+tions under resource bounds.
+Provides an operational route model
+with stop/zoom/branch/abstain deci-
+sions.
+Task scheduling
+Schedule tasks over compute re-
+sources and dependencies.
+Chooses which computation should be
+performed next and whether its reduced
+state is valid.
+Certified reduction
+Bound approximation error and
+validity.
+Makes residual evidence a first-class con-
+trol signal for route selection.
+Table 2.1: Adjacent literatures and the specific role of RACR. The framework is a synthesis and
+control abstraction, not a claim to subsume these fields.
+3.2
+Computational moves
+Definition 3 (Computational move). An admissible computational move a ∈A(zt) is an operation
+available to the controller at reduced state zt. Examples include:
+a ∈{local update, projection, audit, refinement, solver switch, branch, stop, abstain}.
+A move has cost, dependency requirements, uncertainty effects, and validity implications. Some
+moves produce outputs; some only gather information; some refine the representation; some reject
+or defer action.
+Definition 4 (Computational route). A computational route is an ordered sequence of moves
+Γ = (a1, a2, . . . , ak),
+ai ∈A(zt+i).
+A route is valid only if it satisfies dependency, budget, trust-region, and certificate constraints.
+3.3
+Route objective
+The generic RACR controller selects a route segment according to an objective of the form
+Γ⋆= arg
+min
+Γ∈Rvalid
+
+X
+ai∈Γ
+c(ai) + λrεres(Γ) + λdεdep(Γ) + λuU(Γ) + λbB(Γ) −λvV (Γ)
+
+.
+(1)
+Here c(ai) is computational cost, εres is residual or approximation risk, εdep is dependency or locality
+violation, U is uncertainty or unresolved hidden-state stress, B is budget pressure, and V is expected
+value or information gain.
+The form in eq. (1) is a template, not a universal loss.
+Different domains instantiate its
+terms differently. A tensor network may emphasize memory and contraction error; a PDE solver
+may emphasize conservation residuals; an LLM agent may emphasize verification cost and risk of
+unsupported action.
+7
+
+
+PAGE 8
+Reduced state
+zt
+Admissible
+moves A(zt)
+Route selector
+Γ⋆
+Execute
+next move
+Audit /
+certificate
+Accept, refine,
+branch, abstain
+Figure 3.1: The RACR controller loop. Computation is routed through admissible moves, audited,
+and either accepted, refined, branched, or abstained.
+3.4
+Unresolved stress memory
+Definition 5 (Audit memory / stress state). Let Ξt denote a controller-side state summarizing
+unresolved residuals, failed certificates, budget burn, prior abstentions, provenance, and recent
+trust-region violations.
+The stress state prevents the controller from treating each local decision as independent. A
+cheap move may be acceptable once but not repeatedly if residuals accumulate. A branch may
+be allowed after re-lock but blocked if related branch attempts recently failed. A result may be
+withheld if provenance is insufficient even when the numerical score looks good.
+3.5
+Path ordering and non-commutation
+Order matters when computational moves do not commute:
+ai ◦aj ̸= aj ◦ai.
+For example, projecting before updating may differ from updating before projecting; refining before
+branching may differ from branching before refining; verifying before emitting may differ from
+emitting before verifying. RACR treats such order effects as first-class.
+4
+Controller Architecture
+A RACR controller separates four responsibilities: cheap observation, route proposal, acceptance
+control, and audit memory. The separation is important because an interesting signal should not
+automatically license an expensive or unsafe computational branch.
+4.1
+Cheap observation
+The observer reads low-cost telemetry from the reduced state. Examples include margins, rank
+stability, residual headroom, local curvature, entropy, dependency gaps, budget burn, and recent
+failure history. The observer’s job is not to decide truth. It nominates where computation may need
+to go next.
+4.2
+Route proposal
+The route proposer generates candidate move sequences. A candidate may be short, such as audit
+then emit, or longer, such as refine local patch, run solver switch, check residual, then emit if certified.
+The controller need not solve the entire route globally at every step; a receding-horizon controller
+can select only the next move or next short segment.
+8
+
+
+PAGE 9
+4.3
+Acceptance and abstention control
+The acceptance controller decides whether a result, branch, or solver transition is licensed. Its action
+set includes:
+{emit, continue, zoom, refine, branch, switch, ask, abstain}.
+The most important design rule is that instability is not enough. A curvature spike, residual
+warning, or rank flip may justify investigation, but it does not by itself justify a branch or output.
+The system must either obtain a certificate, recover stability at a higher fidelity, or remain anchored.
+4.4
+Audit memory
+Audit memory stores unresolved stress. It can include residual summaries, failed hard certificates,
+re-lock failures, provenance hashes, compute budgets, and action dispositions. This turns RACR
+from a stateless heuristic into a governed control loop.
+4.5
+Stop / zoom / branch / abstain
+The controller lifecycle can be summarized as follows:
+1. Stop when the reduced state is sufficiently certified and no decision-relevant hidden risk
+remains.
+2. Zoom when the reduced state is uncertain but recoverable by higher-fidelity computation.
+3. Branch when a rupture or inflection signal is followed by a legal re-lock or other domain-specific
+stability condition.
+4. Abstain when neither cheap computation nor refinement can support a licensed result within
+budget.
+4.6
+Why route-inspired control is useful
+The repeated question has routing shape:
+Given many possible expensive local moves, what is the cheapest valid sequence to
+perform next without violating constraints or misrepresenting the reduced state?
+This does not require a literal TSP/VRP solver. It means that route-optimization concepts—
+costs, constraints, admissible moves, partial plans, portfolios, receding horizons, and certificates—are
+useful for controlling computation itself.
+5
+Residual Certificates and Re-lock Gates
+The defining feature of RACR is that reduced computation is not trusted merely because it is
+cheap. It must remain inside declared validity bounds.
+5.1
+Projection residual
+The central audit compares two paths:
+1. update the full state, then project down;
+2. project down, then update cheaply in the reduced state.
+9
+
+
+PAGE 10
+Observe reduced
+state
+Certified?
+Stop / emit
+Can zoom
+or refine?
+Zoom / refine
+Rupture
+re-locked?
+Branch
+Anchor / abstain
+yes
+no
+yes
+no
+yes
+no
+Figure 4.1: Stop/zoom/branch/abstain control.
+A signal can request more computation, but
+branching requires a stability or re-lock condition.
+This gives the projection residual
+εΠ(Xt) =
+Π
+ Ufull(Xt)
+ −Ured
+ Π(Xt)
+ .
+(2)
+A reduced update is admissible only if
+εΠ(Xt) ≤τΠ(zt, Ξt),
+(3)
+where τΠ is a declared tolerance that may depend on the current reduced state, trust region, and
+stress history.
+5.2
+Trust regions
+A trust region is the local domain in which a reduced state and its update rule are considered valid.
+If residuals rise, dependencies are violated, or hidden-state stress accumulates, the trust region
+shrinks. If audits succeed and re-locks are stable, the trust region may expand.
+Definition 6 (Trust region). A trust region T (zt, Ξt) ⊆Sred is a local validity patch in which the
+reduced controller’s move set and residual tolerances are licensed.
+5.3
+Residual headroom in a dimensional ladder
+A useful special case is dimensional vector navigation. Let ¯zx be a unit-normalized full embedding
+and U be a versioned basis. At rung d, define the raw prefix and residual by
+p(d)
+x
+=
+
+U⊤¯zx
+
+1:d,
+r(d)
+x
+=
+
+U⊤¯zx
+
+d+1:D.
+10
+
+
+PAGE 11
+The residual headroom is
+ϵd(x) = ∥r(d)
+x ∥2 = 1 −∥p(d)
+x ∥2.
+(4)
+If raw prefixes are used for certification, Cauchy–Schwarz gives a hard cosine uncertainty radius
+ρd(x, y) =
+q
+ϵd(x)ϵd(y).
+(5)
+A compressed-rung winner is certified only if its lower bound exceeds every competitor’s upper
+bound, up to numerical slack.
+5.4
+Re-lock
+Some systems exhibit meaningful instability: rank flips, curvature, discontinuities, branch candidates,
+or local ruptures. RACR separates rupture detection from branch authorization.
+Definition 7 (Re-lock). A re-lock is a domain-specific stability recovery condition after an instability
+or candidate branch. It requires the neighborhood, observable, constraint set, or reduced representation
+to re-stabilize within a declared number of higher-fidelity checks.
+A general branch rule is
+BranchAllowed = RuptureSignal ∧ReLock ∧BudgetOK ∧SafeSetOK.
+(6)
+Without re-lock, the correct action is not creative expansion. It is zoom, anchor retrieval, or
+abstention.
+5.5
+Audit certificates
+A RACR output should be accompanied by an audit object:
+H = (Γ, cost, residuals, certificates, thresholds, provenance, disposition).
+The audit object states what the controller did, what it paid, what it checked, what failed, and
+what action is licensed.
+6
+Case Studies and Domain Mappings
+This section sketches how RACR maps to several domains. The examples are intentionally modest:
+they illustrate the framework rather than claiming benchmark superiority.
+6.1
+Dimensional vector navigation
+In dimensional vector navigation, the full state is a high-dimensional representation and the reduced
+states are prefix or compressed views. The controller decides whether to stop at a cheap rung, zoom
+to a higher rung, branch around an instability, or retrieve from the full anchor.
+Typical moves include ranking at rung d, computing the margin, estimating residual headroom,
+zooming to d + ∆, hard-certifying the winner, or abstaining to the anchor.
+This is the clearest native benchmark for stop/zoom/branch/abstain logic because the full anchor
+can often be computed for synthetic and moderate real datasets. It also exposes late reversals,
+hubness traps, braid-like neighborhood changes, and long-tail retrieval cases.
+11
+
+
+PAGE 12
+6.2
+Tensor-network computation
+For tensor networks, the full state may be a large tensor network or hidden contraction/update
+state. The reduced controller state summarizes local patch costs, bond dimensions, estimated
+contraction error, memory pressure, and residual risk. Moves include contraction, local tensor
+update, truncation, bond expansion, canonicalization, residual check, and solver switch.
+RACR does not replace contraction-path optimization. Rather, it wraps contraction and update
+choices into a broader route controller that can ask: should the system contract now, refine a patch,
+check a residual, change ordering, or abstain from a reduced-state shortcut?
+6.3
+Adaptive PDE and mesh refinement
+For PDE solvers, the full state is a high-resolution discretized physical field. The reduced state may
+be a coarse mesh, emulator, local residual map, or multilevel summary. Moves include coarse solve,
+local refinement, flux correction, conservation audit, rollback, and step-size change.
+In this domain, RACR’s residual terms may be instantiated with conservation errors, discretiza-
+tion residuals, local truncation estimates, stability violations, or boundary-condition mismatches.
+6.4
+Dynamic inference and agentic compute
+In dynamic inference systems, the controller may choose among shallow model inference, deeper
+model inference, retrieval, tool calls, verifier calls, human review, or abstention. The full state may
+include unavailable ground truth, latent task state, or external evidence. The reduced state includes
+current context, uncertainty, retrieved evidence, budget, and risk.
+RACR is useful here because many modern AI systems do not need maximum computation on
+every input. They need the right computation, under budget, with a clear answer to whether the
+current evidence is enough.
+6.5
+TSP/VRP as controller wind tunnel
+Routing problems can be useful proxy environments for testing move ordering, budget accounting,
+policy firing, and failure detection. However, proxy success in TSP/VRP does not validate native
+geometry in semantic, physical, or tensor domains. TSP/VRP has a crisp scalar cost surface; many
+native domains involve hidden state, representation instability, and validity conditions that the
+proxy does not contain.
+The correct role of TSP/VRP is therefore:
+A wind tunnel for controller mechanics, not a proof that the native domain has been
+solved.
+7
+Evaluation Methodology
+A RACR evaluation should test more than final quality. It must measure whether the controller
+spends computation well, respects validity limits, and fails honestly.
+7.1
+Evaluation tiers
+We propose four evaluation tiers.
+12
+
+
+PAGE 13
+Domain
+Route moves
+Native residual/certificate
+Vector retrieval
+stop, zoom, rank, certify, anchor
+residual headroom, rank stability, hard
+cosine bounds
+Tensor networks
+contract,
+truncate,
+refine,
+canonicalize
+truncation error,
+observable error,
+memory bound
+PDE / AMR
+coarse solve, refine, flux correct,
+rollback
+conservation residual, local error esti-
+mate
+Dynamic inference
+early exit, retrieve, verify, esca-
+late, abstain
+confidence calibration, evidence suffi-
+ciency, verifier result
+Agentic systems
+tool call, memory lookup, cri-
+tique, ask, abstain
+provenance, contradiction, task-risk
+threshold
+Table 6.1: Example RACR instantiations. The framework requires domain-specific residuals and
+admissibility rules.
+Tier 1: Synthetic route-control tasks.
+Construct controlled tasks where the optimal move
+sequence is known or approximately known. These isolate controller behavior: budget accounting,
+dependency handling, residual response, and abstention.
+Tier 2: Native reduced/full comparison.
+Use domains where the full state can be computed
+for moderate instances. Examples include synthetic vector retrieval, small tensor networks, or toy
+PDE systems. This tier measures whether reduced updates remain faithful to the full anchor.
+Tier 3: Domain benchmark integration.
+Evaluate on established domain benchmarks: tensor
+contraction instances, AMR test problems, dynamic inference datasets, or retrieval benchmarks.
+This tier tests practical usefulness rather than only internal consistency.
+Tier 4: Stress and red-team scenarios.
+Introduce adversarial cases: late reversals, hidden
+dependencies, rank flips, hubness traps, stiff PDE regions, misleading confidence, or evidence
+missingness. This tier measures whether the controller abstains or zooms when it should.
+7.2
+Metrics
+A benchmark report should include:
+• Compute cost: runtime, FLOPs, memory, tokens, tool calls, or solver iterations.
+• Quality: full-state error, observable error, Recall@K, task accuracy, or objective gap.
+• Audit behavior: residual violations, certificate coverage, re-lock rate, abstention rate.
+• Robustness: performance under distribution shift, adversarial scenarios, and hidden depen-
+dencies.
+• Governance: threshold declarations, configuration hash, provenance, failure ledger, and
+non-promoted exploratory results.
+7.3
+Baselines
+Suggested baselines include:
+1. full-state computation where possible;
+2. fixed low-fidelity computation;
+13
+
+
+PAGE 14
+3. greedy local update;
+4. random admissible update;
+5. standard domain-specific adaptive method;
+6. learned policy without residual certificates;
+7. RACR controller with residual and re-lock gates enabled.
+7.4
+Promotion criteria
+A RACR result should not be promoted from exploratory to serving claim unless it satisfies frozen
+criteria on untouched tests. At minimum, the report should state:
+• the active projection and basis;
+• the residual function and thresholds;
+• which moves were admissible;
+• which certificates were hard, soft, or absent;
+• which failures occurred;
+• what action is actually licensed.
+7.5
+A warning about proxy benchmarks
+Proxy benchmarks can be valuable. They can test whether a controller fires, accounts for cost, and
+avoids obvious collapse. They cannot validate a native domain’s geometry if the proxy lacks the
+native residuals, hidden-state structure, and failure modes.
+8
+Limitations and Failure Modes
+RACR is a framework, not a theorem of universal computation. Its usefulness depends on the
+quality of the projection, residuals, route proposals, and domain-specific admissibility rules.
+8.1
+No global optimality guarantee
+The route objective may be hard or impossible to solve globally. Practical controllers will usually
+use heuristics, learned policies, portfolios, or receding-horizon approximations. The framework does
+not guarantee globally optimal computational routes.
+8.2
+Residuals are domain-specific
+A residual that is meaningful in one domain may be meaningless in another. Tensor truncation error,
+PDE conservation residuals, retrieval headroom, and verifier confidence are not interchangeable.
+RACR requires domain-specific residual design.
+8.3
+Certificates may be too conservative
+Hard certificates can reject useful early exits. This is not a defect if the system is safety-critical, but
+it can reduce compute savings. In many practical systems, the controller may need a hierarchy of
+hard certificates, calibrated soft certificates, and abstention rules.
+14
+
+
+PAGE 15
+8.4
+Reduced states can fail silently
+The worst failure mode is a reduced state that appears stable while hiding decision-relevant full-state
+changes. RACR mitigates this through audits and stress memory, but cannot eliminate the risk
+without appropriate domain instrumentation.
+8.5
+Proxy success can mislead
+A route-control policy may perform well on a proxy and fail in the native domain. Proxy tests
+should therefore be reported as controller-mechanics evidence, not as native validation.
+8.6
+Controller overhead
+Metareasoning costs computation. A controller that spends too much effort choosing computations
+may defeat its own purpose. Practical RACR systems must measure controller overhead explicitly.
+8.7
+Abstention must be operationally meaningful
+Abstention is only useful if the surrounding system can handle it. In some deployments, abstention
+may mean human review; in others, anchor retrieval, safe fallback, or no-op. The fallback action
+must be part of the design.
+9
+Conclusion
+Expensive computation often contains an implicit routing problem. The system must choose what
+to compute next, at what fidelity, under which constraints, and with what evidence that the reduced
+state remains trustworthy.
+Residual-Aware Computational Routing makes that routing problem explicit. It treats local
+updates, projections, audits, refinements, solver switches, branches, stops, and abstentions as
+admissible moves through an abstract computational state/action manifold. It adds residual audits,
+trust regions, re-lock conditions, and audit memory so that cheap computation remains licensed
+only while its approximation boundaries remain visible.
+The framework is intentionally modest. It is not a universal solver and does not replace domain-
+specific mathematics. Its purpose is to give adaptive simulation, tensor computation, dynamic
+inference, and agentic compute systems a shared language for routing computation itself while
+preserving explicit validity and failure discipline.
+References
+Andrea Banino, Jan Balaguer, and Charles Blundell. Pondernet: Learning to ponder. arXiv preprint
+arXiv:2107.05407, 2021.
+Marsha J. Berger and Phillip Colella. Local adaptive mesh refinement for shock hydrodynamics.
+Journal of Computational Physics, 82(1):64–84, 1989.
+Marsha J. Berger and Joseph Oliger. Adaptive mesh refinement for hyperbolic partial differential
+equations. Journal of Computational Physics, 53(3):484–512, 1984.
+Frederick Callaway, Sayan Gul, Paul M. Krueger, Thomas L. Griffiths, and Falk Lieder. Learning to
+select computations. arXiv preprint arXiv:1711.06892, 2017.
+15
+
+
+PAGE 16
+Andrew R. Conn, Nicholas I. M. Gould, and Philippe L. Toint. Trust Region Methods. SIAM, 2000.
+Ran El-Yaniv and Yair Wiener. On the foundations of noise-free selective classification. Journal of
+Machine Learning Research, 11:1605–1641, 2010.
+Daniel Golovin and Andreas Krause. Adaptive submodular optimization under matroid constraints.
+arXiv preprint arXiv:1101.4450, 2011.
+Alex Graves.
+Adaptive computation time for recurrent neural networks.
+arXiv preprint
+arXiv:1603.08983, 2016.
+Johnnie Gray and Stefanos Kourtis. Hyper-optimized tensor network contraction. arXiv preprint
+arXiv:2002.01935, 2020.
+Nicholas Hay, Stuart Russell, David Tolpin, and Solomon Eyal Shimony. Selecting computations:
+Theory and applications. arXiv preprint arXiv:1408.2048, 2014.
+Marcus Hermansson. Icw-governed theta triple-prime hybrid solver v5.0: A universal architecture
+for tsp/vrp, 2025. Internal solver architecture paper.
+Marcus Hermansson. Gf-aoa 1.0: Godfather / one-field architecture-of-architectures language, 2026a.
+Internal architecture specification.
+Marcus Hermansson. Icw / nsg controller: Master research record and single source of truth, 2026b.
+Internal research record, version 1.0.
+Philipp Moritz, Robert Nishihara, Stephanie Wang, Alexey Tumanov, Richard Liaw, Eric Liang,
+Melih Elibol, Zongheng Yang, William Paul, Michael I. Jordan, and Ion Stoica. Ray: A distributed
+framework for emerging ai applications. arXiv preprint arXiv:1712.05889, 2017.
+Alfio Quarteroni, Andrea Manzoni, and Federico Negri. Reduced Basis Methods for Partial Differen-
+tial Equations: An Introduction. Springer, 2015.
+Daniel G. A. Smith and Johnnie Gray. opt_einsum—a python package for optimizing contraction
+order for einsum-like expressions. Journal of Open Source Software, 3(26):753, 2018.
+Surat Teerapittayanon, Bradley McDanel, and H. T. Kung. Branchynet: Fast inference via early
+exiting from deep neural networks. arXiv preprint arXiv:1709.01686, 2017.
+Vladimir Vovk, Alexander Gammerman, and Glenn Shafer. Algorithmic Learning in a Random
+World. Springer, 2005.
+A
+Notation Summary
+Note
+In some internal architecture lineages, Π is reserved for ports and rung operators are written
+as restriction/prolongation maps R and P. This paper uses Π in the standard mathematical
+sense of projection for public readability. Implementations may rename Π to avoid namespace
+collision.
+16
+
+
+PAGE 17
+Symbol
+Meaning
+Xt ∈Sfull
+Full hidden state at controller time t.
+zt ∈Sred
+Reduced controller state.
+Π
+Projection, compression, coarse-graining, or summary map.
+Σ
+Optional reconstruction/lift map from reduced to fuller state.
+A(zt)
+Admissible computational moves at state zt.
+Γ = (a1, . . . , ak)
+Computational route / move sequence.
+Rvalid
+Set of valid routes under constraints.
+Ufull
+Full-state update operator.
+Ured
+Reduced-state update operator.
+εΠ
+Projection residual comparing update-then-project and project-then-
+update.
+Ξt
+Audit memory / unresolved stress state.
+τΠ
+Residual tolerance.
+ϵd(x)
+Residual headroom at dimensional rung d.
+Table A.1: Core notation for RACR.
+Algorithm B.1 Residual-Aware Computational Routing Controller
+Require: Full or anchor state access where available; initial reduced state z0; budget B; residual
+thresholds; admissibility rules.
+1: Initialize audit memory Ξ0 ←∅
+2: Initialize route log H ←∅
+3: while B remains do
+4:
+Observe cheap telemetry from zt and Ξt
+5:
+Generate admissible move set A(zt, Ξt)
+6:
+Propose candidate route segments {Γj}
+7:
+Score candidates by cost, residual risk, dependency risk, uncertainty, value, and budget
+8:
+Select route segment Γ⋆
+9:
+Execute next move at ∈Γ⋆
+10:
+Update reduced state zt+1 and budget B
+11:
+if audit is required then
+12:
+Compute residual or certificate εt
+13:
+Append (at, εt, cost, disposition) to H
+14:
+if εt exceeds tolerance then
+15:
+Refine, zoom, switch solver, shrink trust region, anchor, or abstain
+16:
+end if
+17:
+end if
+18:
+if output is certified then
+19:
+return output, route log H, certificate summary, and disposition
+20:
+end if
+21: end while
+22: return abstention or anchor-only result with audit log H
+17
+
+
+PAGE 18
+B
+Reference Algorithm
+C
+Reference Controller Lineage: ICW/NSG Case Study
+This appendix records a design-lineage case study based on internal controller and solver records
+[Hermansson, 2026b, 2025]. It is not required for the main framework and should not be read as
+universal validation.
+The motivating controller lineage used three phases:
+• Intuition: cheap observations over a compressed representation, such as margins, residual
+headroom, rank stability, and curvature.
+• Creativity: controlled branch proposal at candidate inflection points.
+• Wisdom: acceptance, continuity, compression survival, certificates, abstention, and audit
+memory.
+The native target was high-dimensional vector navigation through a dimensional ladder, for
+example
+128 →256 →512 →1024.
+The key controller lesson was that a signal spike is not enough to license a branch. A branch requires
+re-lock: instability must be followed by neighborhood or representation stability at higher fidelity.
+C.1
+Proxy versus native benchmark
+TSP/VRP-style routing experiments were useful as a hostile wind tunnel for policy firing, budget
+accounting, and failure detection. They were not native validation of vector geometry. The native
+test problem was dimensional vector retrieval, where the full anchor representation could expose
+late reversals, braids, long-tail matches, and hubness traps.
+C.2
+Evidence posture
+A mature RACR-style evidence record should preserve exploratory results while clearly superseding
+unsupported serving claims. In the ICW/NSG lineage, preliminary heuristic results suggested
+compute savings on a synthetic vector ladder, but a later specification-faithful audit narrowed the
+serving claim: the implementation executed and passed invariant tests, while the available archive
+did not license early hard certification or creative branching. The compliant action was anchor
+retrieval.
+C.3
+Reusable lesson
+The reusable lesson is not a particular embedding basis or threshold. It is the evidence discipline:
+A controller may observe rupture, but it may not promote rupture into branch authority
+without a certificate, re-lock, or explicit abstention rule.
+D
+Evidence Discipline and Claim Promotion
+RACR systems should distinguish framework claims, implementation claims, evidence claims,
+and serving claims. This separation follows the same anti-drift discipline used in architecture-of-
+architectures source governance [Hermansson, 2026a]. A practical report should distinguish four
+planes:
+18
+
+
+PAGE 19
+1. Framework: the general controller abstraction.
+2. Implementation: a particular controller, solver, or runtime.
+3. Evidence: benchmark outputs, audits, red-team results, and failure logs.
+4. Serving claim: what the system is licensed to do under current evidence.
+A proxy result should not override native-domain evidence. A map should not override runtime
+law. A benchmark summary should not silently promote an exploratory result into a serving claim.
+D.1
+Suggested promotion ladder
+Status
+Meaning
+Exploratory
+Useful for insight; not a serving claim.
+Corrected
+Recomputed after a material implementation, metric, or domain
+correction.
+Specification-faithful
+Tested under the declared active specification and frozen thresholds.
+Promoted
+Licensed for a declared use under acceptance evidence.
+Rejected / held
+Not licensed; may remain as diagnostic or historical evidence.
+Table D.1: Suggested evidence-status vocabulary.
+D.2
+Minimum serving report
+A serving report should include:
+• active specification version;
+• dataset or state provenance;
+• projection and basis version;
+• admissible move set;
+• residual and certificate definitions;
+• thresholds;
+• benchmark split and untouched test policy;
+• failure ledger;
+• final licensed action.
+19

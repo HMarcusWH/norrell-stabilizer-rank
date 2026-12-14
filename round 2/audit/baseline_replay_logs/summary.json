@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "original_verifier",
+    "returncode": 0,
+    "seconds": 1.146367546003603
+  },
+  {
+    "stage": "mixed_witnesses",
+    "returncode": 0,
+    "seconds": 2.4554020870054956
+  },
+  {
+    "stage": "physical_orbits",
+    "returncode": 0,
+    "seconds": 0.648262746995897
+  },
+  {
+    "stage": "phase_certificates",
+    "returncode": 0,
+    "seconds": 0.11719738999818219
+  },
+  {
+    "stage": "symmetric_obstruction",
+    "returncode": 0,
+    "seconds": 0.030027446999156382
+  },
+  {
+    "stage": "baseline_tensor",
+    "returncode": 0,
+    "seconds": 0.14120159000594867
+  },
+  {
+    "stage": "extended_tensor",
+    "returncode": 0,
+    "seconds": 0.17970494800101733
+  },
+  {
+    "stage": "native_recurrences_and_lean",
+    "returncode": 0,
+    "seconds": 3.966480811999645
+  },
+  {
+    "stage": "seven_copy_lean",
+    "returncode": 0,
+    "seconds": 8.114237374997174
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "source_sha256": "eed6558f2da0b3043b2847fde95166d077e345d3bf3ec3ea4382b35aaeeaf6f6",
+  "terms": 10552,
+  "copies": 21,
+  "coordinate_subsets_checked": 1561,
+  "maximum_fiber_size_histogram": {
+    "1": {
+      "1": 21
+    },
+    "2": {
+      "1": 210
+    },
+    "3": {
+      "1": 1323,
+      "4": 7
+    }
+  },
+  "nontrivial_coordinate_subsets": [
+    {
+      "coordinates": [
+        0,
+        1,
+        2
+      ],
+      "fiber_size_histogram": {
+        "1": 1215,
+        "3": 2187,
+        "4": 694
+      }
+    },
+    {
+      "coordinates": [
+        3,
+        4,
+        5
+      ],
+      "fiber_size_histogram": {
+        "1": 1215,
+        "3": 2187,
+        "4": 694
+      }
+    },
+    {
+      "coordinates": [
+        6,
+        7,
+        8
+      ],
+      "fiber_size_histogram": {
+        "1": 1215,
+        "3": 2187,
+        "4": 694
+      }
+    },
+    {
+      "coordinates": [
+        9,
+        10,
+        11
+      ],
+      "fiber_size_histogram": {
+        "1": 1215,
+        "3": 2187,
+        "4": 694
+      }
+    },
+    {
+      "coordinates": [
+        12,
+        13,
+        14
+      ],
+      "fiber_size_histogram": {
+        "1": 1215,
+        "3": 2187,
+        "4": 694
+      }
+    },
+    {
+      "coordinates": [
+        15,
+        16,
+        17
+      ],
+      "fiber_size_histogram": {
+        "1": 1215,
+        "3": 2187,
+        "4": 694
+      }
+    },
+    {
+      "coordinates": [
+        18,
+        19,
+        20
+      ],
+      "fiber_size_histogram": {
+        "1": 1215,
+        "3": 2187,
+        "4": 694
+      }
+    }
+  ],
+  "natural_triple_blocks": [
+    {
+      "coordinates": [
+        0,
+        1,
+        2
+      ],
+      "four_term_lambda_counts": {
+        "-3": 540,
+        "-3/2": 135,
+        "-9/10": 18,
+        "-9/19": 1
+      },
+      "three_term_phase_counts": {
+        "0": 729,
+        "1": 729,
+        "2": 729
+      }
+    },
+    {
+      "coordinates": [
+        3,
+        4,
+        5
+      ],
+      "four_term_lambda_counts": {
+        "-3": 540,
+        "-3/2": 135,
+        "-9/10": 18,
+        "-9/19": 1
+      },
+      "three_term_phase_counts": {
+        "0": 729,
+        "1": 729,
+        "2": 729
+      }
+    },
+    {
+      "coordinates": [
+        6,
+        7,
+        8
+      ],
+      "four_term_lambda_counts": {
+        "-3": 540,
+        "-3/2": 135,
+        "-9/10": 18,
+        "-9/19": 1
+      },
+      "three_term_phase_counts": {
+        "0": 729,
+        "1": 729,
+        "2": 729
+      }
+    },
+    {
+      "coordinates": [
+        9,
+        10,
+        11
+      ],
+      "four_term_lambda_counts": {
+        "-3": 540,
+        "-3/2": 135,
+        "-9/10": 18,
+        "-9/19": 1
+      },
+      "three_term_phase_counts": {
+        "0": 729,
+        "1": 729,
+        "2": 729
+      }
+    },
+    {
+      "coordinates": [
+        12,
+        13,
+        14
+      ],
+      "four_term_lambda_counts": {
+        "-3": 540,
+        "-3/2": 135,
+        "-9/10": 18,
+        "-9/19": 1
+      },
+      "three_term_phase_counts": {
+        "0": 729,
+        "1": 729,
+        "2": 729
+      }
+    },
+    {
+      "coordinates": [
+        15,
+        16,
+        17
+      ],
+      "four_term_lambda_counts": {
+        "-3": 540,
+        "-3/2": 135,
+        "-9/10": 18,
+        "-9/19": 1
+      },
+      "three_term_phase_counts": {
+        "0": 729,
+        "1": 729,
+        "2": 729
+      }
+    },
+    {
+      "coordinates": [
+        18,
+        19,
+        20
+      ],
+      "four_term_lambda_counts": {
+        "-3": 540,
+        "-3/2": 135,
+        "-9/10": 18,
+        "-9/19": 1
+      },
+      "three_term_phase_counts": {
+        "0": 729,
+        "1": 729,
+        "2": 729
+      }
+    }
+  ],
+  "conclusion": "No term-saving replacement of an individual fixed-outside-atom-word fiber on at most three coordinates, using the same four local atoms. The three-term dictionary lemma certifies minimality of each size-three or size-four fiber. This does not exclude moves coupling distinct outside words, larger coordinate sets, or other stabilizer atoms.",
+  "elapsed_seconds": 9.859532396003488
+}

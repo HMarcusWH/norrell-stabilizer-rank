@@ -1,0 +1,187 @@
+{
+  "formal_encabulator_checks": [
+    {
+      "formal_basis": [
+        1,
+        0,
+        0
+      ],
+      "encabulator_operations": 252,
+      "exact": true
+    },
+    {
+      "formal_basis": [
+        0,
+        1,
+        0
+      ],
+      "encabulator_operations": 252,
+      "exact": true
+    },
+    {
+      "formal_basis": [
+        0,
+        0,
+        1
+      ],
+      "encabulator_operations": 252,
+      "exact": true
+    }
+  ],
+  "encabulator_operations": 756,
+  "witnesses": [
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "One fixed singleton-assisted macro-fiber refinement of ternary phase averaging",
+      "copies": 11,
+      "block_sizes": [
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "refined_macro_indices": [
+        3,
+        4
+      ],
+      "denominator": 81,
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 138,
+      "conditional_fibers_replaced": 1,
+      "all_binary_tensor_coefficients": 2048,
+      "integer_exact": true,
+      "witness": "N-m11-fiber-upper-138.json",
+      "sha256": "c212d95b2366a14112c6a56c19749c774c483cbb4668fe3aa97cd613676148c8"
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "One fixed singleton-assisted macro-fiber refinement of ternary phase averaging",
+      "copies": 12,
+      "block_sizes": [
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "refined_macro_indices": [
+        4,
+        3
+      ],
+      "denominator": 243,
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 230,
+      "conditional_fibers_replaced": 1,
+      "all_binary_tensor_coefficients": 4096,
+      "integer_exact": true,
+      "witness": "N-m12-fiber-upper-230.json",
+      "sha256": "9571f3f091bf943f525eb07cb8dd479054f2100231a9ffbc3713715760ca9cee"
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "One fixed singleton-assisted macro-fiber refinement of ternary phase averaging",
+      "copies": 13,
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        1
+      ],
+      "refined_macro_indices": [
+        4,
+        0
+      ],
+      "denominator": 243,
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 322,
+      "conditional_fibers_replaced": 1,
+      "all_binary_tensor_coefficients": 8192,
+      "integer_exact": true,
+      "witness": "N-m13-fiber-upper-322.json",
+      "sha256": "678829a9c6f8e3a24c77ccb67f394aba74a249b6a40a4db5801031cb0a8601b3"
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "One fixed singleton-assisted macro-fiber refinement of ternary phase averaging",
+      "copies": 16,
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        1
+      ],
+      "refined_macro_indices": [
+        5,
+        0
+      ],
+      "denominator": 729,
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 1198,
+      "conditional_fibers_replaced": 13,
+      "structural_certificate": "three formal basis identities + all primitive identities + Boolean Mobius identity",
+      "witness": "N-m16-fiber-upper-1198.json",
+      "sha256": "afb5e15f7fa3f5100e80b4a05c44fff3fe33b29aebeda6f223b6814146f172bb"
+    },
+    {
+      "schema": "norrell-product-witness/v1",
+      "source": "One fixed singleton-assisted macro-fiber refinement of ternary phase averaging",
+      "copies": 19,
+      "block_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1
+      ],
+      "refined_macro_indices": [
+        6,
+        0
+      ],
+      "denominator": 2187,
+      "atom_order": [
+        "P0",
+        "P1",
+        "P2",
+        "B"
+      ],
+      "coefficient_ring": "Z[omega], omega^2+omega+1=0",
+      "rank_bound": 4684,
+      "conditional_fibers_replaced": 106,
+      "structural_certificate": "three formal basis identities + all primitive identities + Boolean Mobius identity",
+      "witness": "N-m19-fiber-upper-4684.json",
+      "sha256": "702c9a7d4db658547bc89c07febe15203e518b8d13d316668c9b63b24da329b4"
+    }
+  ],
+  "cpu_seconds": 0.993706492,
+  "scope": "One fixed pair of macro blocks, at least one singleton. Exact constructive upper bounds; no claim of global optimality."
+}

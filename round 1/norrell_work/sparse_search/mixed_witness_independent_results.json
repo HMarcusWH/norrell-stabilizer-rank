@@ -1,0 +1,329 @@
+{
+  "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+  "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+  "coefficient_field": "Q(omega), represented by two rational coordinates, omega^2+omega+1=0",
+  "primitive_checks": [
+    {
+      "complex_columns": 1,
+      "rational_rows": 4,
+      "rational_rank": 2,
+      "encabulator_operations": 12,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 1,
+      "phase": 0,
+      "denominator": 1,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 1,
+      "rational_rows": 4,
+      "rational_rank": 2,
+      "encabulator_operations": 18,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 1,
+      "phase": 1,
+      "denominator": 1,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 1,
+      "rational_rows": 4,
+      "rational_rank": 2,
+      "encabulator_operations": 18,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 1,
+      "phase": 2,
+      "denominator": 1,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 2,
+      "rational_rows": 8,
+      "rational_rank": 4,
+      "encabulator_operations": 210,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 2,
+      "phase": 0,
+      "denominator": 3,
+      "B_multiplier": -1
+    },
+    {
+      "complex_columns": 2,
+      "rational_rows": 8,
+      "rational_rank": 4,
+      "encabulator_operations": 180,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 2,
+      "phase": 1,
+      "denominator": 3,
+      "B_multiplier": -1
+    },
+    {
+      "complex_columns": 2,
+      "rational_rows": 8,
+      "rational_rank": 4,
+      "encabulator_operations": 240,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 2,
+      "phase": 2,
+      "denominator": 3,
+      "B_multiplier": -1
+    },
+    {
+      "complex_columns": 3,
+      "rational_rows": 16,
+      "rational_rank": 6,
+      "encabulator_operations": 714,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 3,
+      "phase": 0,
+      "denominator": 3,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 3,
+      "rational_rows": 16,
+      "rational_rank": 6,
+      "encabulator_operations": 714,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 3,
+      "phase": 1,
+      "denominator": 3,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 3,
+      "rational_rows": 16,
+      "rational_rank": 6,
+      "encabulator_operations": 770,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 3,
+      "phase": 2,
+      "denominator": 3,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 7,
+      "rational_rows": 32,
+      "rational_rank": 14,
+      "encabulator_operations": 3105,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 4,
+      "phase": 0,
+      "denominator": 3,
+      "B_multiplier": -4
+    },
+    {
+      "complex_columns": 7,
+      "rational_rows": 32,
+      "rational_rank": 14,
+      "encabulator_operations": 3255,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 4,
+      "phase": 1,
+      "denominator": 3,
+      "B_multiplier": -4
+    },
+    {
+      "complex_columns": 7,
+      "rational_rows": 32,
+      "rational_rank": 14,
+      "encabulator_operations": 3375,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 4,
+      "phase": 2,
+      "denominator": 3,
+      "B_multiplier": -4
+    },
+    {
+      "complex_columns": 9,
+      "rational_rows": 64,
+      "rational_rank": 18,
+      "encabulator_operations": 16264,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 5,
+      "phase": 0,
+      "denominator": 9,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 9,
+      "rational_rows": 64,
+      "rational_rank": 18,
+      "encabulator_operations": 16815,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 5,
+      "phase": 1,
+      "denominator": 9,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 9,
+      "rational_rows": 64,
+      "rational_rank": 18,
+      "encabulator_operations": 16777,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 5,
+      "phase": 2,
+      "denominator": 9,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 27,
+      "rational_rows": 256,
+      "rational_rank": 54,
+      "encabulator_operations": 431420,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 7,
+      "phase": 0,
+      "denominator": 27,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 27,
+      "rational_rows": 256,
+      "rational_rank": 54,
+      "encabulator_operations": 440605,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 7,
+      "phase": 1,
+      "denominator": 27,
+      "B_multiplier": 1
+    },
+    {
+      "complex_columns": 27,
+      "rational_rows": 256,
+      "rational_rank": 54,
+      "encabulator_operations": 440220,
+      "given_coefficients_exact": true,
+      "support_solution_unique": true,
+      "size": 7,
+      "phase": 2,
+      "denominator": 27,
+      "B_multiplier": 1
+    }
+  ],
+  "witness_checks": [
+    {
+      "copies": 4,
+      "witness": "N-m4-mixed-upper-7.json",
+      "sha256": "b887c52b2e9a1e30b957973c391df5412c71d1b79c2968e12429192803b869ba",
+      "terms": 7,
+      "denominator": 9,
+      "entire_coefficient_map_reconstructed": true,
+      "formal_composition_proof": {
+        "blocks": 3,
+        "formal_monomials_checked": 8,
+        "identity_exact": true
+      },
+      "all_primitive_identities_certified": true,
+      "encabulator_support_solve": {
+        "complex_columns": 7,
+        "rational_rows": 32,
+        "rational_rank": 14,
+        "encabulator_operations": 6075,
+        "given_coefficients_exact": true,
+        "support_solution_unique": true
+      },
+      "independent_physical_coordinates_checked": 81
+    },
+    {
+      "copies": 7,
+      "witness": "N-m7-mixed-upper-26.json",
+      "sha256": "f2c42f9bfa77a13025e847a6d7122543026863b194079ce9ffaf807dde2c51d5",
+      "terms": 26,
+      "denominator": 27,
+      "entire_coefficient_map_reconstructed": true,
+      "formal_composition_proof": {
+        "blocks": 4,
+        "formal_monomials_checked": 16,
+        "identity_exact": true
+      },
+      "all_primitive_identities_certified": true,
+      "encabulator_support_solve": {
+        "complex_columns": 26,
+        "rational_rows": 256,
+        "rational_rank": 52,
+        "encabulator_operations": 348899,
+        "given_coefficients_exact": true,
+        "support_solution_unique": true
+      },
+      "independent_physical_coordinates_checked": 2187
+    },
+    {
+      "copies": 12,
+      "witness": "N-m12-mixed-upper-231.json",
+      "sha256": "3dfaf04ada8cafc1dea97ef65902ca79d26f5a89add084234b1928f46a40a1e0",
+      "terms": 231,
+      "denominator": 243,
+      "entire_coefficient_map_reconstructed": true,
+      "formal_composition_proof": {
+        "blocks": 5,
+        "formal_monomials_checked": 32,
+        "identity_exact": true
+      },
+      "all_primitive_identities_certified": true
+    },
+    {
+      "copies": 17,
+      "witness": "N-m17-mixed-upper-2046.json",
+      "sha256": "c2870dea7fa54617aa0cae35f746ba2288d1082a01395eb03cea8f6e7417eade",
+      "terms": 2046,
+      "denominator": 2187,
+      "entire_coefficient_map_reconstructed": true,
+      "formal_composition_proof": {
+        "blocks": 6,
+        "formal_monomials_checked": 64,
+        "identity_exact": true
+      },
+      "all_primitive_identities_certified": true
+    },
+    {
+      "copies": 20,
+      "witness": "N-m20-mixed-upper-7671.json",
+      "sha256": "77aedf2ba16de33e28285e4f7df4c1d9408cc36c85ca028d0979a24a419359e5",
+      "terms": 7671,
+      "denominator": 6561,
+      "entire_coefficient_map_reconstructed": true,
+      "formal_composition_proof": {
+        "blocks": 7,
+        "formal_monomials_checked": 128,
+        "identity_exact": true
+      },
+      "all_primitive_identities_certified": true
+    },
+    {
+      "copies": 23,
+      "witness": "N-m23-mixed-upper-27838.json",
+      "sha256": "9bdde7de174a9fc47cdb68af806d32e5836be32fc585aabc7e13a49d77d86b42",
+      "terms": 27838,
+      "denominator": 19683,
+      "entire_coefficient_map_reconstructed": true,
+      "formal_composition_proof": {
+        "blocks": 7,
+        "formal_monomials_checked": 128,
+        "identity_exact": true
+      },
+      "all_primitive_identities_certified": true
+    }
+  ],
+  "elapsed_seconds": 2.6069040590009536,
+  "scope": "Exact product-stabilizer upper-bound witnesses. Larger cases proved by all local tensor coordinates, complete formal multilinear composition, and exact comparison of every witness coefficient. No probabilistic probes are used in this audit. No Lean compilation is claimed."
+}

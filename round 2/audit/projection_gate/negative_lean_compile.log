@@ -1,0 +1,12 @@
+/workspace/scratch/fe3d2778b37d/racr_round2/audit/projection_gate/CorruptProjectionGate.lean:84:53: error: Tactic `decide` proved that the proposition
+  matvec matrix projectedPoint = falseTarget
+is false
+'EncabulatorProjectionGate.exact_relock' depends on axioms: [propext, Quot.sound]
+'EncabulatorProjectionGate.positive_scale_forbids_false_target' depends on axioms: [propext, Quot.sound]
+'EncabulatorProjectionGate.projected_point_passes' does not depend on any axioms
+'EncabulatorProjectionGate.targets_have_same_projection' does not depend on any axioms
+'EncabulatorProjectionGate.correct_full_identity' depends on axioms: [sorryAx]
+'EncabulatorProjectionGate.false_target_full_residual' does not depend on any axioms
+'EncabulatorProjectionGate.false_shortcut_counterexample' does not depend on any axioms
+'EncabulatorProjectionGate.dual_annihilates_columns' depends on axioms: [propext]
+'EncabulatorProjectionGate.dual_separates_false_target' does not depend on any axioms

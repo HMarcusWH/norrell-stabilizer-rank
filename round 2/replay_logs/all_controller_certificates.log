@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "generator_sha256": "8135841dbbdcd3acd9e41269421ec108bc9b2ce3e7a0721283f8acd68180f1df",
+  "frozen_source_sha256": "d7de62d312911d0c4abffcdd700fd334be50a8f816fd279d5d6f5ffd5d4ae75d",
+  "evaluation_results_sha256": "bbcf2f9b3e71a58ab0ad77d735828e5b66b30e690ca16f2c72df7dd1b6cda6f3",
+  "emitted_certificates_checked": 3240,
+  "distinct_task_certificate_pairs_replayed": 376,
+  "certificate_kind_counts": {
+    "left": 1026,
+    "point": 846,
+    "modular": 1368
+  },
+  "distinct_certificate_kind_counts": {
+    "left": 211,
+    "point": 47,
+    "modular": 118
+  },
+  "native_tasks": 180,
+  "task_truth_counts": {
+    "INFEASIBLE": 133,
+    "FEASIBLE": 47
+  },
+  "policy_route_and_memory_transitions_replayed": 3240,
+  "budget_curve_points_recomputed": 126,
+  "all_outcome_counts_agree": true,
+  "all_budget_curves_agree": true,
+  "all_cold_start_charges_agree": true,
+  "all_per_task_native_caps_respected": true,
+  "racr_to_fixed_modular_cpu_ratios_by_repetition": [
+    0.9426291082923212,
+    0.9659169282316539,
+    1.1708538049526844
+  ],
+  "scope": "Offline independent certificate arithmetic and trace/accounting replay; not an independent hardware timing experiment",
+  "cpu_seconds": 0.386807303
+}

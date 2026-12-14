@@ -1,0 +1,6 @@
+{
+  "family_pairs_checked": 1750,
+  "uniform_remainder_bound": 8350,
+  "certified_sufficient_threshold": 80,
+  "status": "all exact checks passed"
+}

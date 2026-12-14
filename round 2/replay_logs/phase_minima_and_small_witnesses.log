@@ -1,0 +1,82 @@
+{
+  "method": "Arbitrary-precision integer character sums and direct binomial weighting, independent of NumPy transforms",
+  "minima_checked": 165,
+  "distinct_coefficient_queries": 48924,
+  "pair_deduplication": [
+    {
+      "copies": 6,
+      "raw_terms": 54,
+      "unique_atom_words_before_cancellation": 54,
+      "zero_coefficients_removed": 0,
+      "deduplicated_rank_bound": 54,
+      "prior_bound": 16,
+      "improves_prior": false,
+      "full_ab_coefficients_checked": 64,
+      "residual": 0,
+      "witness": "pair-dedup-m6.json"
+    },
+    {
+      "copies": 9,
+      "raw_terms": 162,
+      "unique_atom_words_before_cancellation": 162,
+      "zero_coefficients_removed": 0,
+      "deduplicated_rank_bound": 162,
+      "prior_bound": 64,
+      "improves_prior": false,
+      "full_ab_coefficients_checked": 512,
+      "residual": 0,
+      "witness": "pair-dedup-m9.json"
+    },
+    {
+      "copies": 12,
+      "raw_terms": 487,
+      "unique_atom_words_before_cancellation": 487,
+      "zero_coefficients_removed": 0,
+      "deduplicated_rank_bound": 487,
+      "prior_bound": 231,
+      "improves_prior": false,
+      "full_ab_coefficients_checked": 4096,
+      "residual": 0,
+      "witness": "pair-dedup-m12.json"
+    },
+    {
+      "copies": 5,
+      "raw_terms": 54,
+      "unique_atom_words_before_cancellation": 27,
+      "zero_coefficients_removed": 0,
+      "deduplicated_rank_bound": 27,
+      "prior_bound": 10,
+      "improves_prior": false,
+      "full_ab_coefficients_checked": 32,
+      "residual": 0,
+      "witness": "pair-dedup-m5.json"
+    },
+    {
+      "copies": 8,
+      "raw_terms": 162,
+      "unique_atom_words_before_cancellation": 81,
+      "zero_coefficients_removed": 0,
+      "deduplicated_rank_bound": 81,
+      "prior_bound": 36,
+      "improves_prior": false,
+      "full_ab_coefficients_checked": 256,
+      "residual": 0,
+      "witness": "pair-dedup-m8.json"
+    },
+    {
+      "copies": 11,
+      "raw_terms": 486,
+      "unique_atom_words_before_cancellation": 486,
+      "zero_coefficients_removed": 0,
+      "deduplicated_rank_bound": 486,
+      "prior_bound": 139,
+      "improves_prior": false,
+      "full_ab_coefficients_checked": 2048,
+      "residual": 0,
+      "witness": "pair-dedup-m11.json"
+    }
+  ],
+  "cpu_seconds": 2.291162032,
+  "wall_seconds": 2.293980376998661,
+  "scope": "Saved minimum for every copy number in all four scans. Pair atom deduplication is exhaustive only for the six saved pair minima with m<=12; larger pair/macro scans retain generic upper counts."
+}

@@ -1,0 +1,60 @@
+{
+  "encabulator_commit": "f8169b150b069919f16097961994059162c61d1e",
+  "sources": [
+    {
+      "origin": "encabulator",
+      "relative_path": "companions/discovery/discover.py",
+      "sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "inputs/norrell-product-stabilizer-rank-v1/verify/verify_norrell_product_family.py",
+      "sha256": "eed6558f2da0b3043b2847fde95166d077e345d3bf3ec3ea4382b35aaeeaf6f6"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/composition/extended/tensor_envelope_results.json",
+      "sha256": "ca5d9079dbfc2333eb10c76aad21e221c237b9ab272b5dd7f6bda2a05cdbf08c"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/composition/extended/tensor_envelope.csv",
+      "sha256": "172f3cb683f3742f8e1b964e8a136baad919239f23fe5c13d01287c20001dc7a"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/phase_search/N-m4-mixed-upper-7.json",
+      "sha256": "b887c52b2e9a1e30b957973c391df5412c71d1b79c2968e12429192803b869ba"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/phase_search/N-m7-mixed-upper-26.json",
+      "sha256": "f2c42f9bfa77a13025e847a6d7122543026863b194079ce9ffaf807dde2c51d5"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/phase_search/N-m12-mixed-upper-231.json",
+      "sha256": "3dfaf04ada8cafc1dea97ef65902ca79d26f5a89add084234b1928f46a40a1e0"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/phase_search/N-m17-mixed-upper-2046.json",
+      "sha256": "c2870dea7fa54617aa0cae35f746ba2288d1082a01395eb03cea8f6e7417eade"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/phase_search/N-m20-mixed-upper-7671.json",
+      "sha256": "77aedf2ba16de33e28285e4f7df4c1d9408cc36c85ca028d0979a24a419359e5"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/phase_search/N-m23-mixed-upper-27838.json",
+      "sha256": "9bdde7de174a9fc47cdb68af806d32e5836be32fc585aabc7e13a49d77d86b42"
+    },
+    {
+      "origin": "prior_campaign",
+      "relative_path": "norrell_work/phase_search/N-m33-rank2-upper-2383468-compact.json",
+      "sha256": "4f57e1fb108ee48be968adcaa7cbef65a3641aa25f883377c1d5c0ff21fc725a"
+    }
+  ]
+}

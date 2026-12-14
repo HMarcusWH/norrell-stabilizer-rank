@@ -1,0 +1,168 @@
+{
+  "status": "pass",
+  "generator_sha256": "d8fc7d08b34fc4a46cd515b23060049931bfad8bdff550ad0c2ddf8a8e2bc679",
+  "prior_generator_sha256": "eed6558f2da0b3043b2847fde95166d077e345d3bf3ec3ea4382b35aaeeaf6f6",
+  "cpu_seconds": 0.786173258,
+  "scope": "Exact upper-bound witnesses relative to the replayed prior campaign; equality of all emitted terms is independently checked by literal delta-fiber cancellation. No rank lower bound or global optimality claim.",
+  "witnesses": [
+    {
+      "witness": "N-m11-fiber-upper-138.json",
+      "witness_sha256": "c212d95b2366a14112c6a56c19749c774c483cbb4668fe3aa97cd613676148c8",
+      "copies": 11,
+      "term_count": 138,
+      "prior_term_count": 139,
+      "term_saving": 1,
+      "denominator": 81,
+      "source_prior": {
+        "kind": "prior_exact_family_generator",
+        "parameters": {
+          "t": 3,
+          "s": 2
+        },
+        "terms": 139
+      },
+      "delta_terms": 5,
+      "selected_physical_coordinates": [
+        9,
+        10
+      ],
+      "outside_word_fibers": 1,
+      "exact_local_tensor_coefficients_checked": 4,
+      "all_delta_fibers_zero": true,
+      "corrupt_coefficient_rejected": true,
+      "direct_full_physical_check": {
+        "method": "independent physical qutrit amplitudes with exact integer Eisenstein arithmetic",
+        "all_boolean_patterns": 2048,
+        "all_qutrit_coordinates_covered": 177147,
+        "passed": true
+      },
+      "status": "pass"
+    },
+    {
+      "witness": "N-m12-fiber-upper-230.json",
+      "witness_sha256": "9571f3f091bf943f525eb07cb8dd479054f2100231a9ffbc3713715760ca9cee",
+      "copies": 12,
+      "term_count": 230,
+      "prior_term_count": 231,
+      "term_saving": 1,
+      "denominator": 243,
+      "source_prior": {
+        "kind": "prior_full_witness",
+        "path": "norrell_work/phase_search/N-m12-mixed-upper-231.json",
+        "sha256": "3dfaf04ada8cafc1dea97ef65902ca79d26f5a89add084234b1928f46a40a1e0"
+      },
+      "delta_terms": 8,
+      "selected_physical_coordinates": [
+        9,
+        10,
+        11
+      ],
+      "outside_word_fibers": 1,
+      "exact_local_tensor_coefficients_checked": 8,
+      "all_delta_fibers_zero": true,
+      "corrupt_coefficient_rejected": true,
+      "direct_full_physical_check": {
+        "method": "independent physical qutrit amplitudes with exact integer Eisenstein arithmetic",
+        "all_boolean_patterns": 4096,
+        "all_qutrit_coordinates_covered": 531441,
+        "passed": true
+      },
+      "status": "pass"
+    },
+    {
+      "witness": "N-m13-fiber-upper-322.json",
+      "witness_sha256": "678829a9c6f8e3a24c77ccb67f394aba74a249b6a40a4db5801031cb0a8601b3",
+      "copies": 13,
+      "term_count": 322,
+      "prior_term_count": 323,
+      "term_saving": 1,
+      "denominator": 243,
+      "source_prior": {
+        "kind": "prior_exact_family_generator",
+        "parameters": {
+          "t": 4,
+          "s": 1
+        },
+        "terms": 323
+      },
+      "delta_terms": 11,
+      "selected_physical_coordinates": [
+        0,
+        1,
+        2,
+        12
+      ],
+      "outside_word_fibers": 1,
+      "exact_local_tensor_coefficients_checked": 16,
+      "all_delta_fibers_zero": true,
+      "corrupt_coefficient_rejected": true,
+      "direct_full_physical_check": {
+        "method": "independent physical qutrit amplitudes with exact integer Eisenstein arithmetic",
+        "all_boolean_patterns": 8192,
+        "all_qutrit_coordinates_covered": 1594323,
+        "passed": true
+      },
+      "status": "pass"
+    },
+    {
+      "witness": "N-m16-fiber-upper-1198.json",
+      "witness_sha256": "afb5e15f7fa3f5100e80b4a05c44fff3fe33b29aebeda6f223b6814146f172bb",
+      "copies": 16,
+      "term_count": 1198,
+      "prior_term_count": 1211,
+      "term_saving": 13,
+      "denominator": 729,
+      "source_prior": {
+        "kind": "prior_exact_family_generator",
+        "parameters": {
+          "t": 5,
+          "s": 1
+        },
+        "terms": 1211
+      },
+      "delta_terms": 143,
+      "selected_physical_coordinates": [
+        0,
+        1,
+        2,
+        15
+      ],
+      "outside_word_fibers": 13,
+      "exact_local_tensor_coefficients_checked": 208,
+      "all_delta_fibers_zero": true,
+      "corrupt_coefficient_rejected": true,
+      "direct_full_physical_check": null,
+      "status": "pass"
+    },
+    {
+      "witness": "N-m19-fiber-upper-4684.json",
+      "witness_sha256": "702c9a7d4db658547bc89c07febe15203e518b8d13d316668c9b63b24da329b4",
+      "copies": 19,
+      "term_count": 4684,
+      "prior_term_count": 4790,
+      "term_saving": 106,
+      "denominator": 2187,
+      "source_prior": {
+        "kind": "prior_exact_family_generator",
+        "parameters": {
+          "t": 6,
+          "s": 1
+        },
+        "terms": 4790
+      },
+      "delta_terms": 1166,
+      "selected_physical_coordinates": [
+        0,
+        1,
+        2,
+        18
+      ],
+      "outside_word_fibers": 106,
+      "exact_local_tensor_coefficients_checked": 1696,
+      "all_delta_fibers_zero": true,
+      "corrupt_coefficient_rejected": true,
+      "direct_full_physical_check": null,
+      "status": "pass"
+    }
+  ]
+}

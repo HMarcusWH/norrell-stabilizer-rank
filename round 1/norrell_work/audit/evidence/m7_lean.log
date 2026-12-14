@@ -1,0 +1,5 @@
+'NorrellSeven.explicit_atoms' does not depend on any axioms
+'NorrellSeven.term_count' does not depend on any axioms
+'NorrellSeven.valid_terms' does not depend on any axioms
+'NorrellSeven.every_binary_pattern' depends on axioms: [propext]
+'NorrellSeven.all_qutrit_amplitudes' depends on axioms: [propext]

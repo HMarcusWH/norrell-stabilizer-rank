@@ -1,0 +1,3526 @@
+{
+  "scope": "All eight nonzero F3^2 directions including both signs; bounded multiplicities; generic counts before possible cross-term deduplication",
+  "cap_triples_per_oriented_direction": 3,
+  "max_triples": 18,
+  "max_pairs": 1,
+  "max_singles": 1,
+  "candidate_count": 5209380,
+  "best_by_copies": {
+    "6": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "pair_direction": 0,
+      "single_direction": 0,
+      "copies": 6,
+      "rank_bound": 54,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 16,
+      "improves_finite": false
+    },
+    "9": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "pair_direction": 0,
+      "single_direction": 0,
+      "copies": 9,
+      "rank_bound": 162,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 64,
+      "improves_finite": false
+    },
+    "12": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": 0,
+      "copies": 12,
+      "rank_bound": 487,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 231,
+      "improves_finite": false
+    },
+    "15": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": 0,
+      "copies": 15,
+      "rank_bound": 1491,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 835,
+      "improves_finite": false
+    },
+    "18": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": 0,
+      "copies": 18,
+      "rank_bound": 4668,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 2881,
+      "improves_finite": false
+    },
+    "21": {
+      "triples": [
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "pair_direction": 0,
+      "single_direction": 2,
+      "copies": 21,
+      "rank_bound": 15342,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 10552,
+      "improves_finite": false
+    },
+    "24": {
+      "triples": [
+        3,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": 2,
+      "copies": 24,
+      "rank_bound": 53052,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 40750,
+      "improves_finite": false
+    },
+    "27": {
+      "triples": [
+        3,
+        0,
+        2,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": 2,
+      "copies": 27,
+      "rank_bound": 193227,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 163000,
+      "improves_finite": false
+    },
+    "30": {
+      "triples": [
+        0,
+        1,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 30,
+      "rank_bound": 713965,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 652000,
+      "improves_finite": false
+    },
+    "33": {
+      "triples": [
+        0,
+        2,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 33,
+      "rank_bound": 2599981,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 2383468,
+      "improves_finite": false
+    },
+    "36": {
+      "triples": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 36,
+      "rank_bound": 9868483,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 8300161,
+      "improves_finite": false
+    },
+    "39": {
+      "triples": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        1,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 39,
+      "rank_bound": 41068255,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 30400312,
+      "improves_finite": false
+    },
+    "42": {
+      "triples": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        2,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 42,
+      "rank_bound": 171181753,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 111344704,
+      "improves_finite": false
+    },
+    "45": {
+      "triples": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 45,
+      "rank_bound": 715019149,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 429994000,
+      "improves_finite": false
+    },
+    "48": {
+      "triples": [
+        0,
+        3,
+        0,
+        3,
+        1,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 48,
+      "rank_bound": 2998782697,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 1660562500,
+      "improves_finite": false
+    },
+    "51": {
+      "triples": [
+        0,
+        3,
+        0,
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 51,
+      "rank_bound": 12511691440,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 6642250000,
+      "improves_finite": false
+    },
+    "54": {
+      "triples": [
+        0,
+        3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": null,
+      "copies": 54,
+      "rank_bound": 52017348988,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 23912763841,
+      "improves_finite": false
+    },
+    "57": {
+      "triples": [
+        3,
+        0,
+        3,
+        0,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": 0,
+      "single_direction": 2,
+      "copies": 57,
+      "rank_bound": 337975173249,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 87583298872,
+      "improves_finite": false
+    },
+    "5": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 5,
+      "rank_bound": 54,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 10,
+      "improves_finite": false
+    },
+    "8": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 8,
+      "rank_bound": 162,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 36,
+      "improves_finite": false
+    },
+    "11": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 11,
+      "rank_bound": 486,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 139,
+      "improves_finite": false
+    },
+    "14": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 14,
+      "rank_bound": 1459,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 556,
+      "improves_finite": false
+    },
+    "17": {
+      "triples": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 17,
+      "rank_bound": 4422,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 2046,
+      "improves_finite": false
+    },
+    "20": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 20,
+      "rank_bound": 13584,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 7671,
+      "improves_finite": false
+    },
+    "23": {
+      "triples": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 23,
+      "rank_bound": 42591,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 27838,
+      "improves_finite": false
+    },
+    "26": {
+      "triples": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 26,
+      "rank_bound": 139503,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 103716,
+      "improves_finite": false
+    },
+    "29": {
+      "triples": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 29,
+      "rank_bound": 478065,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 379872,
+      "improves_finite": false
+    },
+    "32": {
+      "triples": [
+        3,
+        0,
+        0,
+        1,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 32,
+      "rank_bound": 1781040,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 1466521,
+      "improves_finite": false
+    },
+    "35": {
+      "triples": [
+        3,
+        0,
+        0,
+        2,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 35,
+      "rank_bound": 6874842,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 5664250,
+      "improves_finite": false
+    },
+    "38": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 38,
+      "rank_bound": 27479685,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 21589392,
+      "improves_finite": false
+    },
+    "41": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        1
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 41,
+      "rank_bound": 119838972,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 80201278,
+      "improves_finite": false
+    },
+    "44": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        2
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 44,
+      "rank_bound": 514076700,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 293746576,
+      "improves_finite": false
+    },
+    "47": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 47,
+      "rank_bound": 2183321199,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 1094411232,
+      "improves_finite": false
+    },
+    "50": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        1
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 50,
+      "rank_bound": 9221147634,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 4008409344,
+      "improves_finite": false
+    },
+    "53": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 53,
+      "rank_bound": 38616025314,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 15474729592,
+      "improves_finite": false
+    },
+    "56": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": 0,
+      "single_direction": null,
+      "copies": 56,
+      "rank_bound": 160744139553,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 59760730750,
+      "improves_finite": false
+    },
+    "4": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 4,
+      "rank_bound": 27,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 7,
+      "improves_finite": false
+    },
+    "7": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 7,
+      "rank_bound": 81,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 26,
+      "improves_finite": false
+    },
+    "10": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 10,
+      "rank_bound": 243,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 92,
+      "improves_finite": false
+    },
+    "13": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 13,
+      "rank_bound": 730,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 323,
+      "improves_finite": false
+    },
+    "16": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 16,
+      "rank_bound": 2228,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 1211,
+      "improves_finite": false
+    },
+    "19": {
+      "triples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 19,
+      "rank_bound": 6896,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 4790,
+      "improves_finite": false
+    },
+    "22": {
+      "triples": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 22,
+      "rank_bound": 22319,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 19160,
+      "improves_finite": false
+    },
+    "25": {
+      "triples": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 25,
+      "rank_bound": 75911,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 73656,
+      "improves_finite": false
+    },
+    "28": {
+      "triples": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 28,
+      "rank_bound": 274970,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 265052,
+      "improves_finite": false
+    },
+    "31": {
+      "triples": [
+        3,
+        0,
+        0,
+        1,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 31,
+      "rank_bound": 1067075,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 930563,
+      "improves_finite": false
+    },
+    "34": {
+      "triples": [
+        3,
+        0,
+        0,
+        2,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 34,
+      "rank_bound": 4274861,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 3408296,
+      "improves_finite": false
+    },
+    "37": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        0
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 37,
+      "rank_bound": 17611202,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 12778472,
+      "improves_finite": false
+    },
+    "40": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        1
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 40,
+      "rank_bound": 78770717,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 49348250,
+      "improves_finite": false
+    },
+    "43": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        2
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 43,
+      "rank_bound": 342894947,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 195192500,
+      "improves_finite": false
+    },
+    "46": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 46,
+      "rank_bound": 1468302050,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 763614812,
+      "improves_finite": false
+    },
+    "49": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        1
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 49,
+      "rank_bound": 6222364937,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 2680952003,
+      "improves_finite": false
+    },
+    "52": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 52,
+      "rank_bound": 26104333874,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 9819300776,
+      "improves_finite": false
+    },
+    "55": {
+      "triples": [
+        3,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_direction": null,
+      "single_direction": 0,
+      "copies": 55,
+      "rank_bound": 108726790565,
+      "columns": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "beats_asymptotic": false,
+      "baseline": 35964339392,
+      "improves_finite": false
+    }
+  },
+  "finite_improvements": [],
+  "cpu_seconds": 0.4309924720000001,
+  "wall_seconds": 0.4315737239958253,
+  "trace": [
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": 0,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": 1,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": 2,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": 3,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": 4,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": 5,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": 6,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": 7,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 0,
+      "single_direction": null,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": 0,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": 1,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": 2,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": 3,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": 4,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": 5,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": 6,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": 7,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 1,
+      "single_direction": null,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": 0,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": 1,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": 2,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": 3,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": 4,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": 5,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": 6,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": 7,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 2,
+      "single_direction": null,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": 0,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": 1,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": 2,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": 3,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": 4,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": 5,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": 6,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": 7,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 3,
+      "single_direction": null,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": 0,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": 1,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": 2,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": 3,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": 4,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": 5,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": 6,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": 7,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 4,
+      "single_direction": null,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": 0,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": 1,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": 2,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": 3,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": 4,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": 5,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": 6,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": 7,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 5,
+      "single_direction": null,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": 0,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": 1,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": 2,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": 3,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": 4,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": 5,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": 6,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": 7,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 6,
+      "single_direction": null,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": 0,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": 1,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": 2,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": 3,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": 4,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": 5,
+      "valid_candidates": 64320,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": 6,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": 7,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": 7,
+      "single_direction": null,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": 0,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": 1,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": 2,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": 3,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": 4,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": 5,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": 6,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": 7,
+      "valid_candidates": 64305,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    },
+    {
+      "stage": "exact_count_batch",
+      "pair_direction": null,
+      "single_direction": null,
+      "valid_candidates": 64260,
+      "trust_domain_total_index": 20,
+      "status": "exact admitted-domain arithmetic"
+    }
+  ],
+  "integer_safety": "All selected values depend on total indices <=30; all transform contributions and finite-difference operands fit int64 on that domain. Higher-index overflow cannot enter lower-index output due to triangularity."
+}

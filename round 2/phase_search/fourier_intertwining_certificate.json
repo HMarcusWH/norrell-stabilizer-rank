@@ -1,0 +1,30 @@
+[
+  {
+    "rank": 2,
+    "state_dimension": 9,
+    "fourier_rank": 9,
+    "shift_operators_checked": 8,
+    "exact_commutation_residual_entries": 648,
+    "projection_residual": 0,
+    "wrong_field_control_rejected": true,
+    "wrong_field_nonzero_residual_entries": 144,
+    "wrong_field_max_absolute_residual": "1",
+    "trust_reset": "Gaussian-action prediction rejected by observed nonzero residual; correct Eisenstein predictions have zero residual on the same observations.",
+    "encabulator_operations": 1538,
+    "engine_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399"
+  },
+  {
+    "rank": 3,
+    "state_dimension": 27,
+    "fourier_rank": 27,
+    "shift_operators_checked": 26,
+    "exact_commutation_residual_entries": 18954,
+    "projection_residual": 0,
+    "wrong_field_control_rejected": true,
+    "wrong_field_nonzero_residual_entries": 4212,
+    "wrong_field_max_absolute_residual": "1",
+    "trust_reset": "Gaussian-action prediction rejected by observed nonzero residual; correct Eisenstein predictions have zero residual on the same observations.",
+    "encabulator_operations": 37323,
+    "engine_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399"
+  }
+]

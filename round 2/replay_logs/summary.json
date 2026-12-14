@@ -1,0 +1,54 @@
+{
+  "engine_revision_expected": "f8169b150b069919f16097961994059162c61d1e",
+  "integrity_files_checked": 128,
+  "stages": [
+    {
+      "stage": "controller_controls",
+      "returncode": 0,
+      "wall_seconds": 0.06418991899408866
+    },
+    {
+      "stage": "projection_gate",
+      "returncode": 0,
+      "wall_seconds": 2.7740363010016154
+    },
+    {
+      "stage": "inherited_primitive_lean",
+      "returncode": 0,
+      "wall_seconds": 96.57591118599521
+    },
+    {
+      "stage": "fiber_identity_lean",
+      "returncode": 0,
+      "wall_seconds": 1.471134532999713
+    },
+    {
+      "stage": "five_full_witnesses",
+      "returncode": 0,
+      "wall_seconds": 0.8696231420035474
+    },
+    {
+      "stage": "phase_minima_and_small_witnesses",
+      "returncode": 0,
+      "wall_seconds": 2.3701408299966715
+    },
+    {
+      "stage": "second_generation_inheritance",
+      "returncode": 0,
+      "wall_seconds": 0.765586847999657
+    },
+    {
+      "stage": "all_controller_certificates",
+      "returncode": 0,
+      "wall_seconds": 0.465855937996821
+    },
+    {
+      "stage": "composition_envelopes_and_residues",
+      "returncode": 0,
+      "wall_seconds": 0.9666723209957127
+    }
+  ],
+  "benchmark_rerun_requested": false,
+  "baseline_rerun_requested": false,
+  "passed": true
+}

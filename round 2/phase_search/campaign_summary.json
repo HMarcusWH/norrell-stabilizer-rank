@@ -1,0 +1,61 @@
+{
+  "schema": "norrell-phase-search-summary/v1",
+  "scope": "Bounded signed rank-two, rank-three, and inherited-primitive phase-code generic upper counts",
+  "results": [
+    {
+      "file": "signed_rank2_results.json",
+      "sha256": "71895ba785a99cb2e3b762dbccf6dd2ad6fd4a8fed73f8bc4446b166ae26bbf9",
+      "parameter_evaluations": 1379021,
+      "cpu_seconds": 0.18787344399999983,
+      "wall_seconds": 0.19000105799932498,
+      "finite_generic_count_improvements": 0,
+      "asymptotic_generic_count_improvements": 0
+    },
+    {
+      "file": "signed_rank2_mixed_results.json",
+      "sha256": "fcfd5d7925204889f3a164acfa1ecea1a06cdeb0d6a0bc294d5508739e8b2468",
+      "parameter_evaluations": 5209380,
+      "cpu_seconds": 0.4309924720000001,
+      "wall_seconds": 0.4315737239958253,
+      "finite_generic_count_improvements": 0,
+      "asymptotic_generic_count_improvements": 0
+    },
+    {
+      "file": "rank3_results.json",
+      "sha256": "98d7c18d1682d33054f52659fbc8037ca691946450ae4ac258183fd0ce37d29d",
+      "parameter_evaluations": 7503100,
+      "cpu_seconds": 1.542886038,
+      "wall_seconds": 1.2568477699969662,
+      "finite_generic_count_improvements": 0,
+      "asymptotic_generic_count_improvements": 0
+    },
+    {
+      "file": "macro_rank2_results.json",
+      "sha256": "3d2dcc7522f30b9a85bbd25dcf6ae8e4b7c8b45c69232d1c553a212c39497d16",
+      "parameter_evaluations": 43023000,
+      "cpu_seconds": 2.376867511,
+      "wall_seconds": 2.1626174049961264,
+      "finite_generic_count_improvements": 0,
+      "asymptotic_generic_count_improvements": 0
+    }
+  ],
+  "raw_parameter_evaluations": 57114501,
+  "distinct_labelled_block_column_multisets": 54451833,
+  "duplicates": {
+    "rank3_unused_column_labels": 1569528,
+    "mixed_pure_overlap": 64260,
+    "macro_size1_2_mixed_overlap": 1028880
+  },
+  "rank3_distinct_multisets": {
+    "no_extra": 512,
+    "one_extra": 81820,
+    "two_extra": 5851240,
+    "total": 5933572
+  },
+  "symmetry_classes_computed": false,
+  "generic_bound_improvements": 0,
+  "small_pair_dedup_improvements_against_prior": 0,
+  "exact_audit": "selected_candidate_audit.json",
+  "encabulator_certificate": "fourier_intertwining_certificate.json",
+  "limitations": "No full cancellation search for larger pair/macro maps; no global optimality or controller speedup claim."
+}

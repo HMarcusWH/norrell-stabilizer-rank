@@ -1,0 +1,12 @@
+'InheritedBlock4.term_count_0' does not depend on any axioms
+'InheritedBlock4.valid_terms_0' does not depend on any axioms
+'InheritedBlock4.every_binary_pattern_0' depends on axioms: [propext]
+'InheritedBlock4.all_qutrit_amplitudes_0' depends on axioms: [propext]
+'InheritedBlock4.term_count_1' does not depend on any axioms
+'InheritedBlock4.valid_terms_1' does not depend on any axioms
+'InheritedBlock4.every_binary_pattern_1' depends on axioms: [propext]
+'InheritedBlock4.all_qutrit_amplitudes_1' depends on axioms: [propext]
+'InheritedBlock4.term_count_2' does not depend on any axioms
+'InheritedBlock4.valid_terms_2' does not depend on any axioms
+'InheritedBlock4.every_binary_pattern_2' depends on axioms: [propext]
+'InheritedBlock4.all_qutrit_amplitudes_2' depends on axioms: [propext]

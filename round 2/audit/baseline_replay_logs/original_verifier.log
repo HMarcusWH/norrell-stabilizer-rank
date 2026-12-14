@@ -1,0 +1,31 @@
+=== Norrell Product Stabilizer Family: Standalone Zero-Float Z[omega] Verifier ===
+Python: 3.12.16 (stdlib only; zero float arithmetic in proofs)
+[1/7] Checking single-qutrit stabilizer parametrisations (F_3 quadratic forms)...
+      PASS: norP(0), norP(1), norP(2), norB are valid single-qutrit stabilizer states.
+[2/7] Checking triple phase average (all 27 x 3 entries) & c(u) inversion (u=0..16)...
+      PASS: triple average (81/81) & universal c(u) identity (u=0..16); c(0..10)=[0, 0, 0, -1, 4, -10, 19, -28, 28, -1, -80].
+[3/7] Exhaustive 3^m verification in pure Z[omega] (no symmetry quotient)...
+      m= 1  rank= 2  (base block: norP(0)-norB)     PASS  (all 3 amplitudes matched exactly in Z[omega])
+      m= 2  rank= 3  (t=0, s=2)                     PASS  (all 9 amplitudes matched exactly in Z[omega])
+      m= 3  rank= 4  (base block: Psi3(0)-norB^3)   PASS  (all 27 amplitudes matched exactly in Z[omega])
+      m= 4  rank= 7  (Labib-Russo; NOT from R(t,s)) PASS  (all 81 amplitudes matched in Z[omega])
+      m= 5  rank=10  (t=1, s=2; matches stabrank PR #171/#194) PASS  (all 243 amplitudes matched exactly in Z[omega], 0.00s)
+      m= 8  rank=36  (t=2, s=2; matches Pullagurla 2026-12-04) PASS  (all 6,561 amplitudes matched exactly in Z[omega], 0.02s)
+      m=10  rank=92  (t=3, s=1; matches Pullagurla 2026-12-04) PASS  (all 59,049 amplitudes matched exactly in Z[omega], 0.50s)
+[4/7] Lossless exact Z[omega] orbit verification covering ALL 3^m states (m=11..24)...
+      m=11  rank=  139  (t=3, s=2)  PASS  ( 60 exact orbits = 177,147 states)
+      m=12  rank=  256  (t=4, s=0)  PASS  ( 35 exact orbits = 531,441 states)
+      m=13  rank=  323  (t=4, s=1)  PASS  ( 70 exact orbits = 1,594,323 states)
+      m=15  rank=  835  (t=5, s=0)  PASS  ( 56 exact orbits = 14,348,907 states)
+      m=16  rank= 1211  (t=5, s=1)  PASS  (112 exact orbits = 43,046,721 states)
+      m=18  rank= 2881  (t=6, s=0)  PASS  ( 84 exact orbits = 387,420,489 states)
+      m=19  rank= 4790  (t=6, s=1)  PASS  (168 exact orbits = 1,162,261,467 states)
+      m=21  rank=10552  (t=7, s=0)  PASS  (120 exact orbits = 10,460,353,203 states)
+      m=24  rank=40750  (t=8, s=0)  PASS  (165 exact orbits = 282,429,536,481 states)
+      m=21 raw 10,552-term check: all 10,552 terms pairwise distinct & nonzero; 64 raw F_3^21 probes matched exactly (0.47s).
+[5/7] Checking R(t,0) closed form, integer exponent certificates & global optimality...
+      PASS: R(t,0) closed form (t=3..40), exact integer brackets 0.401548 < gamma(21) < 0.401549, unique optimum (7,0) over all 1750 pairs with m<=100 (and m>=101 tail boundary verified).
+[6/7] Skipping --stabrank-m5 inspection (no path passed).
+[7/7] Running 6 corrupted-witness negative controls (all MUST be rejected)...
+      PASS: all 6 corrupted-witness negative controls rejected as expected.
+=== ALL CHECKS PASSED (elapsed 1.11s) ===

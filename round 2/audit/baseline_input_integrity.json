@@ -1,0 +1,398 @@
+{
+  "files": 98,
+  "all_passed": true,
+  "checks": [
+    {
+      "path": "README.md",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/README.md",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/SHA256SUMS.txt",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/build_pdf.py",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/gamma_progression.png",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/lean/NorrellProductFamily.lean",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/lean/lean-toolchain",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/lean/upstream_commit.txt",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/norrell-product-stabilizer-rank-2026.pdf",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/norrell_product_family.tex",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/receipts/lean_verification_receipt.txt",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/receipts/python_verifier_receipt.txt",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/receipts/stabrank_validation_receipt.txt",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/verify/verify_norrell_product_family.py",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/witnesses/N-m10-upper-92.json",
+      "passed": true
+    },
+    {
+      "path": "inputs/norrell-product-stabilizer-rank-v1/witnesses/N-m8-upper-36.json",
+      "passed": true
+    },
+    {
+      "path": "norrell-encabulator-report.md",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/audit.md",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/coefficient_nonzero_tail.lean.txt",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/emit_m7_certificate.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/NorrellRecurrences.lean",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/NorrellSevenAmplitude.lean",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/audit_manifest.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/finite_optimality_certificate.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/inclusion_exclusion.txt",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/inclusion_exclusion_shifted.txt",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/lean.log",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/m7_lean.log",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/m7_lean_receipt.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/models_and_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/evidence/pure_triple_count.txt",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/m7_certificate.md",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/recurrence_runner.rs",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/audit/run_audit.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/baseline_replay.log",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/composition/README.md",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/composition/baseline/tensor_envelope.csv",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/composition/baseline/tensor_envelope_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/composition/extended/tensor_envelope.csv",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/composition/extended/tensor_envelope_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/composition/lossless_orbit_verification.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/composition/tensor_envelope.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/composition/verify_mixed_orbits.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m12-mixed-upper-231.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m17-mixed-upper-2046.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m20-mixed-upper-7671.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m20-rank2-upper-8203-compact.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m23-mixed-upper-27838.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m33-rank2-upper-2383468-compact.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m36-rank2-upper-8884333-compact.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m4-mixed-upper-7.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/N-m7-mixed-upper-26.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/README.md",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/code_phase_search.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/mixed_pair_phase_search.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/mixed_phase_search.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/nested_block_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/nested_blocks.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/nested_witness.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/nested_witness_receipts.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/rank2_certificate.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/rank2_certificate_receipts.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/rank2_certificate_replay.log",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/rank2_mixed_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/rank2_pair_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/phase_search/rank2_phase_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/source_integrity.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/README.md",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/SHA256SUMS",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/encabulator_binding.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/local_fiber_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/local_fibers.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/local_three.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/local_three_all_exact_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/local_three_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/mixed_witness_independent_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/orbit_threshold.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/orbit_threshold_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/replay.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/replay_quick.log",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/symmetric_certificate_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/symmetric_orbit_results.json",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/symmetric_orbits.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/verify_mixed_witnesses.py",
+      "passed": true
+    },
+    {
+      "path": "norrell_work/sparse_search/verify_symmetric_certificate.py",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/baseline_tensor.log",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/extended_tensor.log",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/mixed_witnesses.log",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/native_recurrences_and_lean.log",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/original_verifier.log",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/phase_certificates.log",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/physical_orbits.log",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/seven_copy_lean.log",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/summary.json",
+      "passed": true
+    },
+    {
+      "path": "replay_logs/symmetric_obstruction.log",
+      "passed": true
+    },
+    {
+      "path": "requirements.txt",
+      "passed": true
+    },
+    {
+      "path": "run_verification.py",
+      "passed": true
+    },
+    {
+      "path": "source-dependencies.json",
+      "passed": true
+    }
+  ]
+}

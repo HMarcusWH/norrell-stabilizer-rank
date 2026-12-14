@@ -1,0 +1,54 @@
+{
+  "status": "pass",
+  "generator_sha256": "2e5611ec313cb0b85e094284a0d33e35a72fb27a7f99bddca431bb576fccb390",
+  "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+  "encabulator_operations": 756,
+  "lean_source_sha256": "f09a80d6f5ba1ca900e8e12ed78b0480a601c6fc2df8b3a6c8fa1fb5f1e1466a",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "basis_solutions": [
+    [
+      [
+        "3",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "2",
+        "1"
+      ],
+      [
+        "-2",
+        "-1"
+      ],
+      [
+        "3",
+        "-3"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "3",
+        "0"
+      ]
+    ]
+  ],
+  "formal_scope": "Generic integer denominator-cleared coefficient-vector identity for all a,b,d and any outside Eisenstein amplitude; no stabilizer-rank or search-optimality theorem",
+  "lean_returncode": 0
+}

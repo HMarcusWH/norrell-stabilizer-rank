@@ -1,0 +1,322 @@
+{
+  "schema": "norrell-second-generation-independent-review/v1",
+  "status": "pass_with_reporting_qualifications",
+  "input_sha256": {
+    "second_generation.py": "a24c8fb64832c5c151fce2e6680d4525d2a8419b8c6c44a5046141e7205b7624",
+    "second_generation_catalogue.json": "a37e5bc716d50fcf742dfbfb42f5f04e5a869b1c2f4073d97aa812f4f114e326",
+    "second_generation_composition_results.json": "29cdb115d6d740f31d4eaabf0ea969ce727de892541edd19e359ec67889ba868",
+    "compact_construction_certificates.json": "b1ae3ef1e48b60ddc7e09e419fa6d8b44759220578429c2f805cf312330335d4",
+    "tensor_envelope_final.csv": "d49e0cde9e750d47c16fa5bb9add80ebdfcdd0a7cccefcfbce333f69586fa99a",
+    "composition_results.json": "1102e919f6a81df134d4d2eab91430681bf503d3e6ab4754046c7bc7d1aa59b6",
+    "tensor_envelope.csv": "b2bfe1804d8bda6549da058b78fee5416aeb41a8886d9bcad2c81467eecef985",
+    "inherited_block_results.json": "6fb0ea9afe5223afd8c1c76e04e4027e500d21dba6220a438ff6f2fe071a242f"
+  },
+  "local_substitution": {
+    "formula": "T_r = I + ((omega^r-1)/3) J",
+    "basis_determinant": -6,
+    "invertible": true,
+    "atom_phase_checks": 9,
+    "physical_residual": 0
+  },
+  "source_witnesses": [
+    {
+      "copies": 11,
+      "witness": "N-m11-fiber-upper-138.json",
+      "witness_sha256": "c212d95b2366a14112c6a56c19749c774c483cbb4668fe3aa97cd613676148c8",
+      "prior_independent_audit_matches": true,
+      "full_cost": 138,
+      "pure_B_coefficient": [
+        "-6",
+        "-4"
+      ],
+      "inherited_scalar": [
+        "6",
+        "4"
+      ],
+      "nonzero": true,
+      "inherited": true,
+      "new_cost": 137,
+      "phase_maps": [
+        {
+          "phase": 0,
+          "local_rotation": 0,
+          "canonical_phase_sha256": "3d43dd613a3b3913ed9fce2e5de4b870cb69ed05ded0060c8e367834461657cc",
+          "coefficient_phase_corrections_nontrivial": 0,
+          "exact_inverse_map": true
+        },
+        {
+          "phase": 1,
+          "local_rotation": 2,
+          "canonical_phase_sha256": "08795d0d97402822570acd346dbd80f0432446a4691fcab4dde818dfde74a39e",
+          "coefficient_phase_corrections_nontrivial": 54,
+          "exact_inverse_map": true
+        },
+        {
+          "phase": 2,
+          "local_rotation": 1,
+          "canonical_phase_sha256": "ce6837a070f91059e017fee1333eef81b6aa80657f845b3b4a4228b00c2dcfb1",
+          "coefficient_phase_corrections_nontrivial": 54,
+          "exact_inverse_map": true
+        }
+      ]
+    },
+    {
+      "copies": 12,
+      "witness": "N-m12-fiber-upper-230.json",
+      "witness_sha256": "9571f3f091bf943f525eb07cb8dd479054f2100231a9ffbc3713715760ca9cee",
+      "prior_independent_audit_matches": true,
+      "full_cost": 230,
+      "pure_B_coefficient": [
+        "6",
+        "4"
+      ],
+      "inherited_scalar": [
+        "-6",
+        "-4"
+      ],
+      "nonzero": true,
+      "inherited": false,
+      "reason": "Global uniform rotation cannot produce phases1/2 when n is divisible by3; no general noninheritability claim."
+    },
+    {
+      "copies": 13,
+      "witness": "N-m13-fiber-upper-322.json",
+      "witness_sha256": "678829a9c6f8e3a24c77ccb67f394aba74a249b6a40a4db5801031cb0a8601b3",
+      "prior_independent_audit_matches": true,
+      "full_cost": 322,
+      "pure_B_coefficient": [
+        "-6",
+        "-4"
+      ],
+      "inherited_scalar": [
+        "6",
+        "4"
+      ],
+      "nonzero": true,
+      "inherited": true,
+      "new_cost": 321,
+      "phase_maps": [
+        {
+          "phase": 0,
+          "local_rotation": 0,
+          "canonical_phase_sha256": "3906352b78bab376cd4f05c863c2393effe2571b70193a38da03cf719e16d328",
+          "coefficient_phase_corrections_nontrivial": 0,
+          "exact_inverse_map": true
+        },
+        {
+          "phase": 1,
+          "local_rotation": 1,
+          "canonical_phase_sha256": "8e90507ce963cf0b0715e49aa88c7eae5a760ee1db5673f563d63023e5648509",
+          "coefficient_phase_corrections_nontrivial": 63,
+          "exact_inverse_map": true
+        },
+        {
+          "phase": 2,
+          "local_rotation": 2,
+          "canonical_phase_sha256": "73cdb990df3620f709a7031542f6247d7d7355aea438ea04ecc0255496112381",
+          "coefficient_phase_corrections_nontrivial": 63,
+          "exact_inverse_map": true
+        }
+      ]
+    },
+    {
+      "copies": 16,
+      "witness": "N-m16-fiber-upper-1198.json",
+      "witness_sha256": "afb5e15f7fa3f5100e80b4a05c44fff3fe33b29aebeda6f223b6814146f172bb",
+      "prior_independent_audit_matches": true,
+      "full_cost": 1198,
+      "pure_B_coefficient": [
+        "9",
+        "10"
+      ],
+      "inherited_scalar": [
+        "-9",
+        "-10"
+      ],
+      "nonzero": true,
+      "inherited": true,
+      "new_cost": 1197,
+      "phase_maps": [
+        {
+          "phase": 0,
+          "local_rotation": 0,
+          "canonical_phase_sha256": "49a3fd8b35c53d14b020c23e3fe575beec0353812a8b47cef7cab4187e8e2bc7",
+          "coefficient_phase_corrections_nontrivial": 0,
+          "exact_inverse_map": true
+        },
+        {
+          "phase": 1,
+          "local_rotation": 1,
+          "canonical_phase_sha256": "8f26a38cba501e3e64ed5108d5e7414e3b9e343b765db93fb8a34ee07a50751d",
+          "coefficient_phase_corrections_nontrivial": 336,
+          "exact_inverse_map": true
+        },
+        {
+          "phase": 2,
+          "local_rotation": 2,
+          "canonical_phase_sha256": "6cffe1f7cb876e7b3441ca716cc0e24da039d615a4a2966a45112f36b8bde628",
+          "coefficient_phase_corrections_nontrivial": 336,
+          "exact_inverse_map": true
+        }
+      ]
+    },
+    {
+      "copies": 19,
+      "witness": "N-m19-fiber-upper-4684.json",
+      "witness_sha256": "702c9a7d4db658547bc89c07febe15203e518b8d13d316668c9b63b24da329b4",
+      "prior_independent_audit_matches": true,
+      "full_cost": 4684,
+      "pure_B_coefficient": [
+        "-9",
+        "-19"
+      ],
+      "inherited_scalar": [
+        "9",
+        "19"
+      ],
+      "nonzero": true,
+      "inherited": true,
+      "new_cost": 4683,
+      "phase_maps": [
+        {
+          "phase": 0,
+          "local_rotation": 0,
+          "canonical_phase_sha256": "25fd18dc7cf71eee4b7423bb8caec221332a407ee1e1cdc4dffd0d537f311c80",
+          "coefficient_phase_corrections_nontrivial": 0,
+          "exact_inverse_map": true
+        },
+        {
+          "phase": 1,
+          "local_rotation": 1,
+          "canonical_phase_sha256": "ad879f5cb30f2cfda607d579477df1afbdabf775b9840de02e94234d1cc5e581",
+          "coefficient_phase_corrections_nontrivial": 1590,
+          "exact_inverse_map": true
+        },
+        {
+          "phase": 2,
+          "local_rotation": 2,
+          "canonical_phase_sha256": "9db805eebe80932b42c3354db2e7c2a36ce6389da4074c5eb4adef85fca5932b",
+          "coefficient_phase_corrections_nontrivial": 1590,
+          "exact_inverse_map": true
+        }
+      ]
+    }
+  ],
+  "preservation": {
+    "inherited_catalogue_sha256": "6fb0ea9afe5223afd8c1c76e04e4027e500d21dba6220a438ff6f2fe071a242f",
+    "inherited_catalogue_matches_pre_second_generation_phase_receipt": true,
+    "five_witnesses_match_pre_second_generation_independent_audit": true,
+    "first_generation_composition_sha256": "1102e919f6a81df134d4d2eab91430681bf503d3e6ab4754046c7bc7d1aa59b6",
+    "first_generation_tensor_csv_sha256": "b2bfe1804d8bda6549da058b78fee5416aeb41a8886d9bcad2c81467eecef985",
+    "historical_first_generation_composition_hash_snapshot_available": false,
+    "qualification": "First-generation composition JSON/CSV use distinct output paths and agree mathematically with replay; no pre-pass hash was recorded, so cryptographic historical preservation is not asserted."
+  },
+  "fixed_domain": {
+    "tuples": 12622,
+    "unique_tuples": 12622,
+    "canonical_tuple_sha256": "e31f089db025bffc5ea2472be3da165829c42a132287206cad96d2dbc3c13f3d",
+    "max_local_blocks": 38,
+    "variants": [
+      {
+        "variant": "inherited_plus_fiber",
+        "proposal_count": 12622,
+        "saved_minima_checked": 100,
+        "all_fixed_domain_counts_replayed": true
+      },
+      {
+        "variant": "second_generation",
+        "proposal_count": 12622,
+        "saved_minima_checked": 100,
+        "all_fixed_domain_counts_replayed": true
+      },
+      {
+        "variant": "second_generation_plus_fiber",
+        "proposal_count": 12622,
+        "saved_minima_checked": 100,
+        "all_fixed_domain_counts_replayed": true
+      }
+    ],
+    "restoration_ablations": [
+      {
+        "restored_size": 11,
+        "first_generation_cost": 138,
+        "second_generation_cost": 137,
+        "changed_family_minima": [],
+        "reported_changed_tensor_size_count": 0,
+        "only_one_cost_restored": true,
+        "proposal_count": 12622
+      },
+      {
+        "restored_size": 13,
+        "first_generation_cost": 322,
+        "second_generation_cost": 321,
+        "changed_family_minima": [
+          31,
+          34
+        ],
+        "reported_changed_tensor_size_count": 141,
+        "only_one_cost_restored": true,
+        "proposal_count": 12622
+      },
+      {
+        "restored_size": 16,
+        "first_generation_cost": 1210,
+        "second_generation_cost": 1197,
+        "changed_family_minima": [
+          32,
+          33,
+          37,
+          40
+        ],
+        "reported_changed_tensor_size_count": 314,
+        "only_one_cost_restored": true,
+        "proposal_count": 12622
+      },
+      {
+        "restored_size": 19,
+        "first_generation_cost": 4789,
+        "second_generation_cost": 4683,
+        "changed_family_minima": [
+          22,
+          30,
+          35,
+          43,
+          46,
+          49,
+          52,
+          55,
+          58,
+          61,
+          64,
+          67,
+          70,
+          73,
+          76,
+          79,
+          82,
+          85,
+          88,
+          91,
+          94,
+          97,
+          100
+        ],
+        "reported_changed_tensor_size_count": 1,
+        "only_one_cost_restored": true,
+        "proposal_count": 12622
+      }
+    ]
+  },
+  "ablation_semantics": "Each restoration changes one second-generation primitive cost back to its first-generation cost on exactly the same proposal tuples and previous-campaign base generators. The raw second-generation arm disables direct fiber rewrites but retains primitives descended from fiber-refined witnesses; it is a template ablation, not removal of all fiber ancestry.",
+  "final_consistency": {
+    "csv_rows_checked": 1001,
+    "composition_products_exact": true,
+    "first_generation_comparison_matches_preserved_csv": true,
+    "compact_generators_checked": 17,
+    "finite_improvements_through_100": 59,
+    "finite_improvements_through_1000": 659,
+    "further_improvements_from_second_generation": 456
+  },
+  "scope": "Independent local algebra, phase maps, source hashes, fixed-domain family-count and restoration replay, and finite table consistency. Uses earlier exact full-witness audit receipts; no exponential amplitude expansion. Final tensor-closure optimality and residue inequalities are reviewed by the separate audit track.",
+  "cpu_seconds": 0.6693531199999999
+}

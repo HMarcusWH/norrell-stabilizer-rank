@@ -1,0 +1,5 @@
+{"witness": "N-m11-fiber-upper-138.json", "status": "pass", "fibers": 1, "full_physical_check": true}
+{"witness": "N-m12-fiber-upper-230.json", "status": "pass", "fibers": 1, "full_physical_check": true}
+{"witness": "N-m13-fiber-upper-322.json", "status": "pass", "fibers": 1, "full_physical_check": true}
+{"witness": "N-m16-fiber-upper-1198.json", "status": "pass", "fibers": 13, "full_physical_check": false}
+{"witness": "N-m19-fiber-upper-4684.json", "status": "pass", "fibers": 106, "full_physical_check": false}

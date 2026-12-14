@@ -1,0 +1,4 @@
+'orbit_inclusion_exclusion' depends on axioms: [propext, Quot.sound]
+'orbit_inclusion_exclusion_shifted' depends on axioms: [propext, Quot.sound]
+'orbit_pure_triple_count' depends on axioms: [propext, Quot.sound]
+'correction_nonzero_from_recurrence' depends on axioms: [propext, Quot.sound]

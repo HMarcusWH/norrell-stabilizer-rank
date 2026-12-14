@@ -1,0 +1,571 @@
+
+REPLAY verify_mixed_witnesses.py
+Independent primitive exact solves: 18
+Independent witness exact proof: 4 7
+Independent witness exact proof: 7 26
+Independent witness exact proof: 12 231
+Independent witness exact proof: 17 2046
+Independent witness exact proof: 20 7671
+Independent witness exact proof: 23 27838
+{
+  "witnesses": [
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      26
+    ],
+    [
+      12,
+      231
+    ],
+    [
+      17,
+      2046
+    ],
+    [
+      20,
+      7671
+    ],
+    [
+      23,
+      27838
+    ]
+  ],
+  "elapsed_seconds": 2.3093177920018206
+}
+
+REPLAY local_three.py
+{
+  "mode": "modular_screen_then_exact",
+  "prime": 1009,
+  "omega_mod_p": 374,
+  "support_count": 41664,
+  "exact_systems": 2802,
+  "rank_deficient_modular_systems": 2793,
+  "modular_full_rank_rejections": 38862,
+  "exact_consistent_supports": 9,
+  "independently_replayed_inconsistency_certificates": 2793,
+  "exact_lambda_count": 3,
+  "solutions": [
+    {
+      "lambda": [
+        "1",
+        "0"
+      ],
+      "support": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "0",
+        "1"
+      ],
+      "support": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "-1",
+        "-1"
+      ],
+      "support": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "encabulator_operations": 664531,
+  "encabulator_revision": "f8169b150b069919f16097961994059162c61d1e",
+  "encabulator_discover_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+  "elapsed_seconds": 1.1181571459965198,
+  "scope": "Exhaustive supports of at most 3 distinct products drawn from B,P0,P1,P2 for triple-cat targets A^3+lambda B^3. All consistent supports have full exact column rank, so arbitrary complex coefficients cannot produce further lambda values.",
+  "all_consistent_supports": [
+    {
+      "lambda": [
+        "1",
+        "0"
+      ],
+      "support": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "0",
+        "1"
+      ],
+      "support": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "-1",
+        "-1"
+      ],
+      "support": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "0",
+        "1"
+      ],
+      "support": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "-1",
+        "-1"
+      ],
+      "support": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "1",
+        "0"
+      ],
+      "support": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "-1",
+        "-1"
+      ],
+      "support": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "1",
+        "0"
+      ],
+      "support": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "lambda": [
+        "0",
+        "1"
+      ],
+      "support": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "coefficients": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "0"
+        ]
+      ]
+    }
+  ]
+}
+
+REPLAY symmetric_orbits.py
+3 feasible_span_only 14 16 8 1980
+4 feasible_span_only 28 22 10 4005
+5 feasible_span_only 38 16 12 5874
+6 feasible_span_only 122 28 14 12483
+8 feasible_span_only 274 28 18 23427
+10 feasible_span_only 692 40 22 49896
+11 feasible_span_only 948 40 24 60588
+13 feasible_span_only 3434 52 28 112665
+15 feasible_span_only 4747 52 32 144165
+16 exact_impossibility_within_orbit_ansatz None 52 32 157175
+18 exact_impossibility_within_orbit_ansatz None 76 32 249948
+19 feasible_span_only 66369 88 40 395064
+21 exact_impossibility_within_orbit_ansatz None 92 40 460275
+24 exact_impossibility_within_orbit_ansatz None 92 40 495980
+
+REPLAY orbit_threshold.py
+8 28 28 18
+10 45 28 22
+13 286 52 28
+16 1820 88 34
+18 3060 88 38
+21 20349 104 44
+24 134596 164 50
+27 296010 164 56
+
+REPLAY verify_symmetric_certificate.py
+{
+  "copies": 21,
+  "orbit_cost_threshold": 20349,
+  "polynomial_functional": {
+    "0": -705432,
+    "3": 2652,
+    "6": -130,
+    "9": 24,
+    "12": -12,
+    "15": 13
+  },
+  "functional_on_target_one": -705432,
+  "binomial_checks_for_j_0_to_4": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "all_orbit_count_tuples_checked": 2024,
+  "orbits_below_threshold": 92,
+  "nonannihilated_orbit_at_threshold": {
+    "counts": [
+      0,
+      0,
+      16,
+      5
+    ],
+    "cost": 20349,
+    "functional_value": [
+      -8424,
+      -8424
+    ]
+  },
+  "conclusion": "Every equal-coefficient full-permutation-orbit decomposition of A^21 using B,P0,P1,P2 contains at least one orbit of >=20349 distinct product terms. This is only a restricted orbit-ansatz lower bound."
+}
+
+PASS: all requested exact checks completed.

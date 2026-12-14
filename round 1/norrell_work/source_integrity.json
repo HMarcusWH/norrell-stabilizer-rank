@@ -1,0 +1,72 @@
+[
+  {
+    "name": "README.md",
+    "sha256": "019dade53988cada15e3e7fa455f764041cc96a7b8ec952d0b7177d5d6c11cd7",
+    "pass": true
+  },
+  {
+    "name": "build_pdf.py",
+    "sha256": "0f9d3391eccc1b67ef760548e568f7a617047637b4a4b50a27b58de4833ac89d",
+    "pass": true
+  },
+  {
+    "name": "gamma_progression.png",
+    "sha256": "e595eb4918f80d486281c3bf6fb733d37ab74a605a2b1377ecb81722a5431d7c",
+    "pass": true
+  },
+  {
+    "name": "lean/NorrellProductFamily.lean",
+    "sha256": "9847007bd1a84a69c2a50d7113a4e5ba9000d38997227c708472d7dede345987",
+    "pass": true
+  },
+  {
+    "name": "lean/lean-toolchain",
+    "sha256": "7dc000621e0046d1aada809e2b7177e64454645cf4c741e9daaf79c99ec2e7a2",
+    "pass": true
+  },
+  {
+    "name": "lean/upstream_commit.txt",
+    "sha256": "d415ad3f6c14b1a2510f481b43d0cf839664ae6a1fc1190243f0187a0fa31afa",
+    "pass": true
+  },
+  {
+    "name": "norrell-product-stabilizer-rank-2026.pdf",
+    "sha256": "3bebad1c6bbf6a2a95a77f656c3a90a5bd0e3e5b10940fb71a8363c2e6297136",
+    "pass": true
+  },
+  {
+    "name": "norrell_product_family.tex",
+    "sha256": "58b1986e9f0b941e91c5669e8cfdb81c892e330191d17b5cdbbaa4d4f6dff4fe",
+    "pass": true
+  },
+  {
+    "name": "receipts/lean_verification_receipt.txt",
+    "sha256": "c987b1a4ef3b926b0cfc03e92805e3518b88e9f25e71df40dcd155a46a243e15",
+    "pass": true
+  },
+  {
+    "name": "receipts/python_verifier_receipt.txt",
+    "sha256": "930dee45c3c3bd6c87b29323f94b174d879e084a65038a9b6b942cb16ea51973",
+    "pass": true
+  },
+  {
+    "name": "receipts/stabrank_validation_receipt.txt",
+    "sha256": "e66824796063c2008d73fe3ad78b8f94dfbdaa6cddd1705713a909f0ccf3e367",
+    "pass": true
+  },
+  {
+    "name": "verify/verify_norrell_product_family.py",
+    "sha256": "eed6558f2da0b3043b2847fde95166d077e345d3bf3ec3ea4382b35aaeeaf6f6",
+    "pass": true
+  },
+  {
+    "name": "witnesses/N-m10-upper-92.json",
+    "sha256": "7a6c015e41039fcb12dba6ff97dce8b1cc271decfcef83ee5b17817d37b2b9a8",
+    "pass": true
+  },
+  {
+    "name": "witnesses/N-m8-upper-36.json",
+    "sha256": "bac7fa2cb5d1af32a97b3b740cd048fc191b40ddc0f34ea3c1dc04b9d8a69a32",
+    "pass": true
+  }
+]

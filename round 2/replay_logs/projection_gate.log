@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "lean": "/tmp/racr-round2-replay-hfht1kch/round2/audit/projection_gate/ProjectionGate.lean",
+  "receipt": "/tmp/racr-round2-replay-hfht1kch/round2/audit/projection_gate/receipt.json",
+  "negative_controls_rejected": 3,
+  "engine_operations": 1165
+}

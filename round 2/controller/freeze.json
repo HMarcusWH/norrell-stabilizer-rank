@@ -1,0 +1,36 @@
+{
+  "all_support_families_distinct": true,
+  "calibration_sha256": "c8f415d642bb89abe1a6ebc7c6c79cd6ef62d941a16431c4e4b034f24a2f4eca",
+  "calibration_tasks": 90,
+  "controller": {
+    "ema_new_weight": 0.25,
+    "lock_after_consecutive_failed_projected_tasks": 2,
+    "unlock_after_verified_full_anchor_tasks": 2
+  },
+  "engine_sha256": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+  "evaluation_sha256": "518cc31167f899e17eebfb5c636d3e3da2ad1a372922c849c48afe645bfb1529",
+  "evaluation_tasks": 180,
+  "feature_buckets": "(site count, support size) only",
+  "implementation_sha256": "95d587b3de96cd50db23eb809dfd5fda9ec3a03e1355251562005392d3e50467",
+  "max_bits": 4096,
+  "per_task_rational_cap": 2000000,
+  "permutation_seeds": [
+    2026121410,
+    2026121411,
+    2026121412
+  ],
+  "protocol_sha256": "4ec4255a51c256902dabf1e65096baebbe9e30767e56e9e389b26a0be21c73c4",
+  "repetitions": 3,
+  "schema": 1,
+  "shared_cpu_budgets_seconds": [
+    0.02,
+    0.1,
+    0.25,
+    1.0,
+    5.0,
+    15.0,
+    60.0
+  ],
+  "source_sha256": "d7de62d312911d0c4abffcdd700fd334be50a8f816fd279d5d6f5ffd5d4ae75d",
+  "target_truth_not_available_to_policies": true
+}

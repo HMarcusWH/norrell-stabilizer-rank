@@ -1,0 +1,75 @@
+=== NorrellProductFamily.lean Verification Receipt ===
+Date (UTC): 2026-12-09T05:16:39Z
+Upstream repo: https://github.com/unitaryfoundation/stabrank
+Upstream commit: f8b92ba73075de7b5b7e0ef1a1719ea0efb205a7
+lean-toolchain: leanprover/lean4:v4.29.1
+Lean version: Lean (version 4.29.1, arm64-apple-darwin24.6.0, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Line count: 1489
+Byte count: 75249
+SHA-256 (NorrellProductFamily.lean): 9847007bd1a84a69c2a50d7113a4e5ba9000d38997227c708472d7dede345987
+
+=== git status -s (upstream stabrank) ===
+?? lean_proofs/LeanProofs/NorrellProductFamily.lean
+
+=== lake build LeanProofs.NorrellProductFamily ===
+⚠ [3313/3318] Replayed LeanProofs.StabDef
+warning: LeanProofs/StabDef.lean:98:4: 'simp (config := { decide := true }) [v0T3, stabVec, hsum]
+  -- the surviving case is y = 2, where the phase is 2^2 = 4 and w3^3 = 1' is a flexible tactic modifying '⊢'. Try 'simp?' and use the suggested 'simp only [...]'. Alternatively, use `suffices` to explicitly state the simplified form.
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: LeanProofs/StabDef.lean:98:4: Try this:
+  [apply] simp (config := { decide := true }) only [Fin.reduceFinMk, Fin.mk_one, Fin.isValue]
+info: LeanProofs/StabDef.lean:100:12: 'rw [show (4 : ℕ) = 3 + 1 from rfl, pow_add, pow_one, omega3_pow_three, one_mul]' uses '⊢'!
+✔ [3318/3318] Built LeanProofs.NorrellProductFamily (4.4s)
+Build completed successfully (3318 jobs).
+Build exit code: 0 (clean module compile elapsed 5.922s)
+
+=== Forbidden-token scan (sorry | admit | axiom | native_decide) ===
+20:Key instantiations (all verified with zero `sorry` and zero `native_decide`):
+
+=== #print axioms audit (46 declarations) ===
+'StabRank.IsProdStab3.toIsStabP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.NorrellProduct.norB_isStabP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.NorrellProduct.norP_isStabP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.NorrellProduct.triple_phase_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.NorrellProduct.card_termIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.NorrellProduct.norrellVec_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.NorrellProduct.norrellProdBound_pure_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_prodStabRank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_stabRankP_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_stabRank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m1_prodStabRank_le_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m2_prodStabRank_le_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m3_prodStabRank_le_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m5_prodStabRank_le_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m5_stabRankP_le_10_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m5_stabRank_le_10_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m8_prodStabRank_le_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m8_stabRankP_le_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m8_stabRank_le_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m10_prodStabRank_le_92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m10_stabRankP_le_92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m13_prodStabRank_le_323' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m13_stabRankP_le_323' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m15_stabRankP_le_835' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m16_stabRankP_le_1211' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m18_stabRankP_le_2881' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m21_prodStabRank_le_10552' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m21_stabRankP_le_10552' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m21_stabRank_le_10552' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m21_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_m21_prod_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.stabRankP_le_prodStabRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.prodStabRank_tensor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_prodStabRank_le_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.norrell_stabRankP_le_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gamma_m8_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gamma_m21_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gamma2_m21_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.base_m21_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.strict_beats_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gammaNorrellProd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gammaNorrellProd_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gammaNorrell_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gammaNorrell_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gammaNorrell_le_gammaNorrellProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StabRank.gammaNorrellProd_base2_lt' depends on axioms: [propext, Classical.choice, Quot.sound]

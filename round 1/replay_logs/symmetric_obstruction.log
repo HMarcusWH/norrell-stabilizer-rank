@@ -1,0 +1,36 @@
+{
+  "copies": 21,
+  "orbit_cost_threshold": 20349,
+  "polynomial_functional": {
+    "0": -705432,
+    "3": 2652,
+    "6": -130,
+    "9": 24,
+    "12": -12,
+    "15": 13
+  },
+  "functional_on_target_one": -705432,
+  "binomial_checks_for_j_0_to_4": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "all_orbit_count_tuples_checked": 2024,
+  "orbits_below_threshold": 92,
+  "nonannihilated_orbit_at_threshold": {
+    "counts": [
+      0,
+      0,
+      16,
+      5
+    ],
+    "cost": 20349,
+    "functional_value": [
+      -8424,
+      -8424
+    ]
+  },
+  "conclusion": "Every equal-coefficient full-permutation-orbit decomposition of A^21 using B,P0,P1,P2 contains at least one orbit of >=20349 distinct product terms. This is only a restricted orbit-ansatz lower bound."
+}

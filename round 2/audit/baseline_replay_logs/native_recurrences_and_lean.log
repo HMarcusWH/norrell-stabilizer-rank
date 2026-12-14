@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "name": "inclusion_exclusion",
+      "taps": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "verified": true,
+      "minimal": true,
+      "corrupted_law_rejected": true
+    },
+    {
+      "name": "inclusion_exclusion_shifted",
+      "taps": [
+        3,
+        6,
+        4,
+        1
+      ],
+      "verified": true,
+      "minimal": true,
+      "corrupted_law_rejected": true
+    },
+    {
+      "name": "pure_triple_count",
+      "taps": [
+        108,
+        -135,
+        63,
+        -13,
+        1
+      ],
+      "verified": true,
+      "minimal": true,
+      "corrupted_law_rejected": true
+    }
+  ],
+  "finite_pairs": 44,
+  "tail": "proved by explicit monotonicity",
+  "lean_returncode": 0
+}

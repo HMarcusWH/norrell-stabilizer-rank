@@ -1,0 +1,45 @@
+{
+  "status": "no_remaining_soundness_blocker_found",
+  "review_date": "2026-12-14",
+  "source_sha256": "d7de62d312911d0c4abffcdd700fd334be50a8f816fd279d5d6f5ffd5d4ae75d",
+  "protocol_sha256": "4ec4255a51c256902dabf1e65096baebbe9e30767e56e9e389b26a0be21c73c4",
+  "implementation_sha256": "95d587b3de96cd50db23eb809dfd5fda9ec3a03e1355251562005392d3e50467",
+  "freeze_sha256": "eb939188af10741e1f53f8dcb0beccf28ba282f8a5b803c6e437bc5602f8ccbd",
+  "checks": {
+    "full_equation_acceptance_gate": true,
+    "lifted_full_left_annihilator_rejection_gate": true,
+    "modular_rejection_requires_full_coefficient_column_rank": true,
+    "independent_modular_column_rank_checker": true,
+    "shared_task_work_cap_including_failed_attempts_and_audit": true,
+    "budget_exhaustion_remains_unresolved": true,
+    "no_evaluator_kind_or_truth_label_used_by_route_selection": true,
+    "same_routes_and_checker_for_all_arms": true,
+    "no_policy_exclusive_result_or_factorization_cache": true,
+    "calibration_and_evaluation_declared_support_families_disjoint": true,
+    "controller_and_certificate_logging_costs_inside_timers": true,
+    "calibration_charged_in_cold_start": true
+  },
+  "pre_freeze_corrections": [
+    "Compute and assert the identity-projection phase commutator instead of returning a literal True",
+    "Use a three-row two-column projection fixture and assert actual residual failure plus refinement",
+    "Distinguish permission for a fresh audited trial from a theorem that the reduced model has re-locked"
+  ],
+  "executed_controls": {
+    "projected_false_match_rejected": true,
+    "modular_rank_loss_escalated": true,
+    "budget_exhaustion_unresolved": true,
+    "phase_commutation_residual": [[0, -1]],
+    "full_coordinate_phase_projection_residual": [[0, 0], [0, 0]],
+    "projection_refinement_actually_exercised": true,
+    "memory_locks_then_allows_audited_fresh_trial": true,
+    "rational_operations": 59
+  },
+  "limitations": [
+    "Source review and small controls are not a formal proof of the Python benchmark",
+    "Fixed-corpus feasibility throughput is not autonomous mathematical discovery",
+    "No-memory route selection coincides with the frozen greedy selector",
+    "Family splitting uses site permutations and common phase only",
+    "Prefix CPU budget curves are not hard real-time cancellation runs",
+    "Rational and modular operation counts are not interchangeable units"
+  ]
+}

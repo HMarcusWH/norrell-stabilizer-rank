@@ -1,0 +1,90 @@
+{
+  "status": "pass",
+  "generator_sha256": "395a3502c025e7be6d13ceb940006abd56cafd5b6db7e1ab453bc2f1cb0f4574",
+  "input_sha256": {
+    "prior_tensor_generators": "ca5d9079dbfc2333eb10c76aad21e221c237b9ab272b5dd7f6bda2a05cdbf08c",
+    "first_generation_results": "1102e919f6a81df134d4d2eab91430681bf503d3e6ab4754046c7bc7d1aa59b6",
+    "second_generation_results": "29cdb115d6d740f31d4eaabf0ea969ce727de892541edd19e359ec67889ba868",
+    "compact_constructions": "b1ae3ef1e48b60ddc7e09e419fa6d8b44759220578429c2f805cf312330335d4",
+    "final_tensor_csv": "d49e0cde9e750d47c16fa5bb9add80ebdfcdd0a7cccefcfbce333f69586fa99a"
+  },
+  "variant_audits": [
+    {
+      "name": "old_catalogue",
+      "proposals_recomputed": 12622,
+      "tensor_bounds_recomputed": 1000,
+      "improvements_over_prior": 0,
+      "all_reported_minima_match": true
+    },
+    {
+      "name": "inherited_catalogue",
+      "proposals_recomputed": 12622,
+      "tensor_bounds_recomputed": 1000,
+      "improvements_over_prior": 647,
+      "all_reported_minima_match": true
+    },
+    {
+      "name": "old_plus_fiber",
+      "proposals_recomputed": 12622,
+      "tensor_bounds_recomputed": 1000,
+      "improvements_over_prior": 516,
+      "all_reported_minima_match": true
+    },
+    {
+      "name": "inherited_plus_fiber",
+      "proposals_recomputed": 12622,
+      "tensor_bounds_recomputed": 1000,
+      "improvements_over_prior": 659,
+      "all_reported_minima_match": true
+    },
+    {
+      "name": "second_generation",
+      "proposals_recomputed": 12622,
+      "tensor_bounds_recomputed": 1000,
+      "improvements_over_prior": 654,
+      "all_reported_minima_match": true
+    },
+    {
+      "name": "second_generation_plus_fiber",
+      "proposals_recomputed": 12622,
+      "tensor_bounds_recomputed": 1000,
+      "improvements_over_prior": 659,
+      "all_reported_minima_match": true
+    }
+  ],
+  "second_generation_removal_ablations": [
+    {
+      "removed_size": 11,
+      "changed_tensor_sizes": 0,
+      "passed": true
+    },
+    {
+      "removed_size": 13,
+      "changed_tensor_sizes": 141,
+      "passed": true
+    },
+    {
+      "removed_size": 16,
+      "changed_tensor_sizes": 314,
+      "passed": true
+    },
+    {
+      "removed_size": 19,
+      "changed_tensor_sizes": 1,
+      "passed": true
+    }
+  ],
+  "compact_generators_checked": 17,
+  "all_boolean_coefficients_checked": true,
+  "final_improved_sizes_through_1000": 659,
+  "second_generation_improvements_over_first": 456,
+  "residue_potential_inequalities_checked": 2100,
+  "eventual_threshold": 122,
+  "eventual_period": 21,
+  "eventual_growth": 10552,
+  "uniform_remainder_bound": 7671,
+  "corrupt_potential_rejected": true,
+  "all_candidate_exponents_at_least_baseline": true,
+  "scope": "Exact optimum of the declared finite tensor-generator catalogue, not a lower bound on product-stabilizer rank; compact constructions are upper bounds and can contain further unexploited cancellations",
+  "cpu_seconds": 0.968871657
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "norrell-second-generation-independent-review/v1",
+  "status": "pass_with_reporting_qualifications",
+  "local_substitution": {
+    "formula": "T_r = I + ((omega^r-1)/3) J",
+    "basis_determinant": -6,
+    "invertible": true,
+    "atom_phase_checks": 9,
+    "physical_residual": 0
+  },
+  "preservation": {
+    "inherited_catalogue_sha256": "6fb0ea9afe5223afd8c1c76e04e4027e500d21dba6220a438ff6f2fe071a242f",
+    "inherited_catalogue_matches_pre_second_generation_phase_receipt": true,
+    "five_witnesses_match_pre_second_generation_independent_audit": true,
+    "first_generation_composition_sha256": "1102e919f6a81df134d4d2eab91430681bf503d3e6ab4754046c7bc7d1aa59b6",
+    "first_generation_tensor_csv_sha256": "b2bfe1804d8bda6549da058b78fee5416aeb41a8886d9bcad2c81467eecef985",
+    "historical_first_generation_composition_hash_snapshot_available": false,
+    "qualification": "First-generation composition JSON/CSV use distinct output paths and agree mathematically with replay; no pre-pass hash was recorded, so cryptographic historical preservation is not asserted."
+  },
+  "ablation_semantics": "Each restoration changes one second-generation primitive cost back to its first-generation cost on exactly the same proposal tuples and previous-campaign base generators. The raw second-generation arm disables direct fiber rewrites but retains primitives descended from fiber-refined witnesses; it is a template ablation, not removal of all fiber ancestry.",
+  "final_consistency": {
+    "csv_rows_checked": 1001,
+    "composition_products_exact": true,
+    "first_generation_comparison_matches_preserved_csv": true,
+    "compact_generators_checked": 17,
+    "finite_improvements_through_100": 59,
+    "finite_improvements_through_1000": 659,
+    "further_improvements_from_second_generation": 456
+  },
+  "scope": "Independent local algebra, phase maps, source hashes, fixed-domain family-count and restoration replay, and finite table consistency. Uses earlier exact full-witness audit receipts; no exponential amplitude expansion. Final tensor-closure optimality and residue inequalities are reviewed by the separate audit track.",
+  "cpu_seconds": 0.705932949
+}
