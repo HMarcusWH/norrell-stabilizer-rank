@@ -1,0 +1,29 @@
+{
+  "archive_commit": "2e9950d86b0934a5fe04c27e5f5174c1060870cc",
+  "references": {
+    "hunt_family": {
+      "report": "round 1/inputs/norrell-product-stabilizer-rank-v1/norrell-product-stabilizer-rank-2026.pdf",
+      "receipt": "round 1/inputs/norrell-product-stabilizer-rank-v1/receipts/python_verifier_receipt.txt"
+    },
+    "baseline": {
+      "catalogue": "round 1/norrell_work/composition/baseline/tensor_envelope_results.json",
+      "table": "round 1/norrell_work/composition/baseline/tensor_envelope.csv"
+    },
+    "round1": {
+      "catalogue": "round 1/norrell_work/composition/extended/tensor_envelope_results.json",
+      "table": "round 1/norrell_work/composition/extended/tensor_envelope.csv",
+      "report": "round 1/norrell-encabulator-report.md",
+      "receipt": "round 1/replay_logs/summary.json"
+    },
+    "intermediate": {
+      "catalogue": "round 2/block_search/composition_results.json",
+      "table": "round 2/block_search/tensor_envelope.csv"
+    },
+    "round2": {
+      "catalogue": "round 2/block_search/second_generation_composition_results.json",
+      "table": "round 2/block_search/tensor_envelope_final.csv",
+      "report": "round 2/norrell-racr-encabulator-report.md",
+      "receipt": "round 2/replay_logs/summary.json"
+    }
+  }
+}

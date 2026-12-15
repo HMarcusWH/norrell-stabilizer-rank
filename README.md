@@ -1,6 +1,46 @@
-# Norrell stabilizer-rank research: two Encabulator campaigns
+# Norrell Stabilizer Rank Benchmark
 
-This repository preserves two completed AI-assisted research campaigns from **14 December 2026** on product-stabilizer decompositions of the qutrit Norrell state. It contains the supplied mathematical material, searches, exact witnesses, generated Lean certificates, independent audits, and reproduction instructions.
+How few products of single-qutrit stabilizer states can represent the Norrell state exactly? This repository preserves Chris Hunt's starting materials and two Encabulator research campaigns. It also provides independent checkers for teams comparing mathematical constructions, execution costs and the techniques they can share.
+
+**Citing the original research?** Use the [14 December 2026 snapshot](https://github.com/HMarcusWH/norrell-stabilizer-rank/tree/2e9950d86b0934a5fe04c27e5f5174c1060870cc) or its [citation and permanent report links](docs/archive.md). Both campaign directories retain their original paths and files.
+
+## Research record
+
+| Stage | What it establishes | Entry points |
+|---|---|---|
+| **[Baseline](baseline/)** · Chris Hunt | A 21-copy construction with 10,552 terms and an exponent upper bound below 0.401549 | [Original paper](https://doi.org/10.5281/zenodo.24994447) · [Clean input export](baseline/#get-the-starting-materials) |
+| **[Round 1](round%201/)** · Encabulator | Six finite improvements, including 28 → 26 terms at seven copies | [Report](round%201/norrell-encabulator-report.md) · [Tensor baseline](round%201/norrell_work/composition/baseline/tensor_envelope.csv) |
+| **[Round 2](round%202/)** · RACR × Encabulator | Five improved explicit witnesses and new reusable constructions. No consistent controller speedup. | [Summary](round%202/TLDR.md) · [Report](round%202/norrell-racr-encabulator-report.md) · [Audit](round%202/audit/README.md) |
+
+At **12 copies**, Hunt's formula gives 256 terms. Combining known blocks gives 252. Round 1 reached 231 and Round 2 reached 230. A construction with 199 terms would also improve Hunt's exponent. [Compare the four reference columns and strict targets through 1,000 copies.](results/)
+
+## Try the benchmark
+
+For a baseline-only attempt, start with the [15 original files](baseline/) before reading the reports. For public replay, use Python 3.11 or later and Git in a full clone. The new tools use the standard library and read the archived data without running either campaign's scripts.
+
+```sh
+git clone -c core.autocrlf=false https://github.com/HMarcusWH/norrell-stabilizer-rank.git
+cd norrell-stabilizer-rank
+python -m benchmark.archive check
+python -m benchmark.witness "round 2/block_search/N-m12-fiber-upper-230.json"
+python -m benchmark.scoring score 12 230
+python -m benchmark.workloads replay
+python -m benchmark.submission check benchmark/example
+```
+
+The witness command checks the full tensor identity. The scorer compares counts only. The replay checks 3,240 archived certificates. Run `python -m benchmark.scoring check` for all archived tensor tables and `python -m unittest discover -v` for the regression and rejection tests.
+
+### Participate
+
+Pick any track. Teams can independently reproduce an identity, improve a bound, compare solvers, test a referee or exchange a technique and measure its effect on unseen problems. The public cases are available for practice. No prospective comparison has been frozen.
+
+| A · Reproduce | B · Discover | C · Measure | D · Referee | E · Transfer |
+|---|---|---|---|---|
+| [Witness format](docs/witness.md) | [Exact targets](results/reference.csv) | [Support workloads](docs/workloads.md) | [Corruption controls](docs/referee.md) | [Paired evaluation](docs/protocol.md) |
+
+**[Organize a comparison](docs/protocol.md)** · **[Submit evidence](submissions/)** · [Example entry](benchmark/example/) · [Terms template](docs/terms-template.md)
+
+## Historical findings
 
 The starting point is **Chris Hunt’s supplied paper**, *An explicit product stabilizer-rank family for the qutrit Norrell state giving γₙ < 0.401549, formalized in Lean 4*. That work provides the 21-copy construction with 10,552 terms and the exponent bound
 
@@ -10,16 +50,6 @@ $$
 $$
 
 Both campaigns retain that best asymptotic upper-bound exponent. Their contributions are improved finite constructions, exact structural results, and reproducible computational evidence. Priority against the wider literature has not been established, and the new term counts are constructive upper bounds rather than proven minimum ranks.
-
-## Start here
-
-| Material | Entry point |
-|---|---|
-| Original paper, verifier, Lean source, and author-provided receipts | [Supplied release](round%201/inputs/norrell-product-stabilizer-rank-v1/README.md) |
-| Round 1: baseline reproduction, mixed blocks, phase projectors, restrictions | [Report](round%201/norrell-encabulator-report.md) · [README](round%201/README.md) |
-| Round 2: reusable rewrite, inherited constructions, RACR experiment | [TL;DR](round%202/TLDR.md) · [Report](round%202/norrell-racr-encabulator-report.md) · [README](round%202/README.md) |
-| Final finite bounds and explicit tensor compositions | [Envelope through 1,000 copies](round%202/block_search/tensor_envelope_final.csv) |
-| Independent verification and formal scope | [Round-2 audit](round%202/audit/README.md) |
 
 ## What changed in each round
 
@@ -62,7 +92,10 @@ The pinned engine supplies [exact algebra](https://github.com/HMarcusWH/Riemann-
 
 The new Lean results prove amplitude, recurrence, coefficient, and projection identities. Full witnesses also have exact computational audits. Integration into the upstream stabilizer-rank library remains outstanding. The original paper’s Lean 4.29.1 project was preserved with its supplied receipts and was not rebuilt in these campaigns. New formal checks used Lean 4.35.0.
 
-## Reproduce
+## Replay the original campaigns
+
+**Work in a disposable copy.** Legacy runners can regenerate files. The portable checks above are sufficient for checking the published witnesses and feasibility certificates.
+
 
 Use the Encabulator revision `f8169b150b069919f16097961994059162c61d1e`. Recorded runtimes include Python 3.12.16, Lean 4.35.0, and Rust 1.94.0; Python dependencies are pinned in each round. From this repository’s root, quote paths containing spaces:
 

@@ -1,0 +1,9 @@
+{
+  "schema": "norrell-submission/v1",
+  "participant": "Example only",
+  "architecture": "Hand calculation",
+  "revision": "identity-1",
+  "track": "A",
+  "prior_exposure": "Uses the published one-copy identity.",
+  "protocol": "pilot"
+}

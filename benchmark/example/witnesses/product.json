@@ -1,0 +1,11 @@
+{
+  "schema": "norrell-product-witness/v1",
+  "copies": 1,
+  "rank_bound": 2,
+  "denominator": 1,
+  "atom_order": ["P0","P1","P2","B"],
+  "terms": [
+    [[1,0],[0]],
+    [[-1,0],[3]]
+  ]
+}
