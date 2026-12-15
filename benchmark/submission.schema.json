@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Norrell submission metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "participant", "architecture", "revision", "track", "prior_exposure", "protocol"],
+  "properties": {
+    "schema": {"const": "norrell-submission/v1"},
+    "participant": {"type": "string", "pattern": "\\S"},
+    "architecture": {"type": "string", "pattern": "\\S"},
+    "revision": {"type": "string", "pattern": "\\S"},
+    "track": {"enum": ["A", "B", "C", "D", "E"]},
+    "prior_exposure": {"type": "string", "pattern": "\\S"},
+    "protocol": {"type": "string", "pattern": "^(pilot|[0-9a-f]{64})$"}
+  }
+}

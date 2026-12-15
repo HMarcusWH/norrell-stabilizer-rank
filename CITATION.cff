@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "For the two original Encabulator campaigns cite the pinned snapshot below. Credit Chris Hunt's supplied family separately. For new benchmark runs include the benchmark commit and submission digest."
+title: "Norrell stabilizer-rank research: two Encabulator campaigns"
+type: software
+authors:
+  - family-names: Hermansson
+    given-names: Marcus
+date-released: 2026-12-14
+commit: 2e9950d86b0934a5fe04c27e5f5174c1060870cc
+repository-code: "https://github.com/HMarcusWH/norrell-stabilizer-rank"
+url: "https://github.com/HMarcusWH/norrell-stabilizer-rank/tree/2e9950d86b0934a5fe04c27e5f5174c1060870cc"
+references:
+  - type: unpublished
+    authors:
+      - family-names: Hunt
+        given-names: Chris
+    title: "An explicit product stabilizer-rank family for the qutrit Norrell state giving γ_N < 0.401549, formalized in Lean 4"
+    year: 2026
+    doi: "10.5281/zenodo.24994447"

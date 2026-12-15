@@ -1,0 +1,3 @@
+# Byte-exact run manifests and JSON. Do not apply conversion to submitted data.
+/benchmark/example/** -text
+/submissions/*/** -text
